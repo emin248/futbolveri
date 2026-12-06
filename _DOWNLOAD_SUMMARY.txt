@@ -1,0 +1,15 @@
+Football-Data.co.uk - Main Leagues download
+Source: https://football-data.co.uk/data.php
+Downloaded to: C:\Users\HP\Desktop\veri
+
+England: 158 files (errors=0 total_links=158)
+Scotland: 126 files (errors=0 total_links=126)
+Germany: 68 files (errors=0 total_links=68)
+Italy: 64 files (errors=0 total_links=64)
+Spain: 65 files (errors=0 total_links=65)
+France: 65 files (errors=0 total_links=65)
+Netherlands: 34 files (errors=0 total_links=34)
+Belgium: 32 files (errors=0 total_links=32)
+Portugal: 33 files (errors=0 total_links=33)
+Turkey: 33 files (errors=0 total_links=33)
+Greece: 33 files (errors=0 total_links=33)
