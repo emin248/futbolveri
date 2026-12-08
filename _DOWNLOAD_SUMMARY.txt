@@ -1,15 +1,25 @@
-Football-Data.co.uk - Main Leagues download
-Source: https://football-data.co.uk/data.php
-Downloaded to: C:\Users\HP\Desktop\veri
+Football-Data.co.uk - Full archive download
+Source: https://football-data.co.uk/data.php (main leagues) + https://football-data.co.uk/new/ (extra leagues)
+Downloaded/updated to: C:\Users\HP\Desktop\veri
+Updated: 2026-12-08 13:20:35
 
-England: 158 files (errors=0 total_links=158)
-Scotland: 126 files (errors=0 total_links=126)
-Germany: 68 files (errors=0 total_links=68)
-Italy: 64 files (errors=0 total_links=64)
-Spain: 65 files (errors=0 total_links=65)
-France: 65 files (errors=0 total_links=65)
-Netherlands: 34 files (errors=0 total_links=34)
-Belgium: 32 files (errors=0 total_links=32)
-Portugal: 33 files (errors=0 total_links=33)
-Turkey: 33 files (errors=0 total_links=33)
-Greece: 33 files (errors=0 total_links=33)
+MAIN LEAGUES (season CSVs, mmz4281/<season>/<DIV>.csv):
+- England: Premier_League (E0), Championship (E1), League_1 (E2), League_2 (E3), Conference (EC)
+- Scotland: Premier_League (SC0), Division_1 (SC1), Division_2 (SC2), Division_3 (SC3)
+- Germany: Bundesliga_1 (D1), Bundesliga_2 (D2)
+- Italy: Serie_A (I1), Serie_B (I2)
+- Spain: La_Liga_Primera (SP1), La_Liga_Segunda (SP2)
+- France: Ligue_1 (F1), Ligue_2 (F2)
+- Netherlands: Eredivisie (N1)
+- Belgium: Jupiler_League (B1)
+- Portugal: Liga_1 (P1)
+- Turkey: Super_Lig (T1)
+- Greece: Ethniki_Katigoria (G1)
+
+EXTRA LEAGUES (single combined CSV from /new/<CODE>.csv):
+- Argentina (ARG), Austria (AUT), Brazil (BRA), China (CHN), Denmark (DNK), Finland (FIN), Ireland (IRL), Japan (JPN), Mexico (MEX), Norway (NOR), Poland (POL), Romania (ROU), Russia (RUS), Sweden (SWE), Switzerland (SWZ), USA (USA)
+
+Notes:
+- Main-league files follow football-data naming: <season>_<DIV>.csv (e.g. 2526_E0.csv), seasons from 9394 to 2627 where available.
+- Extra-league files are the full-history combined files as provided by football-data (columns: Country,League,Season,Date,Time,Home,Away,HG,AG,Res,... odds where available).
+- Local manual patch kept: Italy/Serie_A/2627_I1.csv and Turkey/Super_Lig/2627_T1.csv include verified finished matches added on 2026-12-07 (football-data upstream 2627 files were not yet updated at time of patch); upstream refresh was re-merged without losing those rows.
