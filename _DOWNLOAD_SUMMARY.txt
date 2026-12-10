@@ -1,7 +1,7 @@
 Football-Data.co.uk - Full archive download
 Source: https://football-data.co.uk/data.php (main leagues) + https://football-data.co.uk/new/ (extra leagues)
 Downloaded/updated to: C:\Users\HP\Desktop\veri
-Updated: 2026-12-08 13:20:35
+Updated: 2026-12-10  (upstream page shows Updated: 09/12/26)
 
 MAIN LEAGUES (season CSVs, mmz4281/<season>/<DIV>.csv):
 - England: Premier_League (E0), Championship (E1), League_1 (E2), League_2 (E3), Conference (EC)
@@ -18,6 +18,8 @@ MAIN LEAGUES (season CSVs, mmz4281/<season>/<DIV>.csv):
 
 EXTRA LEAGUES (single combined CSV from /new/<CODE>.csv):
 - Argentina (ARG), Austria (AUT), Brazil (BRA), China (CHN), Denmark (DNK), Finland (FIN), Ireland (IRL), Japan (JPN), Mexico (MEX), Norway (NOR), Poland (POL), Romania (ROU), Russia (RUS), Sweden (SWE), Switzerland (SWZ), USA (USA)
+
+Refresh (2026-12-10): updated 2627 main files E1,EC,I2,SP1,SP2 and extra files ARG,AUT,DNK,JPN,MEX,NOR,POL,ROU,SWZ,USA from football-data.co.uk (rows increased vs local; no local rows missing in remote). Other checked 2627 main/extra files unchanged. SP1 remote contains an out-of-order row dated 10/10/2026 (Vallecano v Ath Bilbao 0-5) as provided upstream.
 
 Notes:
 - Main-league files follow football-data naming: <season>_<DIV>.csv (e.g. 2526_E0.csv), seasons from 9394 to 2627 where available.
