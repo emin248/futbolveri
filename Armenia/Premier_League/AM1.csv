@@ -1,0 +1,346 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Armenia,Premier_League,2023/2024,29/07/2023,17:00,FC West Armenia,Shirak FC,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,29/07/2023,19:00,FC Noah,FK Van,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/07/2023,18:00,BKMA Yerevan,FC Urartu,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/07/2023,20:00,FC Ararat,FC Ararat-Armenia,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,31/07/2023,18:00,FC Alashkert,Pyunik FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/08/2023,19:00,BKMA Yerevan,FC Noah,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,05/08/2023,18:00,FK Van,Shirak FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,06/08/2023,19:00,Pyunik FC,FC Ararat,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/08/2023,18:00,FC West Armenia,FC Alashkert,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/08/2023,20:00,FC Urartu,FC Ararat-Armenia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,11/08/2023,19:00,Shirak FC,BKMA Yerevan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,12/08/2023,19:00,FC Ararat,FC West Armenia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,13/08/2023,19:00,FC Noah,FC Urartu,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,14/08/2023,17:00,FC Alashkert,FK Van,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,18/08/2023,19:00,FC Noah,Shirak FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,19/08/2023,17:00,FK Van,FC Ararat,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,19/08/2023,19:00,BKMA Yerevan,FC Alashkert,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/08/2023,17:00,FC West Armenia,FC Ararat-Armenia,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/08/2023,19:00,FC Urartu,Pyunik FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,23/08/2023,19:00,FC Ararat-Armenia,Pyunik FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/08/2023,17:00,FC Alashkert,FC Noah,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/08/2023,19:00,FC Ararat,BKMA Yerevan,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,26/08/2023,19:00,Shirak FC,FC Urartu,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,27/08/2023,19:00,FC Ararat-Armenia,FK Van,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/08/2023,19:00,Pyunik FC,FC West Armenia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,31/08/2023,17:00,Shirak FC,FC Alashkert,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,31/08/2023,20:00,FC Noah,FC Ararat,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,01/09/2023,17:00,FC West Armenia,FC Urartu,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,01/09/2023,19:00,BKMA Yerevan,FC Ararat-Armenia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,02/09/2023,17:00,FK Van,Pyunik FC,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,14/09/2023,14:00,FC West Armenia,FK Van,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,14/09/2023,16:00,FC Ararat,Shirak FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,15/09/2023,16:00,FC Alashkert,FC Urartu,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,15/09/2023,18:00,FC Ararat-Armenia,FC Noah,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,16/09/2023,18:00,Pyunik FC,BKMA Yerevan,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,19/09/2023,16:00,FC Urartu,FK Van,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,19/09/2023,19:00,Shirak FC,FC Ararat-Armenia,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/09/2023,14:00,FC Alashkert,FC Ararat,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/09/2023,18:00,BKMA Yerevan,FC West Armenia,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,21/09/2023,19:00,FC Noah,Pyunik FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,24/09/2023,15:00,FK Van,BKMA Yerevan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,24/09/2023,18:00,FC Ararat,FC Urartu,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/09/2023,16:00,Pyunik FC,Shirak FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/09/2023,18:00,FC Ararat-Armenia,FC Alashkert,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,26/09/2023,16:00,FC West Armenia,FC Noah,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/09/2023,15:00,FC Urartu,BKMA Yerevan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,29/09/2023,17:00,FC Ararat-Armenia,FC Ararat,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,29/09/2023,19:00,Pyunik FC,FC Alashkert,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/09/2023,15:00,FK Van,FC Noah,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/09/2023,19:00,Shirak FC,FC West Armenia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/10/2023,17:00,FC Ararat-Armenia,FC Urartu,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/10/2023,19:00,Shirak FC,FK Van,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/10/2023,15:00,FC Alashkert,FC West Armenia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/10/2023,17:00,FC Ararat,Pyunik FC,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,05/10/2023,15:00,FC Noah,BKMA Yerevan,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,19/10/2023,15:00,FC West Armenia,FC Ararat,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/10/2023,,Pyunik FC,FC Ararat-Armenia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/10/2023,15:00,FK Van,FC Alashkert,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,21/10/2023,15:00,BKMA Yerevan,Shirak FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,21/10/2023,19:00,FC Urartu,FC Noah,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,24/10/2023,16:00,FC Ararat-Armenia,FC West Armenia,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,24/10/2023,18:00,FC Ararat,FK Van,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/10/2023,,FC Alashkert,BKMA Yerevan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/10/2023,15:00,Pyunik FC,FC Urartu,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,26/10/2023,19:00,Shirak FC,FC Noah,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/10/2023,15:00,FK Van,FC Ararat-Armenia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,29/10/2023,14:00,FC West Armenia,Pyunik FC,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,29/10/2023,17:00,BKMA Yerevan,FC Ararat,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/10/2023,17:00,FC Noah,FC Alashkert,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/10/2023,19:00,FC Urartu,Shirak FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,02/11/2023,14:00,Pyunik FC,FK Van,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,02/11/2023,18:00,FC Ararat-Armenia,BKMA Yerevan,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/11/2023,16:00,FC Urartu,FC West Armenia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/11/2023,18:00,FC Ararat,FC Noah,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/11/2023,15:00,FC Alashkert,Shirak FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,06/11/2023,19:00,BKMA Yerevan,Pyunik FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/11/2023,14:30,FK Van,FC West Armenia,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/11/2023,18:00,FC Noah,FC Ararat-Armenia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,08/11/2023,16:00,Shirak FC,FC Ararat,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,08/11/2023,19:00,FC Urartu,FC Alashkert,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,10/11/2023,14:30,FC West Armenia,BKMA Yerevan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,11/11/2023,15:00,Pyunik FC,FC Noah,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,11/11/2023,18:00,FC Ararat-Armenia,Shirak FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,12/11/2023,14:30,FK Van,FC Urartu,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,12/11/2023,18:00,FC Ararat,FC Alashkert,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/11/2023,18:00,Shirak FC,Pyunik FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,29/11/2023,16:00,FC Noah,FC West Armenia,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,29/11/2023,18:00,FC Urartu,FC Ararat,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/11/2023,14:30,FC Alashkert,FC Ararat-Armenia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/11/2023,18:00,BKMA Yerevan,FK Van,7,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/12/2023,16:00,FC Noah,FK Van,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/12/2023,18:00,BKMA Yerevan,FC Urartu,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,05/12/2023,16:00,FC Ararat,FC Ararat-Armenia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,05/12/2023,18:00,Shirak FC,FC West Armenia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,06/12/2023,14:00,FC Alashkert,Pyunik FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,08/12/2023,18:00,BKMA Yerevan,FC Noah,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,09/12/2023,14:00,FK Van,Shirak FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,09/12/2023,18:00,FC Urartu,FC Ararat-Armenia,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,10/12/2023,14:00,FC West Armenia,FC Alashkert,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,11/12/2023,14:00,Pyunik FC,FC Ararat,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,22/02/2024,15:00,Shirak FC,BKMA Yerevan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,22/02/2024,18:00,FC Noah,FC Urartu,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,23/02/2024,15:00,FC Alashkert,FK Van,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,23/02/2024,18:00,FC Ararat-Armenia,Pyunik FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,24/02/2024,17:00,FC Ararat,FC West Armenia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,26/02/2024,18:00,FC Noah,Shirak FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,27/02/2024,17:00,BKMA Yerevan,FC Alashkert,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,27/02/2024,19:00,FC Urartu,Pyunik FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/02/2024,,FK Van,FC Ararat,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/02/2024,15:00,FC West Armenia,FC Ararat-Armenia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,02/03/2024,,FC Alashkert,FC Noah,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,02/03/2024,15:00,Shirak FC,FC Urartu,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/03/2024,15:00,FC Ararat-Armenia,FK Van,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/03/2024,18:00,FC Ararat,BKMA Yerevan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/03/2024,15:00,Pyunik FC,FC West Armenia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,06/03/2024,15:00,Shirak FC,FC Alashkert,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/03/2024,15:00,BKMA Yerevan,FC Ararat-Armenia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/03/2024,18:00,FC Noah,FC Ararat,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,08/03/2024,15:00,FK Van,Pyunik FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,08/03/2024,18:00,FC Urartu,FC West Armenia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,15/03/2024,17:00,FC Ararat,Shirak FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,15/03/2024,19:00,FC Ararat-Armenia,FC Noah,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,16/03/2024,15:00,FC Alashkert,FC Urartu,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,16/03/2024,16:00,Pyunik FC,BKMA Yerevan,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,17/03/2024,16:00,FC West Armenia,FK Van,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/03/2024,15:00,FC Alashkert,FC Ararat,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,30/03/2024,19:00,FC Urartu,FK Van,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,31/03/2024,17:00,Shirak FC,FC Ararat-Armenia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,31/03/2024,19:00,FC Noah,Pyunik FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,01/04/2024,16:00,BKMA Yerevan,FC West Armenia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/04/2024,19:00,FC Ararat,FC Urartu,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/04/2024,,Pyunik FC,Shirak FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/04/2024,16:00,FC Ararat-Armenia,FC Alashkert,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,05/04/2024,15:00,FC West Armenia,FC Noah,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,06/04/2024,16:00,FK Van,BKMA Yerevan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,11/04/2024,16:00,FK Van,FC Noah,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,12/04/2024,16:00,Pyunik FC,FC Alashkert,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,12/04/2024,19:00,FC Ararat-Armenia,FC Ararat,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,13/04/2024,18:00,FC Urartu,BKMA Yerevan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,14/04/2024,16:00,FC West Armenia,Shirak FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,17/04/2024,17:00,FC Ararat,Pyunik FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,17/04/2024,19:00,FC Ararat-Armenia,FC Urartu,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,18/04/2024,17:00,FC Alashkert,FC West Armenia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,18/04/2024,19:00,Shirak FC,FK Van,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,19/04/2024,19:00,FC Noah,BKMA Yerevan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,21/04/2024,16:00,Pyunik FC,FC Ararat-Armenia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,22/04/2024,15:00,FK Van,FC Alashkert,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,22/04/2024,17:00,FC West Armenia,FC Ararat,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,23/04/2024,17:00,BKMA Yerevan,Shirak FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,23/04/2024,19:00,FC Urartu,FC Noah,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,26/04/2024,19:00,FC Ararat,FK Van,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,27/04/2024,16:00,FC West Armenia,FC Ararat-Armenia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,27/04/2024,19:00,Shirak FC,FC Noah,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/04/2024,14:00,FC Alashkert,BKMA Yerevan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,28/04/2024,16:00,Pyunik FC,FC Urartu,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,02/05/2024,,FC West Armenia,Pyunik FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,02/05/2024,16:00,FK Van,FC Ararat-Armenia,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/05/2024,17:00,BKMA Yerevan,FC Ararat,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,03/05/2024,19:00,FC Urartu,Shirak FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,04/05/2024,17:00,FC Noah,FC Alashkert,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/05/2024,16:00,FC West Armenia,FC Urartu,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,07/05/2024,19:00,FC Ararat-Armenia,BKMA Yerevan,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,09/05/2024,16:00,Pyunik FC,FK Van,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,09/05/2024,19:00,FC Ararat,FC Noah,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,10/05/2024,16:00,FC Alashkert,Shirak FC,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,14/05/2024,17:00,FK Van,FC West Armenia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,14/05/2024,19:00,BKMA Yerevan,Pyunik FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,15/05/2024,19:00,Shirak FC,FC Ararat,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,16/05/2024,18:00,FC Urartu,FC Alashkert,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,16/05/2024,20:00,FC Noah,FC Ararat-Armenia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,19/05/2024,17:00,FC West Armenia,BKMA Yerevan,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/05/2024,17:00,FK Van,FC Urartu,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,20/05/2024,19:00,FC Ararat,FC Alashkert,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,21/05/2024,17:00,Pyunik FC,FC Noah,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,21/05/2024,20:00,FC Ararat-Armenia,Shirak FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,24/05/2024,17:00,BKMA Yerevan,FK Van,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,24/05/2024,19:00,FC Urartu,FC Ararat,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/05/2024,,FC Noah,FC West Armenia,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,25/05/2024,17:30,Shirak FC,Pyunik FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2023/2024,26/05/2024,17:00,FC Alashkert,FC Ararat-Armenia,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2023-24_am1.txt
+Armenia,Premier_League,2024/2025,02/08/2024,19:00,BKMA Yerevan,Shirak FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,03/08/2024,19:00,FC Ararat,FC Alashkert,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,04/08/2024,17:00,FK Van,FC Ararat-Armenia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,05/08/2024,19:00,FC Urartu,Pyunik FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,09/08/2024,17:00,FC Alashkert,FK Van,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,09/08/2024,19:00,FC West Armenia,BKMA Yerevan,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,10/08/2024,19:00,Gandzasar Kapan,FC Ararat,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,11/08/2024,19:00,Shirak FC,FC Noah,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,16/08/2024,17:00,FK Van,Gandzasar Kapan,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,17/08/2024,18:00,FC Ararat,Shirak FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/08/2024,18:00,Pyunik FC,FC Alashkert,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,19/08/2024,19:00,FC Urartu,FC Ararat-Armenia,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/08/2024,17:00,FC West Armenia,FC Ararat,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/08/2024,19:00,FC Alashkert,FC Urartu,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,25/08/2024,20:00,BKMA Yerevan,FC Noah,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,26/08/2024,17:00,Shirak FC,FK Van,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,30/08/2024,17:00,FC Ararat,BKMA Yerevan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,30/08/2024,19:00,FC Ararat-Armenia,FC Alashkert,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,31/08/2024,17:00,FK Van,FC West Armenia,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,31/08/2024,19:00,FC Urartu,Gandzasar Kapan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,01/09/2024,16:30,Pyunik FC,Shirak FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,13/09/2024,17:00,BKMA Yerevan,FK Van,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,13/09/2024,19:00,FC West Armenia,Pyunik FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,14/09/2024,16:00,Gandzasar Kapan,FC Ararat-Armenia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,14/09/2024,18:00,Shirak FC,FC Urartu,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,15/09/2024,19:00,FC Ararat,FC Noah,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/09/2024,17:00,FC Alashkert,Gandzasar Kapan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/09/2024,19:00,FC Urartu,FC West Armenia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,19/09/2024,16:00,FK Van,FC Noah,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,19/09/2024,18:00,FC Ararat-Armenia,Shirak FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,20/09/2024,19:00,Pyunik FC,BKMA Yerevan,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,23/09/2024,17:00,FC Ararat,FK Van,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,23/09/2024,19:00,Shirak FC,FC Alashkert,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/09/2024,17:00,FC West Armenia,FC Ararat-Armenia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/09/2024,19:00,FC Noah,Pyunik FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,25/09/2024,18:00,BKMA Yerevan,FC Urartu,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/09/2024,17:00,Gandzasar Kapan,Shirak FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/09/2024,16:00,FC Alashkert,FC West Armenia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/09/2024,18:00,Pyunik FC,FC Ararat,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,29/09/2024,17:00,FC Ararat-Armenia,BKMA Yerevan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,29/09/2024,19:00,FC Urartu,FC Noah,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,03/10/2024,18:00,FC Ararat-Armenia,Pyunik FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,06/10/2024,14:30,FK Van,Pyunik FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,06/10/2024,15:00,FC Ararat,FC Urartu,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,07/10/2024,17:00,BKMA Yerevan,FC Alashkert,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,07/10/2024,19:00,FC West Armenia,Gandzasar Kapan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,16/10/2024,18:00,FC Alashkert,FC Noah,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,16/10/2024,19:00,FC Urartu,FK Van,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,17/10/2024,19:00,Shirak FC,FC West Armenia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/10/2024,18:00,FC Ararat-Armenia,FC Ararat,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,19/10/2024,15:00,Gandzasar Kapan,BKMA Yerevan,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,20/10/2024,19:00,FC Noah,FK Van,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,21/10/2024,19:00,FC West Armenia,FC Urartu,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,22/10/2024,19:00,Shirak FC,FC Ararat-Armenia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,23/10/2024,16:00,Gandzasar Kapan,FC Alashkert,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,23/10/2024,18:00,BKMA Yerevan,Pyunik FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,26/10/2024,16:00,FC Urartu,FC Ararat,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/10/2024,,Gandzasar Kapan,FC West Armenia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/10/2024,15:00,FC Alashkert,BKMA Yerevan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/10/2024,17:00,Pyunik FC,FK Van,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/10/2024,19:00,FC Ararat-Armenia,FC Noah,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,31/10/2024,16:00,FC West Armenia,FC Alashkert,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,31/10/2024,18:00,Shirak FC,Gandzasar Kapan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,01/11/2024,19:00,FC Noah,FC Urartu,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,02/11/2024,17:00,FC Ararat,Pyunik FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,02/11/2024,19:00,BKMA Yerevan,FC Ararat-Armenia,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,04/11/2024,15:00,FC Alashkert,Shirak FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,05/11/2024,15:00,FK Van,FC Ararat,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,06/11/2024,17:00,FC Ararat-Armenia,FC West Armenia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,06/11/2024,19:00,FC Urartu,BKMA Yerevan,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,07/11/2024,15:00,Gandzasar Kapan,Pyunik FC,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,09/11/2024,19:00,FC West Armenia,Shirak FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,10/11/2024,15:00,FC Ararat,FC Ararat-Armenia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,10/11/2024,19:00,FC Noah,FC Alashkert,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,11/11/2024,15:00,FK Van,FC Urartu,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,20/11/2024,17:00,FC Urartu,Shirak FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,20/11/2024,18:00,FC Noah,FC Ararat,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,21/11/2024,,Pyunik FC,FC West Armenia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,21/11/2024,18:00,FC Ararat-Armenia,Gandzasar Kapan,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,22/11/2024,15:00,FK Van,BKMA Yerevan,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/11/2024,19:00,Pyunik FC,FC Noah,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,26/11/2024,15:00,FC West Armenia,FK Van,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/11/2024,15:00,FC Alashkert,FC Ararat-Armenia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/11/2024,17:00,BKMA Yerevan,FC Ararat,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/11/2024,14:00,Gandzasar Kapan,FC Urartu,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/11/2024,19:00,Shirak FC,Pyunik FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,02/12/2024,14:00,FK Van,Shirak FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,02/12/2024,18:00,Pyunik FC,Gandzasar Kapan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,03/12/2024,15:00,FC Ararat,FC West Armenia,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,03/12/2024,18:00,FC Urartu,FC Alashkert,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,04/12/2024,18:00,FC Noah,FC Ararat-Armenia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,05/12/2024,17:00,BKMA Yerevan,Gandzasar Kapan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,08/12/2024,19:00,FC Noah,Gandzasar Kapan,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,15/12/2024,17:00,FC Noah,FC West Armenia,7,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/02/2025,16:00,FC West Armenia,FC Noah,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,25/02/2025,14:00,FC Alashkert,Pyunik FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,25/02/2025,16:00,FC Ararat-Armenia,FC Urartu,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,01/03/2025,15:00,FK Van,FC Alashkert,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,01/03/2025,19:00,Pyunik FC,FC Ararat-Armenia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,02/03/2025,13:00,BKMA Yerevan,FC West Armenia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,02/03/2025,18:30,FC Noah,Shirak FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,08/03/2025,14:00,FC Alashkert,FC Ararat,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,08/03/2025,18:00,Shirak FC,BKMA Yerevan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,09/03/2025,16:00,Pyunik FC,FC Urartu,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,10/03/2025,15:30,Gandzasar Kapan,FC Noah,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,10/03/2025,18:00,FC Ararat-Armenia,FK Van,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,13/03/2025,15:00,FC Ararat,BKMA Yerevan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,14/03/2025,19:00,Pyunik FC,Shirak FC,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,15/03/2025,15:00,FC Urartu,Gandzasar Kapan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,15/03/2025,16:00,FC Ararat-Armenia,FC Alashkert,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,16/03/2025,15:00,FK Van,FC West Armenia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/03/2025,16:00,BKMA Yerevan,FC West Armenia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/03/2025,18:00,FC Ararat,Gandzasar Kapan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/03/2025,19:00,FC Ararat-Armenia,Pyunik FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,29/03/2025,14:00,FC Alashkert,FK Van,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,29/03/2025,19:00,Shirak FC,FC Noah,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,04/04/2025,18:00,FC Ararat,Shirak FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,05/04/2025,16:00,Pyunik FC,FC Alashkert,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,05/04/2025,19:00,FC Urartu,FC Ararat-Armenia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,06/04/2025,16:00,FK Van,Gandzasar Kapan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,06/04/2025,19:00,FC Noah,FC West Armenia,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,08/04/2025,18:30,Shirak FC,FC Ararat,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,09/04/2025,16:00,FC Noah,BKMA Yerevan,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,11/04/2025,16:00,FC Alashkert,FC Urartu,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,12/04/2025,16:00,Gandzasar Kapan,Pyunik FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,12/04/2025,19:00,Shirak FC,FK Van,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,13/04/2025,18:30,BKMA Yerevan,FC Noah,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,14/04/2025,16:00,FC West Armenia,FC Ararat,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/04/2025,16:00,FC Ararat,FC Alashkert,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/04/2025,18:30,BKMA Yerevan,Shirak FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,19/04/2025,16:00,Pyunik FC,FC Urartu,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,20/04/2025,16:00,FK Van,FC Ararat-Armenia,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,20/04/2025,19:00,FC Noah,Gandzasar Kapan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,23/04/2025,16:00,FC West Armenia,Pyunik FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,25/04/2025,16:00,Gandzasar Kapan,FC Ararat-Armenia,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,26/04/2025,16:00,BKMA Yerevan,FK Van,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,26/04/2025,19:00,FC Noah,FC Ararat,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/04/2025,19:00,Shirak FC,FC Urartu,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/04/2025,,Gandzasar Kapan,FC Ararat,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,02/05/2025,16:00,FC Alashkert,Gandzasar Kapan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,03/05/2025,16:00,FC Ararat-Armenia,Shirak FC,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,03/05/2025,19:00,FC Urartu,FC West Armenia,8,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,04/05/2025,16:00,FK Van,FC Noah,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,04/05/2025,19:00,Pyunik FC,BKMA Yerevan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,08/05/2025,16:00,FC Ararat,FK Van,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,09/05/2025,,FC West Armenia,FC Ararat-Armenia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,09/05/2025,18:30,FC Noah,Pyunik FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,10/05/2025,18:30,Shirak FC,FC Alashkert,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,11/05/2025,15:30,BKMA Yerevan,FC Urartu,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,12/05/2025,16:00,Gandzasar Kapan,FK Van,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,16/05/2025,16:00,FC Alashkert,FC West Armenia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,17/05/2025,16:00,Gandzasar Kapan,Shirak FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,17/05/2025,18:30,Pyunik FC,FC Ararat,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/05/2025,15:00,FC Ararat-Armenia,BKMA Yerevan,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,18/05/2025,17:00,FC Urartu,FC Noah,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,22/05/2025,16:00,FC West Armenia,Gandzasar Kapan,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,22/05/2025,19:00,BKMA Yerevan,FC Alashkert,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,23/05/2025,16:00,FK Van,Pyunik FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/05/2025,16:00,FC Ararat,FC Urartu,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,24/05/2025,19:00,FC Noah,FC Ararat-Armenia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,26/05/2025,16:00,Gandzasar Kapan,BKMA Yerevan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/05/2025,16:00,FC Alashkert,FC Noah,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,27/05/2025,18:30,Shirak FC,FC West Armenia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/05/2025,,FC Urartu,FK Van,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt
+Armenia,Premier_League,2024/2025,28/05/2025,19:00,FC Ararat-Armenia,FC Ararat,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/armenia/2024-25_am1.txt

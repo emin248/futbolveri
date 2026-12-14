@@ -18,8 +18,9 @@ MAIN LEAGUES (season CSVs, mmz4281/<season>/<DIV>.csv):
 
 EXTRA LEAGUES (single combined CSV from /new/<CODE>.csv):
 - Argentina (ARG), Austria (AUT), Brazil (BRA), China (CHN), Denmark (DNK), Finland (FIN), Ireland (IRL), Japan (JPN), Mexico (MEX), Norway (NOR), Poland (POL), Romania (ROU), Russia (RUS), Sweden (SWE), Switzerland (SWZ), USA (USA)
+- Azerbaijan (AZ1) and Armenia (AM1): imported from openfootball/europe (Public Domain, Football.TXT) as CSVs (Date,Home,Away,HG,AG,Res; no odds). Seasons: 2023/2024-2024/2025.
 
-Refresh (2026-12-13): upstream page shows Updated: 11/12/26. Re-checked all 2627 main files and all 16 extra-league files. Only change: Mexico/Liga_MX/MEX.csv +1 row (11/12/2026 Cruz Azul 2-1 Guadalajara Chivas). All 2627 main files are byte-identical to upstream (latest rows: E1/EC/I2/SP2 09/12/2026; E0/D1/D2/F1/SP1 06-07/12/2026); no local rows missing remotely. Manual-patch rows in Italy/Serie_A/2627_I1.csv and Turkey/Super_Lig/2627_T1.csv are now present upstream with identical values. SP1 still contains upstream out-of-order row dated 10/10/2026 (Vallecano v Ath Bilbao 0-5) as provided.
+Refresh (2026-12-13): upstream page shows Updated: 11/12/26. Re-checked all 2627 main files and all 16 extra-league files. Only change: Mexico/Liga_MX/MEX.csv +1 row (11/12/2026 Cruz Azul 2-1 Guadalajara Chivas). Added Azerbaijan/Armenia from openfootball/europe (missing leagues). All 2627 main files are byte-identical to upstream (latest rows: E1/EC/I2/SP2 09/12/2026; E0/D1/D2/F1/SP1 06-07/12/2026); no local rows missing remotely. Manual-patch rows in Italy/Serie_A/2627_I1.csv and Turkey/Super_Lig/2627_T1.csv are now present upstream with identical values. SP1 still contains upstream out-of-order row dated 10/10/2026 (Vallecano v Ath Bilbao 0-5) as provided.
 
 Notes:
 - Main-league files follow football-data naming: <season>_<DIV>.csv (e.g. 2526_E0.csv), seasons from 9394 to 2627 where available.
