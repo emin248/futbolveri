@@ -1,0 +1,392 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Wales,Welsh Premier League,2023/2024,11/08/2023,,The New Saints,Connah's Quay Nomads,6,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,11/08/2023,19:45,Haverfordwest County,Pontypridd United,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,12/08/2023,,Bala Town,Barry Town United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,12/08/2023,,Newtown AFC,Penybont FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,12/08/2023,14:30,Aberystwyth Town,Cardiff Metropolitan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/08/2023,17:15,Colwyn Bay FC,Caernarfon Town,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,18/08/2023,,Connah's Quay Nomads,Aberystwyth Town,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,18/08/2023,,Penybont FC,Haverfordwest County,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,18/08/2023,19:45,Caernarfon Town,Newtown AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,19/08/2023,,Pontypridd United,The New Saints,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,19/08/2023,14:30,Cardiff Metropolitan,Bala Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,19/08/2023,17:15,Barry Town United,Colwyn Bay FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,25/08/2023,,Pontypridd United,Penybont FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,25/08/2023,19:45,Bala Town,Connah's Quay Nomads,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/08/2023,,Haverfordwest County,Caernarfon Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/08/2023,,The New Saints,Barry Town United,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/08/2023,14:30,Cardiff Metropolitan,Colwyn Bay FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/08/2023,17:15,Newtown AFC,Aberystwyth Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/08/2023,,Caernarfon Town,Bala Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/08/2023,,Colwyn Bay FC,The New Saints,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/08/2023,,Connah's Quay Nomads,Newtown AFC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/08/2023,,Penybont FC,Cardiff Metropolitan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/08/2023,19:45,Barry Town United,Haverfordwest County,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/08/2023,20:00,Aberystwyth Town,Pontypridd United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,01/09/2023,,Newtown AFC,Cardiff Metropolitan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,01/09/2023,,The New Saints,Aberystwyth Town,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,01/09/2023,19:45,Caernarfon Town,Connah's Quay Nomads,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/09/2023,,Colwyn Bay FC,Haverfordwest County,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/09/2023,,Pontypridd United,Barry Town United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/09/2023,14:30,Bala Town,Penybont FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,08/09/2023,19:45,Cardiff Metropolitan,Pontypridd United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/09/2023,,Barry Town United,Connah's Quay Nomads,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/09/2023,,Haverfordwest County,Newtown AFC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/09/2023,,Penybont FC,Colwyn Bay FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/09/2023,14:30,Aberystwyth Town,Caernarfon Town,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/09/2023,19:45,Bala Town,The New Saints,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,15/09/2023,19:45,Colwyn Bay FC,Aberystwyth Town,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/09/2023,,Newtown AFC,Barry Town United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/09/2023,,Penybont FC,Caernarfon Town,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/09/2023,,Pontypridd United,Bala Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/09/2023,,The New Saints,Haverfordwest County,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/09/2023,14:30,Connah's Quay Nomads,Cardiff Metropolitan,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,22/09/2023,19:45,Cardiff Metropolitan,The New Saints,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,22/09/2023,20:00,Aberystwyth Town,Penybont FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/09/2023,,Colwyn Bay FC,Newtown AFC,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/09/2023,,Haverfordwest County,Connah's Quay Nomads,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/09/2023,14:30,Barry Town United,Bala Town,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/09/2023,17:15,Caernarfon Town,Pontypridd United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/09/2023,,Cardiff Metropolitan,Haverfordwest County,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/09/2023,,Connah's Quay Nomads,Colwyn Bay FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/09/2023,,Penybont FC,Barry Town United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/09/2023,,Pontypridd United,Newtown AFC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/09/2023,19:45,Caernarfon Town,The New Saints,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,27/09/2023,19:45,Bala Town,Aberystwyth Town,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/09/2023,,Colwyn Bay FC,Cardiff Metropolitan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/09/2023,,Haverfordwest County,Aberystwyth Town,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/09/2023,,Newtown AFC,Bala Town,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/09/2023,,The New Saints,Pontypridd United,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/09/2023,14:30,Barry Town United,Caernarfon Town,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/09/2023,17:15,Connah's Quay Nomads,Penybont FC,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/10/2023,19:45,Cardiff Metropolitan,Barry Town United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/10/2023,20:00,Aberystwyth Town,Connah's Quay Nomads,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,07/10/2023,,Newtown AFC,Caernarfon Town,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,07/10/2023,,Penybont FC,The New Saints,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,07/10/2023,14:30,Bala Town,Colwyn Bay FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,07/10/2023,17:15,Pontypridd United,Haverfordwest County,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,17/10/2023,,Caernarfon Town,Aberystwyth Town,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,17/10/2023,,Cardiff Metropolitan,Newtown AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,17/10/2023,,Haverfordwest County,Penybont FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,17/10/2023,19:45,Barry Town United,Pontypridd United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,18/10/2023,19:45,Connah's Quay Nomads,Bala Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/10/2023,,Barry Town United,The New Saints,2,6,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/10/2023,,Caernarfon Town,Cardiff Metropolitan,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/10/2023,,Pontypridd United,Connah's Quay Nomads,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/10/2023,14:30,Bala Town,Haverfordwest County,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,27/10/2023,,Penybont FC,Aberystwyth Town,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,27/10/2023,19:45,Connah's Quay Nomads,Caernarfon Town,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/10/2023,,Newtown AFC,Haverfordwest County,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/10/2023,,Pontypridd United,Cardiff Metropolitan,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/10/2023,14:30,Colwyn Bay FC,Barry Town United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/10/2023,17:15,The New Saints,Bala Town,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,31/10/2023,19:45,The New Saints,Colwyn Bay FC,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,04/11/2023,,Barry Town United,Aberystwyth Town,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,04/11/2023,,Caernarfon Town,Penybont FC,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,04/11/2023,,Cardiff Metropolitan,Connah's Quay Nomads,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,04/11/2023,,Haverfordwest County,Colwyn Bay FC,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,04/11/2023,,Newtown AFC,The New Saints,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,04/11/2023,14:30,Bala Town,Pontypridd United,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,14/11/2023,20:00,Aberystwyth Town,Newtown AFC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,17/11/2023,20:00,Aberystwyth Town,Bala Town,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,19/11/2023,,Connah's Quay Nomads,Haverfordwest County,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,19/11/2023,,Penybont FC,Newtown AFC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,19/11/2023,,Pontypridd United,Colwyn Bay FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,19/11/2023,14:30,Caernarfon Town,Barry Town United,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,25/11/2023,14:30,Colwyn Bay FC,Penybont FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/11/2023,,Newtown AFC,Pontypridd United,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/11/2023,,Bala Town,Caernarfon Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/11/2023,,Haverfordwest County,Cardiff Metropolitan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/11/2023,19:45,Barry Town United,Penybont FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,28/11/2023,20:00,Aberystwyth Town,The New Saints,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/11/2023,19:45,Colwyn Bay FC,Connah's Quay Nomads,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/12/2023,,Connah's Quay Nomads,Barry Town United,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/12/2023,,Newtown AFC,Colwyn Bay FC,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/12/2023,,Pontypridd United,Caernarfon Town,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/12/2023,14:30,Cardiff Metropolitan,Aberystwyth Town,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/12/2023,17:15,Penybont FC,Bala Town,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/12/2023,,Connah's Quay Nomads,Pontypridd United,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/12/2023,,The New Saints,Penybont FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/12/2023,14:30,Caernarfon Town,Haverfordwest County,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/12/2023,17:15,Bala Town,Cardiff Metropolitan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/12/2023,14:30,Haverfordwest County,The New Saints,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/12/2023,,Colwyn Bay FC,Bala Town,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/12/2023,,Haverfordwest County,Barry Town United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/12/2023,,Newtown AFC,Connah's Quay Nomads,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/12/2023,,Pontypridd United,Aberystwyth Town,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/12/2023,,The New Saints,Caernarfon Town,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,26/12/2023,14:30,Cardiff Metropolitan,Penybont FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/12/2023,,Bala Town,Newtown AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/12/2023,,Barry Town United,Cardiff Metropolitan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,30/12/2023,14:30,Aberystwyth Town,Haverfordwest County,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,31/12/2023,,Penybont FC,Pontypridd United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,31/12/2023,12:30,Caernarfon Town,Colwyn Bay FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,31/12/2023,14:30,Connah's Quay Nomads,The New Saints,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,05/01/2024,20:00,Aberystwyth Town,Colwyn Bay FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/01/2024,14:30,The New Saints,Cardiff Metropolitan,8,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/01/2024,14:30,Barry Town United,Newtown AFC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/01/2024,,Cardiff Metropolitan,Caernarfon Town,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/01/2024,,Colwyn Bay FC,Pontypridd United,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/01/2024,,Haverfordwest County,Bala Town,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/01/2024,,Penybont FC,Connah's Quay Nomads,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/01/2024,,The New Saints,Newtown AFC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/01/2024,17:15,Aberystwyth Town,Barry Town United,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/02/2024,19:45,Connah's Quay Nomads,Caernarfon Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/02/2024,20:00,Aberystwyth Town,Haverfordwest County,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,03/02/2024,13:00,Barry Town United,Pontypridd United,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,03/02/2024,14:30,Bala Town,Cardiff Metropolitan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,03/02/2024,14:30,Colwyn Bay FC,Penybont FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/02/2024,19:45,The New Saints,Newtown AFC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/02/2024,19:45,Bala Town,The New Saints,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/02/2024,19:45,Haverfordwest County,Pontypridd United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/02/2024,20:00,Aberystwyth Town,Colwyn Bay FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,10/02/2024,,Newtown AFC,Connah's Quay Nomads,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,10/02/2024,12:45,Penybont FC,Barry Town United,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,10/02/2024,14:30,Cardiff Metropolitan,Caernarfon Town,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/02/2024,,Penybont FC,Aberystwyth Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/02/2024,19:45,Caernarfon Town,The New Saints,1,8,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/02/2024,19:45,Barry Town United,Haverfordwest County,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,24/02/2024,12:15,Pontypridd United,Colwyn Bay FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,24/02/2024,14:30,Newtown AFC,Bala Town,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,24/02/2024,17:15,Connah's Quay Nomads,Cardiff Metropolitan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,01/03/2024,,Caernarfon Town,Newtown AFC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,01/03/2024,19:45,Bala Town,Connah's Quay Nomads,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/03/2024,,Penybont FC,Pontypridd United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/03/2024,12:30,Colwyn Bay FC,Haverfordwest County,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/03/2024,12:45,The New Saints,Cardiff Metropolitan,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,02/03/2024,14:30,Aberystwyth Town,Barry Town United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,08/03/2024,,Connah's Quay Nomads,The New Saints,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,08/03/2024,19:45,Bala Town,Caernarfon Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,08/03/2024,19:45,Haverfordwest County,Penybont FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/03/2024,14:30,Newtown AFC,Cardiff Metropolitan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/03/2024,14:30,Barry Town United,Colwyn Bay FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,15/03/2024,19:45,Caernarfon Town,Connah's Quay Nomads,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,15/03/2024,19:45,Haverfordwest County,Aberystwyth Town,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/03/2024,,Newtown AFC,The New Saints,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/03/2024,14:30,Cardiff Metropolitan,Bala Town,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/03/2024,14:30,Penybont FC,Colwyn Bay FC,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,16/03/2024,17:15,Pontypridd United,Barry Town United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,23/03/2024,14:30,Caernarfon Town,Cardiff Metropolitan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/03/2024,,Colwyn Bay FC,Aberystwyth Town,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/03/2024,,Pontypridd United,Haverfordwest County,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/03/2024,12:30,Connah's Quay Nomads,Newtown AFC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,29/03/2024,12:30,Barry Town United,Penybont FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,05/04/2024,,The New Saints,Caernarfon Town,7,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,05/04/2024,19:45,Bala Town,Newtown AFC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,05/04/2024,19:45,Haverfordwest County,Barry Town United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/04/2024,14:30,Cardiff Metropolitan,Connah's Quay Nomads,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/04/2024,14:30,Colwyn Bay FC,Pontypridd United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,06/04/2024,17:15,Aberystwyth Town,Penybont FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/04/2024,19:45,The New Saints,Bala Town,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,09/04/2024,19:45,Pontypridd United,Aberystwyth Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,12/04/2024,19:45,Connah's Quay Nomads,Bala Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/04/2024,,Newtown AFC,Caernarfon Town,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/04/2024,,Pontypridd United,Penybont FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/04/2024,12:45,Haverfordwest County,Colwyn Bay FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/04/2024,14:30,Cardiff Metropolitan,The New Saints,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,13/04/2024,14:30,Barry Town United,Aberystwyth Town,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/04/2024,,Cardiff Metropolitan,Newtown AFC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/04/2024,,The New Saints,Connah's Quay Nomads,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/04/2024,,Colwyn Bay FC,Barry Town United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/04/2024,,Penybont FC,Haverfordwest County,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/04/2024,14:15,Caernarfon Town,Bala Town,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,21/04/2024,14:15,Aberystwyth Town,Pontypridd United,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,10/05/2024,19:45,Caernarfon Town,Cardiff Metropolitan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,11/05/2024,12:20,Newtown AFC,Penybont FC,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2023/2024,18/05/2024,14:45,Caernarfon Town,Penybont FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2023-24_wal1.txt
+Wales,Welsh Premier League,2024/2025,09/08/2024,19:45,Newtown AFC,Aberystwyth Town,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,10/08/2024,,Flint Town United,Cardiff Metropolitan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,10/08/2024,14:30,Barry Town United,Bala Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/08/2024,14:30,Connah's Quay Nomads,Haverfordwest County,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/08/2024,17:10,Briton Ferry Llansawel AFC,Penybont FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,16/08/2024,,Cardiff Metropolitan,Barry Town United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,16/08/2024,,Flint Town United,The New Saints,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,16/08/2024,,Penybont FC,Newtown AFC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,16/08/2024,19:45,Bala Town,Briton Ferry Llansawel AFC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,16/08/2024,20:00,Aberystwyth Town,Connah's Quay Nomads,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,17/08/2024,17:15,Caernarfon Town,Haverfordwest County,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/08/2024,,Briton Ferry Llansawel AFC,Cardiff Metropolitan,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/08/2024,,Haverfordwest County,Penybont FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/08/2024,,Newtown AFC,Caernarfon Town,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/08/2024,19:45,Bala Town,Flint Town United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/08/2024,20:00,Aberystwyth Town,Barry Town United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/08/2024,,Cardiff Metropolitan,Haverfordwest County,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/08/2024,,Flint Town United,Connah's Quay Nomads,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/08/2024,,Penybont FC,Aberystwyth Town,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/08/2024,,Barry Town United,Newtown AFC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/08/2024,14:30,Caernarfon Town,Bala Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,30/08/2024,19:45,Haverfordwest County,Newtown AFC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/08/2024,,Barry Town United,Flint Town United,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/08/2024,,Briton Ferry Llansawel AFC,Connah's Quay Nomads,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/08/2024,,Caernarfon Town,Cardiff Metropolitan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/08/2024,14:30,Bala Town,Penybont FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,03/09/2024,19:45,The New Saints,Aberystwyth Town,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/09/2024,,Connah's Quay Nomads,Barry Town United,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/09/2024,,Haverfordwest County,The New Saints,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/09/2024,,Newtown AFC,Briton Ferry Llansawel AFC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/09/2024,,Penybont FC,Caernarfon Town,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/09/2024,14:30,Bala Town,Cardiff Metropolitan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/09/2024,17:15,Aberystwyth Town,Flint Town United,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,13/09/2024,,Newtown AFC,Cardiff Metropolitan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,13/09/2024,19:45,Bala Town,Aberystwyth Town,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/09/2024,,Flint Town United,Haverfordwest County,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/09/2024,,The New Saints,Barry Town United,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/09/2024,14:30,Caernarfon Town,Briton Ferry Llansawel AFC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/09/2024,14:30,Connah's Quay Nomads,Penybont FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,20/09/2024,,Penybont FC,The New Saints,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,20/09/2024,19:45,Bala Town,Newtown AFC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,20/09/2024,20:00,Aberystwyth Town,Haverfordwest County,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/09/2024,,Briton Ferry Llansawel AFC,Flint Town United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/09/2024,,Cardiff Metropolitan,Connah's Quay Nomads,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/09/2024,14:30,Barry Town United,Caernarfon Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/09/2024,,Haverfordwest County,Barry Town United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/09/2024,,Penybont FC,Briton Ferry Llansawel AFC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/09/2024,,The New Saints,Bala Town,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/09/2024,19:45,Connah's Quay Nomads,Newtown AFC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/09/2024,20:00,Aberystwyth Town,Cardiff Metropolitan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,25/09/2024,19:45,Flint Town United,Caernarfon Town,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,27/09/2024,,Newtown AFC,The New Saints,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,27/09/2024,,Haverfordwest County,Cardiff Metropolitan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,27/09/2024,19:45,Barry Town United,Aberystwyth Town,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,28/09/2024,,Flint Town United,Penybont FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,28/09/2024,14:30,Briton Ferry Llansawel AFC,Bala Town,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,28/09/2024,17:15,Caernarfon Town,Connah's Quay Nomads,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/10/2024,,Connah's Quay Nomads,Aberystwyth Town,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/10/2024,,Newtown AFC,Flint Town United,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/10/2024,,Penybont FC,Barry Town United,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/10/2024,19:45,Bala Town,Haverfordwest County,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,05/10/2024,14:30,Cardiff Metropolitan,Caernarfon Town,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,09/10/2024,19:45,The New Saints,Caernarfon Town,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/10/2024,,Barry Town United,Briton Ferry Llansawel AFC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/10/2024,,Caernarfon Town,Newtown AFC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/10/2024,,Flint Town United,Bala Town,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/10/2024,,Haverfordwest County,Connah's Quay Nomads,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/10/2024,,The New Saints,Cardiff Metropolitan,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/10/2024,14:30,Aberystwyth Town,Penybont FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/10/2024,,Briton Ferry Llansawel AFC,Haverfordwest County,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/10/2024,,Caernarfon Town,Aberystwyth Town,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/10/2024,,Cardiff Metropolitan,Penybont FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/10/2024,,Newtown AFC,Barry Town United,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/10/2024,,The New Saints,Flint Town United,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/10/2024,19:45,Bala Town,Connah's Quay Nomads,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,25/10/2024,19:45,Cardiff Metropolitan,Newtown AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/10/2024,,Penybont FC,Bala Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/10/2024,14:30,Flint Town United,Barry Town United,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/10/2024,17:15,Haverfordwest County,Caernarfon Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,27/10/2024,13:00,Aberystwyth Town,The New Saints,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,27/10/2024,14:30,Connah's Quay Nomads,Briton Ferry Llansawel AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,30/10/2024,19:45,Connah's Quay Nomads,The New Saints,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,02/11/2024,,Connah's Quay Nomads,Cardiff Metropolitan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,02/11/2024,,Haverfordwest County,Flint Town United,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,02/11/2024,,Newtown AFC,Bala Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,02/11/2024,13:00,Barry Town United,The New Saints,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,02/11/2024,14:30,Caernarfon Town,Penybont FC,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,02/11/2024,17:15,Briton Ferry Llansawel AFC,Aberystwyth Town,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/11/2024,19:45,Aberystwyth Town,Newtown AFC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,09/11/2024,,Briton Ferry Llansawel AFC,Caernarfon Town,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,09/11/2024,,Penybont FC,Flint Town United,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,09/11/2024,14:30,Barry Town United,Connah's Quay Nomads,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,09/11/2024,17:15,Cardiff Metropolitan,Bala Town,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,10/11/2024,14:30,The New Saints,Haverfordwest County,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,20/11/2024,19:45,Briton Ferry Llansawel AFC,The New Saints,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/11/2024,,Flint Town United,Briton Ferry Llansawel AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/11/2024,,Haverfordwest County,Bala Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/11/2024,,The New Saints,Penybont FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,23/11/2024,14:30,Cardiff Metropolitan,Aberystwyth Town,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,30/11/2024,14:30,Newtown AFC,Connah's Quay Nomads,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,03/12/2024,,Connah's Quay Nomads,Caernarfon Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,03/12/2024,,Penybont FC,Haverfordwest County,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,03/12/2024,19:45,Briton Ferry Llansawel AFC,Newtown AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/12/2024,,Flint Town United,Aberystwyth Town,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/12/2024,19:45,Bala Town,The New Saints,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,10/12/2024,19:45,Barry Town United,Cardiff Metropolitan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/12/2024,14:30,Caernarfon Town,Barry Town United,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/12/2024,14:30,Cardiff Metropolitan,Flint Town United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/12/2024,,Bala Town,Barry Town United,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/12/2024,14:30,Aberystwyth Town,Caernarfon Town,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,22/12/2024,14:30,The New Saints,Briton Ferry Llansawel AFC,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/12/2024,,Cardiff Metropolitan,Briton Ferry Llansawel AFC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/12/2024,,Caernarfon Town,The New Saints,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/12/2024,,Connah's Quay Nomads,Flint Town United,7,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/12/2024,,Newtown AFC,Haverfordwest County,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/12/2024,12:30,Barry Town United,Penybont FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/12/2024,14:30,Aberystwyth Town,Bala Town,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/12/2024,12:30,Briton Ferry Llansawel AFC,Barry Town United,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/12/2024,14:30,The New Saints,Connah's Quay Nomads,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/12/2024,17:45,Penybont FC,Cardiff Metropolitan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,01/01/2025,,Haverfordwest County,Aberystwyth Town,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,01/01/2025,14:30,Flint Town United,Newtown AFC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/01/2025,,The New Saints,Newtown AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/01/2025,,Penybont FC,Connah's Quay Nomads,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,04/01/2025,14:30,Haverfordwest County,Briton Ferry Llansawel AFC,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/01/2025,12:45,Bala Town,Caernarfon Town,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/01/2025,12:45,Aberystwyth Town,Briton Ferry Llansawel AFC,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/01/2025,,Caernarfon Town,Flint Town United,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/01/2025,,Cardiff Metropolitan,The New Saints,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/01/2025,,Newtown AFC,Penybont FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/01/2025,19:45,Barry Town United,Haverfordwest County,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,17/01/2025,19:45,Connah's Quay Nomads,Bala Town,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/01/2025,19:45,Cardiff Metropolitan,Penybont FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/01/2025,19:45,Newtown AFC,Briton Ferry Llansawel AFC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,24/01/2025,20:00,Aberystwyth Town,Barry Town United,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,25/01/2025,14:30,Haverfordwest County,Bala Town,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,25/01/2025,14:30,Flint Town United,Connah's Quay Nomads,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,31/01/2025,19:45,Bala Town,Caernarfon Town,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,01/02/2025,,Briton Ferry Llansawel AFC,Aberystwyth Town,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,01/02/2025,,Connah's Quay Nomads,Newtown AFC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,01/02/2025,12:15,Penybont FC,Haverfordwest County,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,01/02/2025,14:30,The New Saints,Cardiff Metropolitan,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,01/02/2025,14:30,Barry Town United,Flint Town United,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/02/2025,19:45,Flint Town United,Aberystwyth Town,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/02/2025,,Cardiff Metropolitan,Bala Town,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/02/2025,,Newtown AFC,Barry Town United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/02/2025,12:15,The New Saints,Penybont FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/02/2025,14:30,Caernarfon Town,Haverfordwest County,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/02/2025,14:30,Connah's Quay Nomads,Briton Ferry Llansawel AFC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/02/2025,19:45,Caernarfon Town,The New Saints,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/02/2025,,Haverfordwest County,Cardiff Metropolitan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/02/2025,19:45,Bala Town,The New Saints,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,22/02/2025,,Flint Town United,Briton Ferry Llansawel AFC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,22/02/2025,12:15,Aberystwyth Town,Newtown AFC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,22/02/2025,14:30,Caernarfon Town,Penybont FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,22/02/2025,14:30,Barry Town United,Connah's Quay Nomads,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/03/2025,,Connah's Quay Nomads,Aberystwyth Town,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/03/2025,,Newtown AFC,Flint Town United,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,07/03/2025,19:45,Briton Ferry Llansawel AFC,Barry Town United,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/03/2025,,Penybont FC,Bala Town,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/03/2025,12:15,The New Saints,Haverfordwest County,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,08/03/2025,14:30,Cardiff Metropolitan,Caernarfon Town,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/03/2025,,Briton Ferry Llansawel AFC,Newtown AFC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/03/2025,,Connah's Quay Nomads,Flint Town United,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/03/2025,19:45,The New Saints,Caernarfon Town,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/03/2025,19:45,Barry Town United,Aberystwyth Town,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,14/03/2025,19:45,Penybont FC,Cardiff Metropolitan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,15/03/2025,14:30,Bala Town,Haverfordwest County,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/03/2025,,Haverfordwest County,Penybont FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/03/2025,19:45,Caernarfon Town,Bala Town,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/03/2025,19:45,Newtown AFC,Connah's Quay Nomads,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,21/03/2025,20:00,Aberystwyth Town,Briton Ferry Llansawel AFC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,22/03/2025,14:30,Cardiff Metropolitan,The New Saints,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,22/03/2025,14:30,Flint Town United,Barry Town United,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,28/03/2025,19:45,Barry Town United,Newtown AFC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,28/03/2025,20:00,Aberystwyth Town,Flint Town United,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,29/03/2025,,Haverfordwest County,Caernarfon Town,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,29/03/2025,,Penybont FC,The New Saints,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,29/03/2025,14:30,Bala Town,Cardiff Metropolitan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,29/03/2025,14:30,Briton Ferry Llansawel AFC,Connah's Quay Nomads,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/04/2025,,The New Saints,Bala Town,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/04/2025,19:45,Cardiff Metropolitan,Haverfordwest County,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/04/2025,12:45,Newtown AFC,Aberystwyth Town,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,12/04/2025,14:30,Briton Ferry Llansawel AFC,Flint Town United,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,13/04/2025,14:30,Penybont FC,Caernarfon Town,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,13/04/2025,14:30,Connah's Quay Nomads,Barry Town United,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,19/04/2025,,Caernarfon Town,Cardiff Metropolitan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,19/04/2025,,Haverfordwest County,The New Saints,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,19/04/2025,,Barry Town United,Briton Ferry Llansawel AFC,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,19/04/2025,,Flint Town United,Newtown AFC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,19/04/2025,12:45,Bala Town,Penybont FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,19/04/2025,12:45,Aberystwyth Town,Connah's Quay Nomads,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/04/2025,12:15,Caernarfon Town,Barry Town United,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,26/04/2025,14:30,Cardiff Metropolitan,Bala Town,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,11/05/2025,17:10,Caernarfon Town,Cardiff Metropolitan,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt
+Wales,Welsh Premier League,2024/2025,18/05/2025,17:10,Haverfordwest County,Caernarfon Town,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/wales/2024-25_wal1.txt

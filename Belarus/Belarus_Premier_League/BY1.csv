@@ -1,0 +1,691 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Belarus,Belarus Premier League,2023,18/03/2000,14:00,Shakhter Soligorsk,Naftan Novopolotsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,18/03/2000,16:00,FK Gomel,BATE Borisov,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,18/03/2000,18:00,Dinamo Minsk,FK Isloch Minsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,18/03/2000,20:00,Dinamo Brest,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,19/03/2000,14:00,Energetik-BGU Minsk,FK Slutsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,19/03/2000,16:00,FK Smorgon,Belshina Bobruisk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/04/2000,14:00,Naftan Novopolotsk,FK Gomel,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/04/2000,16:00,Torpedo-BelAZ Zhodino,FK Smorgon,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/04/2000,18:00,FK Isloch Minsk,Dinamo Brest,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/04/2000,14:00,FK Slutsk,FK Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/04/2000,16:00,Neman Grodno,Shakhter Soligorsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/04/2000,18:00,FK Slaviya Mozyr,Dinamo Minsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/04/2000,20:00,BATE Borisov,Energetik-BGU Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/04/2000,17:30,FK Smorgon,FK Isloch Minsk,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/04/2000,15:00,FK Minsk,BATE Borisov,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/04/2000,17:00,Belshina Bobruisk,Torpedo-BelAZ Zhodino,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/04/2000,19:00,Dinamo Minsk,FK Slutsk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,09/04/2000,14:00,Dinamo Brest,FK Slaviya Mozyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,09/04/2000,15:45,Energetik-BGU Minsk,Naftan Novopolotsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,09/04/2000,17:30,FK Gomel,Neman Grodno,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,14/04/2000,15:00,Naftan Novopolotsk,FK Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,14/04/2000,17:00,FK Isloch Minsk,Belshina Bobruisk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,14/04/2000,19:00,FK Slaviya Mozyr,FK Smorgon,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,15/04/2000,14:00,FK Slutsk,Dinamo Brest,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,15/04/2000,16:00,Shakhter Soligorsk,FK Gomel,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,15/04/2000,18:00,BATE Borisov,Dinamo Minsk,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,15/04/2000,20:00,Neman Grodno,Energetik-BGU Minsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,21/04/2000,17:30,FK Smorgon,FK Slutsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/04/2000,14:00,Torpedo-BelAZ Zhodino,FK Isloch Minsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/04/2000,17:00,Belshina Bobruisk,FK Slaviya Mozyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/04/2000,19:00,Dinamo Minsk,Naftan Novopolotsk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,23/04/2000,14:00,FK Minsk,Neman Grodno,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,23/04/2000,17:00,Energetik-BGU Minsk,Shakhter Soligorsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,23/04/2000,19:00,Dinamo Brest,BATE Borisov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,28/04/2000,17:30,FK Slutsk,Belshina Bobruisk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,29/04/2000,14:00,Neman Grodno,Dinamo Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,29/04/2000,17:00,FK Slaviya Mozyr,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,29/04/2000,19:00,BATE Borisov,FK Smorgon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/04/2000,14:00,FK Gomel,Energetik-BGU Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/04/2000,16:00,Naftan Novopolotsk,Dinamo Brest,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/04/2000,18:30,Shakhter Soligorsk,FK Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,05/05/2000,18:00,FK Isloch Minsk,FK Slaviya Mozyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,05/05/2000,20:00,Torpedo-BelAZ Zhodino,FK Slutsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/05/2000,14:00,Dinamo Brest,Neman Grodno,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/05/2000,16:00,Belshina Bobruisk,BATE Borisov,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/05/2000,18:00,FK Minsk,FK Gomel,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/05/2000,16:00,Dinamo Minsk,Shakhter Soligorsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/05/2000,18:00,FK Smorgon,Naftan Novopolotsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,12/05/2000,18:00,FK Slutsk,FK Isloch Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,13/05/2000,17:00,Energetik-BGU Minsk,FK Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,13/05/2000,19:00,FK Gomel,Dinamo Minsk,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,13/05/2000,21:00,Shakhter Soligorsk,Dinamo Brest,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,14/05/2000,14:00,Naftan Novopolotsk,Belshina Bobruisk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,14/05/2000,16:00,Neman Grodno,FK Smorgon,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,14/05/2000,18:00,BATE Borisov,Torpedo-BelAZ Zhodino,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,19/05/2000,19:10,FK Slaviya Mozyr,FK Slutsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,20/05/2000,15:00,Belshina Bobruisk,Neman Grodno,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,20/05/2000,17:00,FK Isloch Minsk,BATE Borisov,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,20/05/2000,19:00,Torpedo-BelAZ Zhodino,Naftan Novopolotsk,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,21/05/2000,15:00,FK Smorgon,Shakhter Soligorsk,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,21/05/2000,17:00,Dinamo Brest,FK Gomel,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,21/05/2000,19:00,Dinamo Minsk,Energetik-BGU Minsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,24/05/2000,18:00,Neman Grodno,Torpedo-BelAZ Zhodino,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,24/05/2000,20:00,BATE Borisov,FK Slaviya Mozyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/05/2000,18:00,FK Gomel,FK Smorgon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/05/2000,20:00,Shakhter Soligorsk,Belshina Bobruisk,7,3,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,27/05/2000,16:00,Naftan Novopolotsk,FK Isloch Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,27/05/2000,18:00,Energetik-BGU Minsk,Dinamo Brest,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,27/05/2000,20:00,FK Minsk,Dinamo Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/06/2000,18:20,FK Slaviya Mozyr,Naftan Novopolotsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/06/2000,20:30,Dinamo Brest,FK Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,03/06/2000,15:00,FK Gomel,Belshina Bobruisk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,03/06/2000,18:00,FK Smorgon,Energetik-BGU Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,03/06/2000,20:00,Torpedo-BelAZ Zhodino,Shakhter Soligorsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,04/06/2000,16:00,FK Isloch Minsk,Neman Grodno,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,04/06/2000,18:00,FK Slutsk,BATE Borisov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,09/06/2000,18:00,Shakhter Soligorsk,FK Isloch Minsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,09/06/2000,20:00,Dinamo Minsk,Dinamo Brest,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,10/06/2000,16:00,FK Slutsk,Naftan Novopolotsk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,10/06/2000,18:00,FK Minsk,FK Smorgon,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,10/06/2000,20:00,Neman Grodno,FK Slaviya Mozyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,11/06/2000,17:30,Energetik-BGU Minsk,Belshina Bobruisk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,11/06/2000,19:30,FK Gomel,Torpedo-BelAZ Zhodino,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,23/06/2000,20:00,Torpedo-BelAZ Zhodino,Energetik-BGU Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,24/06/2000,16:00,FK Slutsk,Neman Grodno,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,24/06/2000,18:00,FK Isloch Minsk,FK Gomel,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,24/06/2000,20:00,FK Slaviya Mozyr,Shakhter Soligorsk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/06/2000,17:00,Belshina Bobruisk,FK Minsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/06/2000,19:00,FK Smorgon,Dinamo Minsk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/06/2000,21:00,BATE Borisov,Naftan Novopolotsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/06/2000,18:00,Energetik-BGU Minsk,FK Isloch Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/06/2000,20:00,Shakhter Soligorsk,FK Slutsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/07/2000,16:50,FK Minsk,Torpedo-BelAZ Zhodino,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/07/2000,18:30,Dinamo Minsk,Belshina Bobruisk,7,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/07/2000,20:30,Neman Grodno,BATE Borisov,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/07/2000,18:30,Dinamo Brest,FK Smorgon,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/07/2000,20:30,FK Gomel,FK Slaviya Mozyr,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/07/2000,18:30,Torpedo-BelAZ Zhodino,Dinamo Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/07/2000,20:30,BATE Borisov,Shakhter Soligorsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/07/2000,18:30,Naftan Novopolotsk,Neman Grodno,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/07/2000,20:30,FK Slaviya Mozyr,Energetik-BGU Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/07/2000,15:00,FK Isloch Minsk,FK Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/07/2000,17:00,Belshina Bobruisk,Dinamo Brest,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/07/2000,19:00,FK Slutsk,FK Gomel,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,04/08/2000,16:00,Naftan Novopolotsk,Shakhter Soligorsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,04/08/2000,20:00,FK Slaviya Mozyr,FK Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,05/08/2000,16:00,Belshina Bobruisk,FK Smorgon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,05/08/2000,18:00,FK Slutsk,Energetik-BGU Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/08/2000,16:00,FK Isloch Minsk,Dinamo Minsk,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/08/2000,18:00,Torpedo-BelAZ Zhodino,Dinamo Brest,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,11/08/2000,19:00,FK Minsk,FK Slutsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,12/08/2000,18:00,FK Gomel,Naftan Novopolotsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,12/08/2000,20:00,Dinamo Brest,FK Isloch Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,13/08/2000,16:00,FK Smorgon,Torpedo-BelAZ Zhodino,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,13/08/2000,18:00,Dinamo Minsk,FK Slaviya Mozyr,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,18/08/2000,17:30,Naftan Novopolotsk,Energetik-BGU Minsk,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,19/08/2000,16:00,FK Isloch Minsk,FK Smorgon,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,19/08/2000,18:00,Torpedo-BelAZ Zhodino,Belshina Bobruisk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,20/08/2000,15:30,FK Slaviya Mozyr,Dinamo Brest,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,20/08/2000,17:30,FK Slutsk,Dinamo Minsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/08/2000,20:00,Neman Grodno,FK Gomel,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/08/2000,20:00,FK Minsk,Naftan Novopolotsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/08/2000,15:00,Belshina Bobruisk,FK Isloch Minsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/08/2000,17:00,FK Smorgon,FK Slaviya Mozyr,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/08/2000,19:00,Dinamo Brest,FK Slutsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,27/08/2000,15:00,FK Gomel,Shakhter Soligorsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,27/08/2000,17:00,Energetik-BGU Minsk,Neman Grodno,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/09/2000,17:00,FK Isloch Minsk,Torpedo-BelAZ Zhodino,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/09/2000,15:00,Neman Grodno,FK Minsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/09/2000,17:00,Naftan Novopolotsk,Dinamo Minsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/09/2000,19:00,FK Slaviya Mozyr,Belshina Bobruisk,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,03/09/2000,15:00,Shakhter Soligorsk,Energetik-BGU Minsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,03/09/2000,17:00,FK Slutsk,FK Smorgon,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,03/09/2000,19:00,BATE Borisov,Dinamo Brest,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,15/09/2000,20:30,Torpedo-BelAZ Zhodino,FK Slaviya Mozyr,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,16/09/2000,14:00,Belshina Bobruisk,FK Slutsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,16/09/2000,16:00,Dinamo Brest,Naftan Novopolotsk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,16/09/2000,18:00,Energetik-BGU Minsk,FK Gomel,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,17/09/2000,14:30,FK Smorgon,BATE Borisov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,17/09/2000,16:30,FK Minsk,Shakhter Soligorsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,17/09/2000,18:30,Dinamo Minsk,Neman Grodno,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/09/2000,17:30,FK Gomel,FK Minsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/09/2000,19:30,BATE Borisov,Belshina Bobruisk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,23/09/2000,16:00,FK Slutsk,Torpedo-BelAZ Zhodino,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,23/09/2000,18:00,Neman Grodno,Dinamo Brest,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,23/09/2000,21:00,Shakhter Soligorsk,Dinamo Minsk,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,24/09/2000,16:00,Naftan Novopolotsk,FK Smorgon,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,24/09/2000,19:30,FK Slaviya Mozyr,FK Isloch Minsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/09/2000,19:00,BATE Borisov,FK Gomel,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,27/09/2000,19:45,Shakhter Soligorsk,Neman Grodno,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,29/09/2000,18:00,FK Minsk,Energetik-BGU Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/09/2000,16:00,Belshina Bobruisk,Naftan Novopolotsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/09/2000,18:00,Torpedo-BelAZ Zhodino,BATE Borisov,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,30/09/2000,20:00,Dinamo Minsk,FK Gomel,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/10/2000,14:00,FK Isloch Minsk,FK Slutsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/10/2000,16:00,FK Smorgon,Neman Grodno,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,01/10/2000,18:30,Dinamo Brest,Shakhter Soligorsk,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,03/10/2000,19:00,Energetik-BGU Minsk,BATE Borisov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/10/2000,16:00,FK Slutsk,FK Slaviya Mozyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/10/2000,19:00,Shakhter Soligorsk,FK Smorgon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/10/2000,16:00,Energetik-BGU Minsk,Dinamo Minsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/10/2000,18:00,Neman Grodno,Belshina Bobruisk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,07/10/2000,20:00,BATE Borisov,FK Isloch Minsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/10/2000,14:30,Naftan Novopolotsk,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,08/10/2000,16:30,FK Gomel,Dinamo Brest,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,20/10/2000,19:00,Torpedo-BelAZ Zhodino,Neman Grodno,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,21/10/2000,15:00,FK Isloch Minsk,Naftan Novopolotsk,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,21/10/2000,18:30,Dinamo Minsk,FK Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,21/10/2000,20:30,FK Slaviya Mozyr,BATE Borisov,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/10/2000,13:00,FK Smorgon,FK Gomel,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/10/2000,15:00,Belshina Bobruisk,Shakhter Soligorsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,22/10/2000,19:30,Dinamo Brest,Energetik-BGU Minsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/10/2000,19:00,BATE Borisov,FK Minsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,27/10/2000,19:00,Energetik-BGU Minsk,FK Smorgon,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,28/10/2000,14:00,Naftan Novopolotsk,FK Slaviya Mozyr,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,28/10/2000,18:30,Shakhter Soligorsk,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,28/10/2000,20:30,Neman Grodno,FK Isloch Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,29/10/2000,14:00,Belshina Bobruisk,FK Gomel,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,29/10/2000,16:30,FK Minsk,Dinamo Brest,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,29/10/2000,18:30,BATE Borisov,FK Slutsk,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/11/2000,18:45,Dinamo Minsk,BATE Borisov,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,04/11/2000,13:00,Naftan Novopolotsk,FK Slutsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,04/11/2000,15:00,FK Isloch Minsk,Shakhter Soligorsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,04/11/2000,17:30,Torpedo-BelAZ Zhodino,FK Gomel,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,05/11/2000,13:00,Belshina Bobruisk,Energetik-BGU Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,05/11/2000,15:00,FK Smorgon,FK Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,05/11/2000,17:30,FK Slaviya Mozyr,Neman Grodno,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,06/11/2000,16:00,Dinamo Brest,Dinamo Minsk,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,10/11/2000,17:00,Shakhter Soligorsk,FK Slaviya Mozyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,10/11/2000,19:00,FK Gomel,FK Isloch Minsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,11/11/2000,17:30,Dinamo Minsk,FK Smorgon,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,11/11/2000,19:30,Neman Grodno,FK Slutsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,12/11/2000,13:00,Naftan Novopolotsk,BATE Borisov,0,7,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,12/11/2000,15:00,Energetik-BGU Minsk,Torpedo-BelAZ Zhodino,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,12/11/2000,17:00,FK Minsk,Belshina Bobruisk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/11/2000,13:00,FK Isloch Minsk,Energetik-BGU Minsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/11/2000,14:45,FK Slutsk,Shakhter Soligorsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/11/2000,17:00,Torpedo-BelAZ Zhodino,FK Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,25/11/2000,19:00,FK Slaviya Mozyr,FK Gomel,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/11/2000,13:00,Belshina Bobruisk,Dinamo Minsk,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/11/2000,14:45,FK Smorgon,Dinamo Brest,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,26/11/2000,17:00,BATE Borisov,Neman Grodno,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/12/2000,,Dinamo Brest,Belshina Bobruisk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/12/2000,,Energetik-BGU Minsk,FK Slaviya Mozyr,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/12/2000,,FK Minsk,FK Isloch Minsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/12/2000,,Neman Grodno,Naftan Novopolotsk,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/12/2000,,FK Gomel,FK Slutsk,4,5,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/12/2000,,Shakhter Soligorsk,BATE Borisov,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,02/12/2000,14:00,Dinamo Minsk,Torpedo-BelAZ Zhodino,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2023,17/03/2023,18:00,FK Minsk,FK Slaviya Mozyr,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2023_by1.txt
+Belarus,Belarus Premier League,2024,16/03/2000,13:00,FK Minsk,BATE Borisov,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/03/2000,15:00,Neman Grodno,Naftan Novopolotsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/03/2000,17:00,Dinamo Minsk,FK Smorgon,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/03/2000,13:00,Arsenal Dzerzhinsk,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/03/2000,15:00,FK Slutsk,FK Gomel,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/03/2000,17:00,Shakhter Soligorsk,FK Vitebsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/03/2000,17:00,Dnepr Mogilev,Arsenal Dzerzhinsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/03/2000,19:00,Dinamo Brest,FK Smorgon,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/03/2000,14:00,Naftan Novopolotsk,BATE Borisov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/03/2000,16:00,FK Vitebsk,FK Slaviya Mozyr,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/03/2000,18:00,FK Isloch Minsk,Shakhter Soligorsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/03/2000,13:00,FK Gomel,Neman Grodno,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/03/2000,15:00,Torpedo-BelAZ Zhodino,FK Slutsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/03/2000,17:00,FK Minsk,Dinamo Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,05/04/2000,17:00,Arsenal Dzerzhinsk,FK Vitebsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,05/04/2000,19:00,FK Minsk,FK Smorgon,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/04/2000,14:00,FK Slutsk,Dnepr Mogilev,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/04/2000,16:00,BATE Borisov,FK Gomel,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/04/2000,18:00,Shakhter Soligorsk,Dinamo Brest,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,07/04/2000,14:00,FK Slaviya Mozyr,FK Isloch Minsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,07/04/2000,16:00,Neman Grodno,Torpedo-BelAZ Zhodino,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,07/04/2000,18:00,Dinamo Minsk,Naftan Novopolotsk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,12/04/2000,17:30,FK Vitebsk,FK Slutsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,13/04/2000,14:00,Dnepr Mogilev,Neman Grodno,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,13/04/2000,16:00,FK Gomel,Dinamo Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,13/04/2000,18:00,FK Isloch Minsk,Arsenal Dzerzhinsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,13/04/2000,20:00,Torpedo-BelAZ Zhodino,BATE Borisov,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/04/2000,14:00,Naftan Novopolotsk,FK Smorgon,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/04/2000,16:00,Shakhter Soligorsk,FK Slaviya Mozyr,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/04/2000,18:00,Dinamo Brest,FK Minsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,19/04/2000,17:00,FK Smorgon,FK Gomel,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,19/04/2000,19:30,BATE Borisov,Dnepr Mogilev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/04/2000,14:10,FK Minsk,Naftan Novopolotsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/04/2000,16:00,Arsenal Dzerzhinsk,Shakhter Soligorsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/04/2000,18:00,FK Slaviya Mozyr,Dinamo Brest,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/04/2000,14:00,FK Slutsk,FK Isloch Minsk,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/04/2000,16:00,Dinamo Minsk,Torpedo-BelAZ Zhodino,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/04/2000,18:00,Neman Grodno,FK Vitebsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/04/2000,18:30,FK Vitebsk,BATE Borisov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/04/2000,20:30,Dinamo Brest,Naftan Novopolotsk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/04/2000,16:00,FK Isloch Minsk,Neman Grodno,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/04/2000,18:00,Torpedo-BelAZ Zhodino,FK Smorgon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/04/2000,20:15,Dnepr Mogilev,Dinamo Minsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/04/2000,16:00,FK Gomel,FK Minsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/04/2000,18:00,FK Slaviya Mozyr,Arsenal Dzerzhinsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/04/2000,20:00,Shakhter Soligorsk,FK Slutsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/05/2000,16:00,FK Smorgon,Dnepr Mogilev,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/05/2000,18:15,Dinamo Minsk,FK Vitebsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/05/2000,20:30,Neman Grodno,Shakhter Soligorsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,03/05/2000,18:00,FK Minsk,Torpedo-BelAZ Zhodino,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,03/05/2000,20:00,BATE Borisov,FK Isloch Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/05/2000,14:30,Naftan Novopolotsk,FK Gomel,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/05/2000,16:30,FK Slutsk,FK Slaviya Mozyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/05/2000,18:30,Arsenal Dzerzhinsk,Dinamo Brest,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,10/05/2000,19:00,FK Vitebsk,FK Smorgon,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,10/05/2000,21:00,Dnepr Mogilev,FK Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,11/05/2000,17:00,Arsenal Dzerzhinsk,FK Slutsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,11/05/2000,19:00,Shakhter Soligorsk,BATE Borisov,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,11/05/2000,21:00,Dinamo Brest,FK Gomel,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,12/05/2000,16:00,FK Isloch Minsk,Dinamo Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,12/05/2000,18:00,Torpedo-BelAZ Zhodino,Naftan Novopolotsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,12/05/2000,20:00,FK Slaviya Mozyr,Neman Grodno,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/05/2000,18:50,FK Smorgon,FK Isloch Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/05/2000,20:45,Neman Grodno,Arsenal Dzerzhinsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/05/2000,18:55,FK Slutsk,Dinamo Brest,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/05/2000,20:30,BATE Borisov,FK Slaviya Mozyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,18/05/2000,16:00,Naftan Novopolotsk,Dnepr Mogilev,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,18/05/2000,18:00,FK Minsk,FK Vitebsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,18/05/2000,21:00,FK Gomel,Torpedo-BelAZ Zhodino,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,19/05/2000,20:00,Dinamo Minsk,Shakhter Soligorsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/05/2000,16:45,FK Isloch Minsk,FK Minsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/05/2000,18:45,FK Slutsk,Neman Grodno,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/05/2000,19:00,FK Vitebsk,Naftan Novopolotsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/05/2000,21:00,Dinamo Brest,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/05/2000,15:00,Arsenal Dzerzhinsk,BATE Borisov,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/05/2000,17:00,Shakhter Soligorsk,FK Smorgon,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/05/2000,19:00,FK Slaviya Mozyr,Dinamo Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/05/2000,20:00,Dnepr Mogilev,FK Gomel,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/05/2000,19:00,FK Minsk,Shakhter Soligorsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/05/2000,17:30,FK Smorgon,FK Slaviya Mozyr,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/05/2000,19:30,BATE Borisov,FK Slutsk,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/06/2000,16:00,Naftan Novopolotsk,FK Isloch Minsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/06/2000,18:00,Arsenal Dzerzhinsk,Dinamo Minsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/06/2000,20:00,Neman Grodno,Dinamo Brest,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/06/2000,16:00,Torpedo-BelAZ Zhodino,Dnepr Mogilev,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/06/2000,19:00,FK Gomel,FK Vitebsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/06/2000,18:00,FK Isloch Minsk,FK Gomel,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/06/2000,19:45,FK Vitebsk,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,15/06/2000,16:00,FK Slutsk,Dinamo Minsk,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,15/06/2000,18:00,Dinamo Brest,Dnepr Mogilev,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,15/06/2000,20:00,Neman Grodno,BATE Borisov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/06/2000,16:00,Arsenal Dzerzhinsk,FK Smorgon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/06/2000,18:00,Shakhter Soligorsk,Naftan Novopolotsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/06/2000,20:00,FK Slaviya Mozyr,FK Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/06/2000,18:00,FK Smorgon,FK Slutsk,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/06/2000,20:00,FK Gomel,Shakhter Soligorsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,22/06/2000,16:00,Naftan Novopolotsk,FK Slaviya Mozyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,22/06/2000,18:00,FK Minsk,Arsenal Dzerzhinsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,22/06/2000,20:00,BATE Borisov,Dinamo Brest,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/06/2000,16:00,Dnepr Mogilev,FK Vitebsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/06/2000,18:00,Torpedo-BelAZ Zhodino,FK Isloch Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/06/2000,20:00,Dinamo Minsk,Neman Grodno,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/06/2000,19:00,FK Slaviya Mozyr,FK Gomel,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/06/2000,20:45,Dinamo Brest,FK Vitebsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/06/2000,16:00,Shakhter Soligorsk,Torpedo-BelAZ Zhodino,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/06/2000,18:00,Neman Grodno,FK Smorgon,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/06/2000,20:00,BATE Borisov,Dinamo Minsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/06/2000,16:00,FK Slutsk,FK Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/06/2000,18:00,FK Isloch Minsk,Dnepr Mogilev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/06/2000,20:00,Arsenal Dzerzhinsk,Naftan Novopolotsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/07/2000,20:00,Dinamo Minsk,Dinamo Brest,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,05/07/2000,21:00,Torpedo-BelAZ Zhodino,FK Slaviya Mozyr,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/07/2000,17:00,FK Smorgon,BATE Borisov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/07/2000,19:00,FK Vitebsk,FK Isloch Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/07/2000,21:00,FK Gomel,Arsenal Dzerzhinsk,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,07/07/2000,16:00,FK Minsk,Neman Grodno,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,07/07/2000,18:00,Naftan Novopolotsk,FK Slutsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,07/07/2000,20:00,Dnepr Mogilev,Shakhter Soligorsk,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/08/2000,18:30,FK Vitebsk,Shakhter Soligorsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/08/2000,20:30,BATE Borisov,FK Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,03/08/2000,16:30,FK Gomel,FK Slutsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,03/08/2000,20:00,Dnepr Mogilev,FK Slaviya Mozyr,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/08/2000,17:30,Dinamo Brest,FK Isloch Minsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/08/2000,19:30,Torpedo-BelAZ Zhodino,Arsenal Dzerzhinsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,09/08/2000,18:30,FK Slaviya Mozyr,FK Vitebsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,10/08/2000,15:00,BATE Borisov,Naftan Novopolotsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,10/08/2000,17:00,FK Smorgon,Dinamo Brest,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,10/08/2000,19:00,Shakhter Soligorsk,FK Isloch Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,11/08/2000,15:30,FK Slutsk,Torpedo-BelAZ Zhodino,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,11/08/2000,17:30,Arsenal Dzerzhinsk,Dnepr Mogilev,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,11/08/2000,19:30,Neman Grodno,FK Gomel,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/08/2000,19:00,Dinamo Brest,Shakhter Soligorsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/08/2000,21:00,FK Vitebsk,Arsenal Dzerzhinsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/08/2000,17:00,FK Isloch Minsk,FK Slaviya Mozyr,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/08/2000,19:00,Dnepr Mogilev,FK Slutsk,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,17/08/2000,21:00,Torpedo-BelAZ Zhodino,Neman Grodno,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,18/08/2000,17:00,FK Smorgon,FK Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,18/08/2000,19:00,FK Gomel,BATE Borisov,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/08/2000,18:00,FK Slutsk,FK Vitebsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/08/2000,20:00,Arsenal Dzerzhinsk,FK Isloch Minsk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/08/2000,16:00,FK Minsk,Dinamo Brest,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/08/2000,18:00,FK Smorgon,Naftan Novopolotsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/08/2000,20:00,FK Slaviya Mozyr,Shakhter Soligorsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,25/08/2000,17:30,Neman Grodno,Dnepr Mogilev,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,25/08/2000,20:00,BATE Borisov,Torpedo-BelAZ Zhodino,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/08/2000,18:45,Dinamo Brest,FK Slaviya Mozyr,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/08/2000,20:45,FK Gomel,FK Smorgon,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/08/2000,15:00,Naftan Novopolotsk,FK Minsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/08/2000,17:00,Shakhter Soligorsk,Arsenal Dzerzhinsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,31/08/2000,19:00,FK Vitebsk,Neman Grodno,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/09/2000,15:30,FK Isloch Minsk,FK Slutsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/09/2000,17:30,Dnepr Mogilev,BATE Borisov,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,12/09/2000,19:00,Dinamo Minsk,FK Gomel,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,13/09/2000,17:00,FK Slutsk,Shakhter Soligorsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/09/2000,15:00,FK Smorgon,Torpedo-BelAZ Zhodino,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/09/2000,17:00,Arsenal Dzerzhinsk,FK Slaviya Mozyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,14/09/2000,21:00,Neman Grodno,FK Isloch Minsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,15/09/2000,16:00,Naftan Novopolotsk,Dinamo Brest,3,6,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,15/09/2000,17:30,BATE Borisov,FK Vitebsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/09/2000,17:00,FK Minsk,FK Gomel,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,16/09/2000,20:30,Dinamo Minsk,Dnepr Mogilev,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/09/2000,18:00,Torpedo-BelAZ Zhodino,FK Minsk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/09/2000,20:00,FK Vitebsk,Dinamo Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/09/2000,15:00,FK Gomel,Naftan Novopolotsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/09/2000,17:00,Shakhter Soligorsk,Neman Grodno,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,21/09/2000,20:00,FK Slaviya Mozyr,FK Slutsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,22/09/2000,15:00,FK Isloch Minsk,BATE Borisov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,22/09/2000,17:00,Dnepr Mogilev,FK Smorgon,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,22/09/2000,19:30,Dinamo Brest,Arsenal Dzerzhinsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/09/2000,19:30,Dinamo Minsk,FK Minsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,25/09/2000,16:30,Naftan Novopolotsk,Neman Grodno,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/09/2000,18:30,BATE Borisov,Shakhter Soligorsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/09/2000,20:30,FK Gomel,Dinamo Brest,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/09/2000,14:00,FK Slutsk,Arsenal Dzerzhinsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/09/2000,16:00,FK Smorgon,FK Vitebsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/09/2000,18:00,Dinamo Minsk,FK Isloch Minsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/09/2000,14:00,Naftan Novopolotsk,Torpedo-BelAZ Zhodino,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/09/2000,16:00,FK Minsk,Dnepr Mogilev,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/09/2000,19:45,Neman Grodno,FK Slaviya Mozyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/10/2000,18:00,Dinamo Brest,FK Slutsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,04/10/2000,20:00,FK Vitebsk,FK Minsk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,05/10/2000,14:00,FK Isloch Minsk,FK Smorgon,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,05/10/2000,17:00,Torpedo-BelAZ Zhodino,FK Gomel,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,05/10/2000,21:00,FK Slaviya Mozyr,BATE Borisov,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/10/2000,15:00,Arsenal Dzerzhinsk,Neman Grodno,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/10/2000,17:00,Dnepr Mogilev,Naftan Novopolotsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,06/10/2000,20:00,Shakhter Soligorsk,Dinamo Minsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,13/10/2000,15:00,Naftan Novopolotsk,Dinamo Minsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,19/10/2000,13:00,FK Smorgon,Shakhter Soligorsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,19/10/2000,15:00,Naftan Novopolotsk,FK Vitebsk,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,19/10/2000,17:00,Neman Grodno,FK Slutsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,19/10/2000,21:00,Dinamo Minsk,FK Slaviya Mozyr,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/10/2000,13:00,BATE Borisov,Arsenal Dzerzhinsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/10/2000,15:00,FK Minsk,FK Isloch Minsk,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/10/2000,17:00,FK Gomel,Dnepr Mogilev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,20/10/2000,20:00,Torpedo-BelAZ Zhodino,Dinamo Brest,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,25/10/2000,19:00,FK Slaviya Mozyr,FK Smorgon,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/10/2000,15:00,FK Slutsk,BATE Borisov,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/10/2000,17:00,Dinamo Brest,Neman Grodno,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/10/2000,21:00,Dnepr Mogilev,Torpedo-BelAZ Zhodino,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/10/2000,14:00,FK Isloch Minsk,Naftan Novopolotsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/10/2000,16:00,FK Vitebsk,FK Gomel,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,27/10/2000,18:00,Shakhter Soligorsk,FK Minsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,29/10/2000,19:00,Dinamo Minsk,Arsenal Dzerzhinsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/11/2000,18:15,Dnepr Mogilev,Dinamo Brest,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/11/2000,14:30,FK Minsk,FK Slaviya Mozyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/11/2000,16:30,BATE Borisov,Neman Grodno,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/11/2000,18:30,Dinamo Minsk,FK Slutsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/11/2000,20:30,Torpedo-BelAZ Zhodino,FK Vitebsk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,03/11/2000,13:00,Naftan Novopolotsk,Shakhter Soligorsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,03/11/2000,15:00,FK Smorgon,Arsenal Dzerzhinsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,03/11/2000,17:00,FK Gomel,FK Isloch Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,08/11/2000,18:00,FK Vitebsk,Dnepr Mogilev,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,08/11/2000,20:00,FK Slaviya Mozyr,Naftan Novopolotsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,09/11/2000,14:00,FK Slutsk,FK Smorgon,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,09/11/2000,16:00,Arsenal Dzerzhinsk,FK Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,09/11/2000,18:30,Dinamo Brest,BATE Borisov,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,10/11/2000,14:00,FK Isloch Minsk,Torpedo-BelAZ Zhodino,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,10/11/2000,16:00,Shakhter Soligorsk,FK Gomel,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,11/11/2000,19:00,Neman Grodno,Dinamo Minsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,22/11/2000,19:10,Torpedo-BelAZ Zhodino,Dinamo Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/11/2000,13:00,FK Smorgon,Neman Grodno,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/11/2000,15:00,FK Minsk,FK Slutsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,23/11/2000,17:00,Dnepr Mogilev,FK Isloch Minsk,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/11/2000,13:00,Naftan Novopolotsk,Arsenal Dzerzhinsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/11/2000,14:10,FK Vitebsk,Dinamo Brest,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,24/11/2000,18:30,FK Gomel,FK Slaviya Mozyr,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,25/11/2000,20:00,Dinamo Minsk,BATE Borisov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,26/11/2000,19:00,Torpedo-BelAZ Zhodino,Shakhter Soligorsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,28/11/2000,18:15,BATE Borisov,FK Smorgon,7,4,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/11/2000,,FK Slutsk,Naftan Novopolotsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,30/11/2000,14:10,Arsenal Dzerzhinsk,FK Gomel,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/12/2000,,Shakhter Soligorsk,Dnepr Mogilev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/12/2000,,FK Slaviya Mozyr,Torpedo-BelAZ Zhodino,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/12/2000,14:00,Neman Grodno,FK Minsk,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,01/12/2000,16:00,FK Isloch Minsk,FK Vitebsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,02/12/2000,14:00,FK Smorgon,Dinamo Minsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,07/12/2000,14:30,Dinamo Brest,Dinamo Minsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,15/03/2024,17:00,FK Isloch Minsk,Dinamo Brest,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2024,15/03/2024,19:00,FK Slaviya Mozyr,Dnepr Mogilev,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2024_by1.txt
+Belarus,Belarus Premier League,2025,14/03/2000,19:00,FK Isloch Minsk,FK Slaviya Mozyr,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/03/2000,13:00,FK Gomel,Torpedo-BelAZ Zhodino,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/03/2000,15:00,Neman Grodno,FK Molodechno,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/03/2000,17:00,FK Vitebsk,BATE Borisov,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/03/2000,13:00,Arsenal Dzerzhinsk,Dinamo Brest,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/03/2000,15:00,FK Slutsk,FK Maxline Vitebsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/03/2000,17:00,Dinamo Minsk,FK Smorgon,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,28/03/2000,,Naftan Novopolotsk,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,28/03/2000,,Torpedo-BelAZ Zhodino,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,28/03/2000,,Neman Grodno,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,28/03/2000,18:00,FK Slaviya Mozyr,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,28/03/2000,20:00,BATE Borisov,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/03/2000,14:00,FK Maxline Vitebsk,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/03/2000,16:00,FK Smorgon,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/03/2000,18:00,FK Minsk,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,FK Vitebsk,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,FK Isloch Minsk,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,FK Molodechno,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,FK Gomel,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,Dinamo Minsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,FK Slutsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,Arsenal Dzerzhinsk,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,04/04/2000,,Dinamo Brest,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,Naftan Novopolotsk,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,FK Smorgon,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,Torpedo-BelAZ Zhodino,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,Neman Grodno,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,FK Slaviya Mozyr,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,BATE Borisov,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,FK Minsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,11/04/2000,,FK Vitebsk,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,FK Isloch Minsk,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,FK Molodechno,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,FK Gomel,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,Dinamo Minsk,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,FK Slutsk,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,Arsenal Dzerzhinsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,Dinamo Brest,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,18/04/2000,,FK Maxline Vitebsk,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,Naftan Novopolotsk,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,Torpedo-BelAZ Zhodino,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,Neman Grodno,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,FK Slaviya Mozyr,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,BATE Borisov,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,FK Minsk,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,FK Vitebsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,25/04/2000,,FK Isloch Minsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,FK Molodechno,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,FK Gomel,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,Dinamo Minsk,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,FK Slutsk,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,Arsenal Dzerzhinsk,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,Dinamo Brest,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,FK Maxline Vitebsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/05/2000,,FK Smorgon,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,Naftan Novopolotsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,Neman Grodno,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,FK Slaviya Mozyr,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,BATE Borisov,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,FK Minsk,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,FK Vitebsk,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,FK Isloch Minsk,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,09/05/2000,,FK Molodechno,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,FK Gomel,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,Dinamo Minsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,FK Slutsk,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,Arsenal Dzerzhinsk,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,Dinamo Brest,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,FK Maxline Vitebsk,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,FK Smorgon,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,16/05/2000,,Torpedo-BelAZ Zhodino,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,Naftan Novopolotsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,FK Slaviya Mozyr,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,BATE Borisov,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,FK Minsk,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,FK Vitebsk,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,FK Isloch Minsk,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,FK Molodechno,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,23/05/2000,,FK Gomel,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,Dinamo Minsk,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,FK Slutsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,Arsenal Dzerzhinsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,Dinamo Brest,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,FK Maxline Vitebsk,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,FK Smorgon,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,Torpedo-BelAZ Zhodino,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/05/2000,,Neman Grodno,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,Naftan Novopolotsk,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,BATE Borisov,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,FK Minsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,FK Vitebsk,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,FK Isloch Minsk,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,FK Molodechno,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,FK Gomel,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/06/2000,,Dinamo Minsk,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,FK Slutsk,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,Arsenal Dzerzhinsk,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,Dinamo Brest,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,FK Maxline Vitebsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,FK Smorgon,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,Torpedo-BelAZ Zhodino,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,Neman Grodno,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,20/06/2000,,FK Slaviya Mozyr,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,Naftan Novopolotsk,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,FK Minsk,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,FK Vitebsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,FK Isloch Minsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,FK Molodechno,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,FK Gomel,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,Dinamo Minsk,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,27/06/2000,,FK Slutsk,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,Arsenal Dzerzhinsk,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,Dinamo Brest,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,FK Maxline Vitebsk,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,FK Smorgon,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,Torpedo-BelAZ Zhodino,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,Neman Grodno,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,FK Slaviya Mozyr,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/07/2000,,BATE Borisov,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,Naftan Novopolotsk,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,BATE Borisov,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,FK Slaviya Mozyr,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,FK Molodechno,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,Torpedo-BelAZ Zhodino,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,FK Smorgon,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,FK Maxline Vitebsk,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,01/08/2000,,Dinamo Brest,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,Dinamo Brest,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,Arsenal Dzerzhinsk,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,FK Slutsk,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,Dinamo Minsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,FK Gomel,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,FK Molodechno,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,FK Isloch Minsk,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,08/08/2000,,FK Vitebsk,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,Naftan Novopolotsk,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,FK Minsk,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,BATE Borisov,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,FK Slaviya Mozyr,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,Neman Grodno,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,Torpedo-BelAZ Zhodino,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,FK Smorgon,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,15/08/2000,,FK Maxline Vitebsk,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,FK Maxline Vitebsk,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,Dinamo Brest,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,Arsenal Dzerzhinsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,FK Slutsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,Dinamo Minsk,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,FK Gomel,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,FK Molodechno,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/08/2000,,FK Isloch Minsk,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,Naftan Novopolotsk,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,FK Vitebsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,FK Minsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,BATE Borisov,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,FK Slaviya Mozyr,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,Neman Grodno,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,Torpedo-BelAZ Zhodino,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/08/2000,,FK Smorgon,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,FK Smorgon,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,FK Maxline Vitebsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,Dinamo Brest,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,Arsenal Dzerzhinsk,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,FK Slutsk,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,Dinamo Minsk,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,FK Gomel,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,12/09/2000,,FK Molodechno,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,Naftan Novopolotsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,FK Isloch Minsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,FK Vitebsk,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,FK Minsk,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,BATE Borisov,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,FK Slaviya Mozyr,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,Neman Grodno,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,19/09/2000,,Torpedo-BelAZ Zhodino,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,Torpedo-BelAZ Zhodino,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,FK Smorgon,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,FK Maxline Vitebsk,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,Dinamo Brest,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,Arsenal Dzerzhinsk,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,FK Slutsk,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,Dinamo Minsk,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,26/09/2000,,FK Gomel,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,Naftan Novopolotsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,FK Molodechno,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,FK Isloch Minsk,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,FK Vitebsk,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,FK Minsk,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,BATE Borisov,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,FK Slaviya Mozyr,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,03/10/2000,,Neman Grodno,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,Neman Grodno,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,Torpedo-BelAZ Zhodino,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,FK Smorgon,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,FK Maxline Vitebsk,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,Dinamo Brest,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,Arsenal Dzerzhinsk,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,FK Slutsk,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,17/10/2000,,Dinamo Minsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,Naftan Novopolotsk,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,FK Gomel,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,FK Molodechno,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,FK Isloch Minsk,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,FK Vitebsk,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,FK Minsk,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,BATE Borisov,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,24/10/2000,,FK Slaviya Mozyr,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,FK Slaviya Mozyr,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,Neman Grodno,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,Torpedo-BelAZ Zhodino,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,FK Smorgon,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,FK Maxline Vitebsk,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,Dinamo Brest,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,Arsenal Dzerzhinsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,31/10/2000,,FK Slutsk,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,Naftan Novopolotsk,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,Dinamo Minsk,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,FK Gomel,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,FK Molodechno,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,FK Isloch Minsk,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,FK Vitebsk,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,FK Minsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,07/11/2000,,BATE Borisov,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,BATE Borisov,Naftan Novopolotsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,FK Slaviya Mozyr,FK Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,Neman Grodno,FK Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,Torpedo-BelAZ Zhodino,FK Isloch Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,FK Smorgon,FK Molodechno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,FK Maxline Vitebsk,FK Gomel,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,Dinamo Brest,Dinamo Minsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,22/11/2000,,Arsenal Dzerzhinsk,FK Slutsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,Naftan Novopolotsk,Arsenal Dzerzhinsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,FK Slutsk,Dinamo Brest,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,Dinamo Minsk,FK Maxline Vitebsk,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,FK Gomel,FK Smorgon,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,FK Molodechno,Torpedo-BelAZ Zhodino,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,FK Isloch Minsk,Neman Grodno,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,FK Vitebsk,FK Slaviya Mozyr,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,29/11/2000,,FK Minsk,BATE Borisov,,,,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt
+Belarus,Belarus Premier League,2025,13/03/2025,19:00,FK Minsk,Naftan Novopolotsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/belarus/2025_by1.txt

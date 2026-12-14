@@ -1,0 +1,361 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Croatia,Croatia HNL,2023/2024,21/07/2023,20:00,Dinamo Zagreb,Hajduk Split,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,22/07/2023,18:55,HNK Rijeka,NK Rudeš,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,22/07/2023,21:00,NK Osijek,Slaven Belupo,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,23/07/2023,18:55,HNK Gorica,NK Varaždin,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,23/07/2023,21:00,Lokomotiva Zagreb,NK Istra 1961,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,28/07/2023,20:00,NK Varaždin,Slaven Belupo,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,29/07/2023,18:55,HNK Gorica,Lokomotiva Zagreb,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,29/07/2023,21:00,NK Istra 1961,Dinamo Zagreb,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,30/07/2023,18:55,NK Rudeš,NK Osijek,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,30/07/2023,21:00,Hajduk Split,HNK Rijeka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/08/2023,20:00,Lokomotiva Zagreb,NK Varaždin,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,05/08/2023,18:45,Slaven Belupo,NK Rudeš,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,05/08/2023,21:00,Dinamo Zagreb,HNK Gorica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,06/08/2023,21:00,HNK Rijeka,NK Istra 1961,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,12/08/2023,20:00,NK Varaždin,NK Rudeš,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,13/08/2023,18:55,NK Istra 1961,NK Osijek,4,4,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,13/08/2023,21:05,Hajduk Split,Slaven Belupo,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,19/08/2023,18:30,Slaven Belupo,NK Istra 1961,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,20/08/2023,18:50,NK Rudeš,Hajduk Split,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,20/08/2023,21:00,NK Osijek,HNK Gorica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,20/08/2023,21:05,HNK Rijeka,Lokomotiva Zagreb,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,25/08/2023,20:00,HNK Gorica,Slaven Belupo,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/08/2023,19:00,NK Varaždin,Hajduk Split,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/08/2023,21:05,Lokomotiva Zagreb,NK Osijek,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,27/08/2023,18:30,NK Istra 1961,NK Rudeš,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,27/08/2023,21:05,Dinamo Zagreb,HNK Rijeka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,01/09/2023,20:00,Slaven Belupo,Lokomotiva Zagreb,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/09/2023,19:00,NK Rudeš,HNK Gorica,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/09/2023,21:05,Hajduk Split,NK Istra 1961,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/09/2023,18:30,HNK Rijeka,NK Varaždin,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/09/2023,21:05,NK Osijek,Dinamo Zagreb,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,15/09/2023,18:00,Lokomotiva Zagreb,NK Rudeš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,16/09/2023,17:00,Dinamo Zagreb,Slaven Belupo,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,16/09/2023,19:30,HNK Rijeka,NK Osijek,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/09/2023,17:00,HNK Gorica,Hajduk Split,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/09/2023,19:15,NK Varaždin,NK Istra 1961,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,22/09/2023,18:00,NK Osijek,NK Varaždin,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,23/09/2023,17:00,NK Istra 1961,HNK Gorica,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,23/09/2023,19:15,Hajduk Split,Lokomotiva Zagreb,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,24/09/2023,17:00,Slaven Belupo,HNK Rijeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,24/09/2023,19:15,NK Rudeš,Dinamo Zagreb,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,30/09/2023,17:00,NK Varaždin,HNK Gorica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,30/09/2023,19:15,Slaven Belupo,NK Osijek,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,01/10/2023,15:15,NK Rudeš,HNK Rijeka,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,01/10/2023,18:00,Hajduk Split,Dinamo Zagreb,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/10/2023,18:00,NK Istra 1961,Lokomotiva Zagreb,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,06/10/2023,18:00,Slaven Belupo,NK Varaždin,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,07/10/2023,16:00,NK Osijek,NK Rudeš,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,07/10/2023,18:30,HNK Rijeka,Hajduk Split,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,08/10/2023,15:00,Lokomotiva Zagreb,HNK Gorica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,08/10/2023,17:15,Dinamo Zagreb,NK Istra 1961,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,20/10/2023,18:00,NK Rudeš,Slaven Belupo,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,21/10/2023,16:00,NK Varaždin,Lokomotiva Zagreb,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,21/10/2023,18:10,HNK Gorica,Dinamo Zagreb,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,22/10/2023,15:00,NK Istra 1961,HNK Rijeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,22/10/2023,18:00,Hajduk Split,NK Osijek,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,27/10/2023,18:00,Slaven Belupo,Hajduk Split,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,28/10/2023,16:00,NK Rudeš,NK Varaždin,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,28/10/2023,18:10,NK Osijek,NK Istra 1961,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,29/10/2023,15:00,HNK Rijeka,HNK Gorica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,29/10/2023,17:10,Dinamo Zagreb,Lokomotiva Zagreb,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/11/2023,18:00,Lokomotiva Zagreb,HNK Rijeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/11/2023,16:00,HNK Gorica,NK Osijek,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/11/2023,18:10,Hajduk Split,NK Rudeš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,05/11/2023,15:00,NK Varaždin,Dinamo Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,05/11/2023,17:10,NK Istra 1961,Slaven Belupo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,08/11/2023,17:00,NK Osijek,Hajduk Split,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/11/2023,18:00,Slaven Belupo,HNK Gorica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,11/11/2023,16:00,NK Rudeš,NK Istra 1961,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,11/11/2023,18:10,NK Osijek,Lokomotiva Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,12/11/2023,16:30,Hajduk Split,NK Varaždin,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,12/11/2023,19:00,HNK Rijeka,Dinamo Zagreb,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,24/11/2023,18:00,Lokomotiva Zagreb,Slaven Belupo,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,25/11/2023,15:00,NK Varaždin,HNK Rijeka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,25/11/2023,17:30,Dinamo Zagreb,NK Osijek,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/11/2023,15:00,NK Istra 1961,Hajduk Split,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/11/2023,17:10,HNK Gorica,NK Rudeš,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,01/12/2023,17:00,NK Istra 1961,NK Varaždin,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/12/2023,15:00,NK Osijek,HNK Rijeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/12/2023,17:30,Hajduk Split,HNK Gorica,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/12/2023,15:00,NK Rudeš,Lokomotiva Zagreb,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/12/2023,17:00,Slaven Belupo,Dinamo Zagreb,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,08/12/2023,17:30,Lokomotiva Zagreb,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,09/12/2023,14:50,HNK Gorica,NK Istra 1961,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,09/12/2023,17:00,Dinamo Zagreb,NK Rudeš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/12/2023,15:00,NK Varaždin,NK Osijek,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/12/2023,17:10,HNK Rijeka,Slaven Belupo,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,15/12/2023,17:00,HNK Gorica,NK Varaždin,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,16/12/2023,14:50,Lokomotiva Zagreb,NK Istra 1961,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,16/12/2023,17:00,HNK Rijeka,NK Rudeš,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/12/2023,14:30,NK Osijek,Slaven Belupo,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/12/2023,17:15,Dinamo Zagreb,Hajduk Split,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,23/01/2024,17:00,Dinamo Zagreb,Lokomotiva Zagreb,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,24/01/2024,17:00,HNK Gorica,HNK Rijeka,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/01/2024,17:00,NK Varaždin,Slaven Belupo,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,27/01/2024,14:50,NK Osijek,NK Rudeš,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,27/01/2024,17:00,NK Istra 1961,Dinamo Zagreb,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,28/01/2024,15:00,HNK Gorica,Lokomotiva Zagreb,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,28/01/2024,17:45,Hajduk Split,HNK Rijeka,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/02/2024,17:00,Lokomotiva Zagreb,NK Varaždin,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/02/2024,14:50,Slaven Belupo,NK Rudeš,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/02/2024,17:30,NK Osijek,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/02/2024,15:00,HNK Rijeka,NK Istra 1961,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/02/2024,17:15,Dinamo Zagreb,HNK Gorica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,09/02/2024,17:00,NK Varaždin,NK Rudeš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/02/2024,15:00,NK Istra 1961,NK Osijek,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/02/2024,17:10,Lokomotiva Zagreb,Dinamo Zagreb,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,11/02/2024,15:00,Hajduk Split,Slaven Belupo,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,11/02/2024,17:10,HNK Gorica,HNK Rijeka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,16/02/2024,17:00,Slaven Belupo,NK Istra 1961,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/02/2024,15:00,HNK Rijeka,Lokomotiva Zagreb,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/02/2024,17:10,NK Rudeš,Hajduk Split,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,18/02/2024,15:00,NK Osijek,HNK Gorica,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,18/02/2024,17:10,Dinamo Zagreb,NK Varaždin,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,23/02/2024,17:00,Lokomotiva Zagreb,NK Osijek,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,24/02/2024,15:00,NK Varaždin,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,24/02/2024,17:10,NK Istra 1961,NK Rudeš,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,25/02/2024,15:00,Dinamo Zagreb,HNK Rijeka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,25/02/2024,17:30,HNK Gorica,Slaven Belupo,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/03/2024,15:00,Slaven Belupo,Lokomotiva Zagreb,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,02/03/2024,17:10,Hajduk Split,NK Istra 1961,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/03/2024,15:00,HNK Rijeka,NK Varaždin,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/03/2024,17:30,NK Osijek,Dinamo Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/03/2024,17:00,NK Rudeš,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,08/03/2024,17:00,NK Varaždin,NK Istra 1961,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,09/03/2024,15:00,Lokomotiva Zagreb,NK Rudeš,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,09/03/2024,17:10,HNK Gorica,Hajduk Split,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/03/2024,15:00,HNK Rijeka,NK Osijek,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/03/2024,17:30,Dinamo Zagreb,Slaven Belupo,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,15/03/2024,17:00,NK Osijek,NK Varaždin,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,16/03/2024,15:00,Slaven Belupo,HNK Rijeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,16/03/2024,17:10,Hajduk Split,Lokomotiva Zagreb,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/03/2024,15:00,NK Istra 1961,HNK Gorica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/03/2024,17:10,NK Rudeš,Dinamo Zagreb,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,29/03/2024,15:50,NK Istra 1961,Lokomotiva Zagreb,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,29/03/2024,18:00,Slaven Belupo,NK Osijek,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,30/03/2024,14:50,NK Varaždin,HNK Gorica,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,30/03/2024,17:00,NK Rudeš,HNK Rijeka,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,30/03/2024,19:30,Hajduk Split,Dinamo Zagreb,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,05/04/2024,16:30,NK Rudeš,NK Osijek,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,06/04/2024,16:50,Lokomotiva Zagreb,HNK Gorica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,06/04/2024,19:00,Slaven Belupo,NK Varaždin,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,07/04/2024,17:00,Dinamo Zagreb,NK Istra 1961,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,07/04/2024,19:30,HNK Rijeka,Hajduk Split,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,12/04/2024,17:00,NK Rudeš,Slaven Belupo,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,13/04/2024,16:50,NK Varaždin,Lokomotiva Zagreb,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,13/04/2024,19:00,HNK Gorica,Dinamo Zagreb,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,14/04/2024,16:30,Hajduk Split,NK Osijek,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,14/04/2024,19:00,NK Istra 1961,HNK Rijeka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/04/2024,17:00,Dinamo Zagreb,NK Varaždin,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,20/04/2024,17:00,NK Osijek,NK Istra 1961,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,20/04/2024,19:10,Slaven Belupo,Hajduk Split,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,21/04/2024,17:00,Lokomotiva Zagreb,Dinamo Zagreb,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,21/04/2024,19:30,HNK Rijeka,HNK Gorica,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,22/04/2024,17:00,NK Rudeš,NK Varaždin,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/04/2024,18:00,NK Istra 1961,Slaven Belupo,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,27/04/2024,17:00,NK Varaždin,Dinamo Zagreb,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,27/04/2024,19:10,Hajduk Split,NK Rudeš,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,28/04/2024,17:00,HNK Gorica,NK Osijek,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,28/04/2024,19:30,Lokomotiva Zagreb,HNK Rijeka,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,03/05/2024,17:00,NK Rudeš,NK Istra 1961,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/05/2024,17:00,Slaven Belupo,HNK Gorica,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,04/05/2024,19:30,NK Osijek,Lokomotiva Zagreb,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,05/05/2024,17:00,Hajduk Split,NK Varaždin,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,05/05/2024,19:30,HNK Rijeka,Dinamo Zagreb,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,10/05/2024,18:00,HNK Gorica,NK Rudeš,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,11/05/2024,17:00,NK Varaždin,HNK Rijeka,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,11/05/2024,19:30,Dinamo Zagreb,NK Osijek,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,12/05/2024,17:00,Lokomotiva Zagreb,Slaven Belupo,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,12/05/2024,19:10,NK Istra 1961,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,17/05/2024,18:00,NK Istra 1961,NK Varaždin,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,18/05/2024,17:00,NK Rudeš,Lokomotiva Zagreb,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,18/05/2024,19:10,Slaven Belupo,Dinamo Zagreb,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,19/05/2024,17:00,Hajduk Split,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,19/05/2024,19:30,NK Osijek,HNK Rijeka,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,24/05/2024,18:00,HNK Gorica,NK Istra 1961,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,25/05/2024,17:00,NK Varaždin,NK Osijek,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,25/05/2024,19:10,Lokomotiva Zagreb,Hajduk Split,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/05/2024,15:00,HNK Rijeka,Slaven Belupo,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2023/2024,26/05/2024,17:30,Dinamo Zagreb,NK Rudeš,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2023-24_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/08/2024,21:00,Dinamo Zagreb,NK Istra 1961,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,03/08/2024,21:00,HNK Gorica,NK Varaždin,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,04/08/2024,,NK Osijek,HNK Šibenik,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,04/08/2024,18:50,HNK Rijeka,Lokomotiva Zagreb,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,04/08/2024,21:00,Hajduk Split,Slaven Belupo,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/08/2024,18:30,HNK Šibenik,Slaven Belupo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,10/08/2024,21:00,NK Istra 1961,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,11/08/2024,,NK Varaždin,HNK Rijeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,11/08/2024,18:30,Lokomotiva Zagreb,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,11/08/2024,21:00,NK Osijek,Dinamo Zagreb,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,16/08/2024,21:00,Dinamo Zagreb,HNK Šibenik,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,17/08/2024,21:00,Slaven Belupo,Lokomotiva Zagreb,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/08/2024,,HNK Rijeka,NK Istra 1961,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/08/2024,18:50,Hajduk Split,NK Varaždin,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/08/2024,21:00,HNK Gorica,NK Osijek,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/08/2024,20:00,Lokomotiva Zagreb,HNK Šibenik,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,24/08/2024,18:15,NK Varaždin,Slaven Belupo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,24/08/2024,20:30,Dinamo Zagreb,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/08/2024,18:15,NK Istra 1961,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/08/2024,20:45,NK Osijek,HNK Rijeka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,30/08/2024,20:00,HNK Gorica,HNK Šibenik,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,31/08/2024,18:15,Slaven Belupo,NK Istra 1961,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,31/08/2024,20:45,Hajduk Split,NK Osijek,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/09/2024,18:15,Lokomotiva Zagreb,NK Varaždin,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/09/2024,20:45,HNK Rijeka,Dinamo Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,13/09/2024,20:00,Dinamo Zagreb,Hajduk Split,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,14/09/2024,17:30,NK Istra 1961,Lokomotiva Zagreb,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,14/09/2024,20:00,HNK Gorica,HNK Rijeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/09/2024,17:30,NK Osijek,Slaven Belupo,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/09/2024,20:00,HNK Šibenik,NK Varaždin,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,20/09/2024,18:00,NK Varaždin,NK Istra 1961,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,21/09/2024,17:30,Slaven Belupo,Dinamo Zagreb,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,21/09/2024,20:00,Hajduk Split,HNK Gorica,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/09/2024,17:30,Lokomotiva Zagreb,NK Osijek,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/09/2024,20:00,HNK Rijeka,HNK Šibenik,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,27/09/2024,18:00,HNK Šibenik,NK Istra 1961,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,28/09/2024,20:00,Dinamo Zagreb,Lokomotiva Zagreb,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,29/09/2024,17:30,NK Osijek,NK Varaždin,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,29/09/2024,20:00,HNK Rijeka,Hajduk Split,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,30/09/2024,16:00,HNK Gorica,Slaven Belupo,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,04/10/2024,18:00,NK Istra 1961,NK Osijek,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,05/10/2024,16:00,Lokomotiva Zagreb,HNK Gorica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,05/10/2024,18:30,Slaven Belupo,HNK Rijeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,06/10/2024,16:00,NK Varaždin,Dinamo Zagreb,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,06/10/2024,18:30,Hajduk Split,HNK Šibenik,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/10/2024,18:00,Lokomotiva Zagreb,HNK Rijeka,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,19/10/2024,16:00,HNK Šibenik,NK Osijek,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,19/10/2024,18:30,NK Istra 1961,Dinamo Zagreb,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,20/10/2024,16:00,Slaven Belupo,Hajduk Split,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,20/10/2024,18:30,NK Varaždin,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/10/2024,18:00,Slaven Belupo,HNK Šibenik,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,26/10/2024,16:00,Hajduk Split,Lokomotiva Zagreb,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,26/10/2024,18:30,HNK Rijeka,NK Varaždin,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,27/10/2024,16:00,Dinamo Zagreb,NK Osijek,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,27/10/2024,18:30,HNK Gorica,NK Istra 1961,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/11/2024,18:00,HNK Šibenik,Dinamo Zagreb,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/11/2024,15:00,Lokomotiva Zagreb,Slaven Belupo,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/11/2024,17:30,NK Osijek,HNK Gorica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,03/11/2024,15:00,NK Istra 1961,HNK Rijeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,03/11/2024,17:30,NK Varaždin,Hajduk Split,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,08/11/2024,18:00,HNK Šibenik,Lokomotiva Zagreb,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/11/2024,15:00,HNK Gorica,Dinamo Zagreb,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/11/2024,17:30,Hajduk Split,NK Istra 1961,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,10/11/2024,15:00,Slaven Belupo,NK Varaždin,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,10/11/2024,17:45,HNK Rijeka,NK Osijek,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/11/2024,18:00,NK Istra 1961,Slaven Belupo,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/11/2024,15:00,NK Varaždin,Lokomotiva Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/11/2024,17:45,Dinamo Zagreb,HNK Rijeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,24/11/2024,15:00,NK Osijek,Hajduk Split,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,24/11/2024,17:45,HNK Šibenik,HNK Gorica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,29/11/2024,18:00,NK Varaždin,HNK Šibenik,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,30/11/2024,15:00,Slaven Belupo,NK Osijek,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,30/11/2024,17:30,HNK Rijeka,HNK Gorica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/12/2024,15:00,Lokomotiva Zagreb,NK Istra 1961,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/12/2024,17:45,Hajduk Split,Dinamo Zagreb,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,06/12/2024,18:00,Dinamo Zagreb,Slaven Belupo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,07/12/2024,15:00,NK Istra 1961,NK Varaždin,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,07/12/2024,17:30,HNK Gorica,Hajduk Split,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,08/12/2024,15:00,HNK Šibenik,HNK Rijeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,08/12/2024,17:30,NK Osijek,Lokomotiva Zagreb,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,13/12/2024,18:00,Slaven Belupo,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,14/12/2024,15:00,Lokomotiva Zagreb,Dinamo Zagreb,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,14/12/2024,17:30,NK Istra 1961,HNK Šibenik,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/12/2024,15:00,NK Varaždin,NK Osijek,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/12/2024,17:45,Hajduk Split,HNK Rijeka,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,20/12/2024,18:00,NK Osijek,NK Istra 1961,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,21/12/2024,15:00,HNK Gorica,Lokomotiva Zagreb,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/12/2024,13:00,Dinamo Zagreb,NK Varaždin,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/12/2024,15:00,HNK Rijeka,Slaven Belupo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/12/2024,17:30,HNK Šibenik,Hajduk Split,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,24/01/2025,18:00,NK Osijek,HNK Šibenik,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/01/2025,15:00,HNK Gorica,NK Varaždin,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/01/2025,17:30,Dinamo Zagreb,NK Istra 1961,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,26/01/2025,15:00,HNK Rijeka,Lokomotiva Zagreb,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,26/01/2025,17:30,Hajduk Split,Slaven Belupo,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,31/01/2025,17:00,NK Istra 1961,HNK Gorica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/02/2025,15:00,HNK Šibenik,Slaven Belupo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/02/2025,17:30,NK Varaždin,HNK Rijeka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/02/2025,12:50,Lokomotiva Zagreb,Hajduk Split,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/02/2025,15:00,NK Osijek,Dinamo Zagreb,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,07/02/2025,18:00,Dinamo Zagreb,HNK Šibenik,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,08/02/2025,15:00,HNK Gorica,NK Osijek,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,08/02/2025,17:30,Hajduk Split,NK Varaždin,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/02/2025,15:00,HNK Rijeka,NK Istra 1961,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/02/2025,17:45,Slaven Belupo,Lokomotiva Zagreb,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,14/02/2025,18:00,HNK Šibenik,Lokomotiva Zagreb,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/02/2025,15:00,NK Istra 1961,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/02/2025,17:30,Dinamo Zagreb,HNK Gorica,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,16/02/2025,15:00,NK Varaždin,Slaven Belupo,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,16/02/2025,17:45,NK Osijek,HNK Rijeka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,21/02/2025,18:00,Lokomotiva Zagreb,NK Varaždin,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/02/2025,15:00,Hajduk Split,NK Osijek,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/02/2025,17:45,HNK Rijeka,Dinamo Zagreb,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/02/2025,15:00,HNK Gorica,HNK Šibenik,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/02/2025,17:30,Slaven Belupo,NK Istra 1961,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,28/02/2025,18:00,NK Istra 1961,Lokomotiva Zagreb,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/03/2025,15:00,HNK Gorica,HNK Rijeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,01/03/2025,17:30,NK Osijek,Slaven Belupo,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/03/2025,15:00,Dinamo Zagreb,Hajduk Split,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/03/2025,17:45,HNK Šibenik,NK Varaždin,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,07/03/2025,18:00,HNK Rijeka,HNK Šibenik,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,08/03/2025,15:00,NK Varaždin,NK Istra 1961,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,08/03/2025,17:30,Lokomotiva Zagreb,NK Osijek,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/03/2025,15:00,Hajduk Split,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/03/2025,17:30,Slaven Belupo,Dinamo Zagreb,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,14/03/2025,18:00,HNK Gorica,Slaven Belupo,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/03/2025,15:00,HNK Šibenik,NK Istra 1961,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,15/03/2025,17:30,Dinamo Zagreb,Lokomotiva Zagreb,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,16/03/2025,15:00,NK Osijek,NK Varaždin,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,16/03/2025,17:45,HNK Rijeka,Hajduk Split,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,28/03/2025,18:00,Lokomotiva Zagreb,HNK Gorica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,29/03/2025,16:00,NK Istra 1961,NK Osijek,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,29/03/2025,18:45,Slaven Belupo,HNK Rijeka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,30/03/2025,16:00,Hajduk Split,HNK Šibenik,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,30/03/2025,18:45,NK Varaždin,Dinamo Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,04/04/2025,18:00,NK Varaždin,HNK Gorica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,05/04/2025,16:00,Slaven Belupo,Hajduk Split,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,05/04/2025,18:45,NK Istra 1961,Dinamo Zagreb,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,06/04/2025,16:00,Lokomotiva Zagreb,HNK Rijeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,06/04/2025,18:45,HNK Šibenik,NK Osijek,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,11/04/2025,18:00,Slaven Belupo,HNK Šibenik,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,12/04/2025,16:00,HNK Gorica,NK Istra 1961,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,12/04/2025,18:45,Dinamo Zagreb,NK Osijek,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,13/04/2025,16:00,HNK Rijeka,NK Varaždin,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,13/04/2025,18:45,Hajduk Split,Lokomotiva Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,17/04/2025,18:00,HNK Šibenik,Dinamo Zagreb,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/04/2025,16:00,Lokomotiva Zagreb,Slaven Belupo,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/04/2025,18:45,NK Varaždin,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,19/04/2025,16:00,NK Osijek,HNK Gorica,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,19/04/2025,18:45,NK Istra 1961,HNK Rijeka,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/04/2025,17:00,Slaven Belupo,NK Varaždin,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,22/04/2025,19:15,Lokomotiva Zagreb,HNK Šibenik,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/04/2025,15:00,HNK Gorica,Dinamo Zagreb,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/04/2025,17:30,Hajduk Split,NK Istra 1961,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,23/04/2025,20:00,HNK Rijeka,NK Osijek,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,26/04/2025,18:00,NK Varaždin,Lokomotiva Zagreb,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,27/04/2025,16:00,NK Osijek,Hajduk Split,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,27/04/2025,18:45,Dinamo Zagreb,HNK Rijeka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,28/04/2025,17:00,NK Istra 1961,Slaven Belupo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,28/04/2025,19:15,HNK Šibenik,HNK Gorica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,02/05/2025,18:00,NK Varaždin,HNK Šibenik,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,03/05/2025,16:00,Hajduk Split,Dinamo Zagreb,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,03/05/2025,18:45,Lokomotiva Zagreb,NK Istra 1961,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,04/05/2025,16:00,Slaven Belupo,NK Osijek,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,04/05/2025,18:15,HNK Rijeka,HNK Gorica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,09/05/2025,18:00,NK Osijek,Lokomotiva Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,10/05/2025,17:00,HNK Šibenik,HNK Rijeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,10/05/2025,19:45,Dinamo Zagreb,Slaven Belupo,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,11/05/2025,16:00,HNK Gorica,Hajduk Split,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,11/05/2025,18:15,NK Istra 1961,NK Varaždin,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,16/05/2025,18:00,NK Istra 1961,HNK Šibenik,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,17/05/2025,17:00,NK Varaždin,NK Osijek,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,17/05/2025,19:15,Lokomotiva Zagreb,Dinamo Zagreb,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/05/2025,16:00,Slaven Belupo,HNK Gorica,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,18/05/2025,18:45,Hajduk Split,HNK Rijeka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,24/05/2025,19:15,HNK Gorica,Lokomotiva Zagreb,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/05/2025,,HNK Rijeka,Slaven Belupo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/05/2025,,NK Osijek,NK Istra 1961,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/05/2025,,HNK Šibenik,Hajduk Split,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt
+Croatia,Croatia HNL,2024/2025,25/05/2025,17:00,Dinamo Zagreb,NK Varaždin,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/croatia/2024-25_hr1.txt

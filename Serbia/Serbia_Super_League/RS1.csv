@@ -1,0 +1,593 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Serbia,Serbia Super League,2023/2024,29/07/2023,,FK Čukarički,Radnički Niš,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/07/2023,,TSC Bačka Topola,Partizan,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/07/2023,18:55,Spartak Subotica,IMT Beograd,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/07/2023,21:00,FK Voždovac,FK Javor,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/07/2023,,FK Napredak,Železničar Pančevo,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/07/2023,18:55,FK Novi Pazar,FK Radnički 1923,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/07/2023,20:00,Crvena Zvezda,Vojvodina,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,31/07/2023,19:00,Mladost Lučani,Radnik Surdulica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/08/2023,17:55,Radnički Niš,TSC Bačka Topola,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,05/08/2023,18:00,FK Javor,FK Novi Pazar,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,05/08/2023,20:30,Železničar Pančevo,Mladost Lučani,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/08/2023,16:55,Crvena Zvezda,FK Napredak,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/08/2023,17:00,FK Radnički 1923,FK Čukarički,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/08/2023,19:00,Vojvodina,Partizan,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/08/2023,21:05,IMT Beograd,FK Voždovac,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/08/2023,18:00,Radnik Surdulica,Spartak Subotica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/08/2023,18:55,Mladost Lučani,Crvena Zvezda,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/08/2023,,TSC Bačka Topola,FK Radnički 1923,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/08/2023,18:55,FK Voždovac,Radnik Surdulica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/08/2023,21:00,FK Čukarički,FK Javor,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/08/2023,18:55,FK Napredak,Vojvodina,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/08/2023,19:30,Partizan,Radnički Niš,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/08/2023,21:00,Spartak Subotica,Železničar Pančevo,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,14/08/2023,18:00,FK Novi Pazar,IMT Beograd,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/08/2023,18:00,IMT Beograd,FK Čukarički,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,19/08/2023,19:00,Vojvodina,Radnički Niš,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,19/08/2023,20:30,Crvena Zvezda,Spartak Subotica,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,19/08/2023,21:00,Železničar Pančevo,FK Voždovac,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/08/2023,,FK Napredak,Mladost Lučani,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/08/2023,17:15,Radnik Surdulica,FK Novi Pazar,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/08/2023,19:30,FK Javor,TSC Bačka Topola,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/08/2023,18:30,Radnički Niš,FK Radnički 1923,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/08/2023,18:00,TSC Bačka Topola,IMT Beograd,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/08/2023,19:00,FK Voždovac,Crvena Zvezda,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/08/2023,20:30,Mladost Lučani,Vojvodina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/08/2023,,FK Čukarički,Radnik Surdulica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/08/2023,17:30,FK Novi Pazar,Železničar Pančevo,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/08/2023,19:30,Spartak Subotica,FK Napredak,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/08/2023,19:35,Partizan,FK Javor,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/09/2023,19:00,Radnik Surdulica,TSC Bačka Topola,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/09/2023,,Crvena Zvezda,FK Novi Pazar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/09/2023,18:00,FK Napredak,FK Voždovac,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/09/2023,20:00,FK Javor,Radnički Niš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/09/2023,21:00,Vojvodina,FK Radnički 1923,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/09/2023,19:30,Mladost Lučani,Spartak Subotica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/09/2023,20:00,IMT Beograd,Partizan,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,04/09/2023,19:00,Železničar Pančevo,FK Čukarički,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/09/2023,,TSC Bačka Topola,Železničar Pančevo,6,3,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/09/2023,18:05,FK Čukarički,Crvena Zvezda,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/09/2023,19:00,FK Voždovac,Mladost Lučani,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/09/2023,20:15,Spartak Subotica,Vojvodina,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/09/2023,16:00,FK Radnički 1923,FK Javor,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/09/2023,17:00,FK Novi Pazar,FK Napredak,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/09/2023,19:30,Radnički Niš,IMT Beograd,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/09/2023,19:35,Partizan,Radnik Surdulica,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/09/2023,16:30,IMT Beograd,FK Radnički 1923,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/09/2023,16:00,Radnik Surdulica,Radnički Niš,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/09/2023,18:00,Spartak Subotica,FK Voždovac,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/09/2023,20:00,Železničar Pančevo,Partizan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,23/09/2023,,Mladost Lučani,FK Novi Pazar,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,23/09/2023,19:00,Vojvodina,FK Javor,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/09/2023,18:30,Vojvodina,IMT Beograd,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/09/2023,17:00,Spartak Subotica,FK Čukarički,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/09/2023,18:05,Crvena Zvezda,Radnički Niš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/09/2023,19:00,Mladost Lučani,TSC Bačka Topola,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/10/2023,16:00,Radnik Surdulica,FK Javor,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/10/2023,17:00,FK Napredak,Partizan,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/10/2023,18:00,Železničar Pančevo,FK Radnički 1923,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/10/2023,19:00,FK Voždovac,FK Novi Pazar,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/10/2023,16:30,IMT Beograd,Radnik Surdulica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/10/2023,18:00,Radnički Niš,FK Napredak,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/10/2023,16:00,FK Novi Pazar,Vojvodina,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/10/2023,18:00,FK Javor,Železničar Pančevo,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/10/2023,18:30,Partizan,Mladost Lučani,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/10/2023,,TSC Bačka Topola,Spartak Subotica,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/10/2023,15:00,FK Radnički 1923,Crvena Zvezda,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/10/2023,17:30,FK Čukarički,FK Voždovac,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/10/2023,17:00,FK Novi Pazar,FK Čukarički,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/10/2023,19:00,FK Napredak,FK Radnički 1923,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/10/2023,20:00,Spartak Subotica,Partizan,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/10/2023,18:30,Crvena Zvezda,FK Javor,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/10/2023,19:00,FK Voždovac,TSC Bačka Topola,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/10/2023,,Mladost Lučani,Radnički Niš,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/10/2023,18:00,Vojvodina,Radnik Surdulica,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,23/10/2023,18:00,Železničar Pančevo,IMT Beograd,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/10/2023,14:00,FK Radnički 1923,Partizan,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/10/2023,18:00,FK Javor,FK Napredak,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,28/10/2023,,IMT Beograd,Crvena Zvezda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,28/10/2023,15:00,Radnik Surdulica,Železničar Pančevo,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,28/10/2023,18:30,Radnički Niš,Spartak Subotica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/10/2023,13:00,FK Radnički 1923,Mladost Lučani,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/10/2023,16:30,FK Čukarički,Vojvodina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/10/2023,18:30,Partizan,FK Voždovac,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/10/2023,19:00,TSC Bačka Topola,FK Novi Pazar,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/11/2023,19:00,Crvena Zvezda,TSC Bačka Topola,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,04/11/2023,18:00,Crvena Zvezda,Radnik Surdulica,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,05/11/2023,15:00,Vojvodina,Železničar Pančevo,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,05/11/2023,15:30,FK Čukarički,TSC Bačka Topola,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,05/11/2023,19:30,FK Voždovac,Radnički Niš,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/11/2023,15:00,FK Novi Pazar,Partizan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/11/2023,17:00,Spartak Subotica,FK Radnički 1923,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/11/2023,18:30,FK Napredak,IMT Beograd,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/11/2023,19:00,Mladost Lučani,FK Javor,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/11/2023,17:00,Radnički Niš,FK Novi Pazar,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/11/2023,13:00,FK Radnički 1923,FK Voždovac,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/11/2023,16:00,Radnik Surdulica,FK Napredak,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/11/2023,18:00,Železničar Pančevo,Crvena Zvezda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/11/2023,18:30,IMT Beograd,Mladost Lučani,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/11/2023,16:30,FK Javor,Spartak Subotica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/11/2023,19:00,Partizan,FK Čukarički,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/11/2023,19:30,TSC Bačka Topola,Vojvodina,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/11/2023,16:00,FK Napredak,FK Čukarički,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/11/2023,17:00,IMT Beograd,Spartak Subotica,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/11/2023,14:00,Radnik Surdulica,Mladost Lučani,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/11/2023,16:00,Vojvodina,Crvena Zvezda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/11/2023,18:30,Partizan,TSC Bačka Topola,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/11/2023,13:00,FK Radnički 1923,FK Novi Pazar,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/11/2023,15:00,Radnički Niš,FK Čukarički,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/11/2023,18:30,Železničar Pančevo,FK Napredak,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/11/2023,16:00,FK Javor,FK Voždovac,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/12/2023,16:30,FK Novi Pazar,FK Javor,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/12/2023,18:30,Spartak Subotica,Radnik Surdulica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/12/2023,,Mladost Lučani,Železničar Pančevo,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/12/2023,15:30,Partizan,Vojvodina,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/12/2023,19:00,FK Voždovac,IMT Beograd,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/12/2023,13:00,FK Čukarički,FK Radnički 1923,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/12/2023,15:00,FK Napredak,Crvena Zvezda,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/12/2023,17:00,TSC Bačka Topola,Radnički Niš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,09/12/2023,13:00,FK Radnički 1923,TSC Bačka Topola,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,09/12/2023,16:00,Crvena Zvezda,Mladost Lučani,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,09/12/2023,18:30,Železničar Pančevo,Spartak Subotica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/12/2023,13:00,Radnik Surdulica,FK Voždovac,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/12/2023,15:00,FK Javor,FK Čukarički,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/12/2023,17:00,IMT Beograd,FK Novi Pazar,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/12/2023,16:00,Radnički Niš,Partizan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/12/2023,18:30,Vojvodina,FK Napredak,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,15/12/2023,16:00,FK Novi Pazar,Radnik Surdulica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,15/12/2023,18:00,FK Voždovac,Železničar Pančevo,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/12/2023,,Mladost Lučani,FK Napredak,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/12/2023,14:00,Radnički Niš,Vojvodina,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/12/2023,16:00,Spartak Subotica,Crvena Zvezda,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/12/2023,18:30,Partizan,FK Radnički 1923,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/12/2023,16:00,TSC Bačka Topola,FK Javor,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/12/2023,18:00,FK Čukarički,IMT Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/12/2023,13:00,FK Radnički 1923,Radnik Surdulica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/12/2023,18:00,Partizan,Crvena Zvezda,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/12/2023,15:00,FK Novi Pazar,Spartak Subotica,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/12/2023,17:00,Radnički Niš,Železničar Pančevo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/12/2023,19:00,FK Voždovac,Vojvodina,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/12/2023,14:00,FK Čukarički,Mladost Lučani,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/12/2023,16:00,FK Javor,IMT Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/12/2023,17:00,TSC Bačka Topola,FK Napredak,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,09/02/2024,15:30,Radnik Surdulica,FK Čukarički,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/02/2024,13:00,Železničar Pančevo,FK Novi Pazar,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/02/2024,14:00,FK Javor,Partizan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/02/2024,15:00,Vojvodina,Mladost Lučani,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,10/02/2024,16:30,Crvena Zvezda,FK Voždovac,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/02/2024,13:00,FK Radnički 1923,Radnički Niš,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,11/02/2024,15:00,IMT Beograd,TSC Bačka Topola,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/02/2024,16:00,FK Napredak,Spartak Subotica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/02/2024,14:00,FK Novi Pazar,Crvena Zvezda,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/02/2024,16:15,Partizan,IMT Beograd,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/02/2024,18:30,FK Čukarički,Železničar Pančevo,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/02/2024,,TSC Bačka Topola,Radnik Surdulica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/02/2024,13:00,FK Radnički 1923,Vojvodina,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/02/2024,15:00,Spartak Subotica,Mladost Lučani,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/02/2024,17:00,Radnički Niš,FK Javor,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,19/02/2024,17:00,FK Voždovac,FK Napredak,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,23/02/2024,17:00,IMT Beograd,Radnički Niš,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/02/2024,13:45,Radnik Surdulica,Partizan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/02/2024,16:00,Crvena Zvezda,FK Čukarički,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/02/2024,18:30,Železničar Pančevo,TSC Bačka Topola,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/02/2024,14:00,FK Javor,FK Radnički 1923,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/02/2024,16:30,FK Napredak,FK Novi Pazar,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/02/2024,18:30,Vojvodina,Spartak Subotica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/02/2024,16:30,Mladost Lučani,FK Voždovac,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/03/2024,14:00,FK Radnički 1923,IMT Beograd,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/03/2024,18:30,FK Čukarički,FK Napredak,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/03/2024,14:00,FK Javor,Vojvodina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/03/2024,16:00,TSC Bačka Topola,Crvena Zvezda,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/03/2024,18:30,Partizan,Železničar Pančevo,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/03/2024,13:00,Radnički Niš,Radnik Surdulica,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/03/2024,14:30,FK Novi Pazar,Mladost Lučani,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/03/2024,16:30,FK Voždovac,Spartak Subotica,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/03/2024,14:00,IMT Beograd,FK Javor,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/03/2024,16:00,FK Napredak,TSC Bačka Topola,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/03/2024,,Radnik Surdulica,FK Radnički 1923,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/03/2024,,Mladost Lučani,FK Čukarički,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/03/2024,16:30,Spartak Subotica,FK Novi Pazar,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/03/2024,18:30,Vojvodina,FK Voždovac,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,09/03/2024,17:00,Crvena Zvezda,Partizan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,09/03/2024,19:00,Železničar Pančevo,Radnički Niš,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/03/2024,,FK Novi Pazar,FK Voždovac,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/03/2024,14:00,TSC Bačka Topola,Mladost Lučani,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/03/2024,16:00,FK Čukarički,Spartak Subotica,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/03/2024,18:00,FK Javor,Radnik Surdulica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/03/2024,20:00,IMT Beograd,Vojvodina,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/03/2024,14:00,FK Radnički 1923,Železničar Pančevo,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/03/2024,16:55,Partizan,FK Napredak,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/03/2024,19:00,Radnički Niš,Crvena Zvezda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/03/2024,14:00,Radnik Surdulica,IMT Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/03/2024,16:00,FK Voždovac,FK Čukarički,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/03/2024,18:00,Spartak Subotica,TSC Bačka Topola,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/03/2024,20:00,Vojvodina,FK Novi Pazar,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/03/2024,13:30,Mladost Lučani,Partizan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/03/2024,16:00,Crvena Zvezda,FK Radnički 1923,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/03/2024,18:00,Železničar Pančevo,FK Javor,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/03/2024,20:00,FK Napredak,Radnički Niš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/03/2024,,TSC Bačka Topola,FK Voždovac,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/03/2024,14:00,FK Čukarički,FK Novi Pazar,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/03/2024,16:00,Radnik Surdulica,Vojvodina,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,29/03/2024,18:00,IMT Beograd,Železničar Pančevo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/03/2024,,Radnički Niš,Mladost Lučani,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/03/2024,14:00,FK Radnički 1923,FK Napredak,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/03/2024,16:00,FK Javor,Crvena Zvezda,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,30/03/2024,18:30,Partizan,Spartak Subotica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/04/2024,16:30,FK Novi Pazar,TSC Bačka Topola,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/04/2024,18:30,Vojvodina,FK Čukarički,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/04/2024,19:00,Železničar Pančevo,Radnik Surdulica,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/04/2024,16:30,Mladost Lučani,FK Radnički 1923,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/04/2024,16:55,FK Voždovac,Partizan,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/04/2024,18:30,Spartak Subotica,Radnički Niš,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,03/04/2024,19:00,Crvena Zvezda,IMT Beograd,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,04/04/2024,17:30,FK Napredak,FK Javor,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/04/2024,18:00,Železničar Pančevo,Vojvodina,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,06/04/2024,20:00,TSC Bačka Topola,FK Čukarički,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/04/2024,14:30,FK Radnički 1923,Spartak Subotica,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/04/2024,16:00,Radnik Surdulica,Crvena Zvezda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/04/2024,16:30,Radnički Niš,FK Voždovac,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/04/2024,20:00,Partizan,FK Novi Pazar,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/04/2024,16:00,IMT Beograd,FK Napredak,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/04/2024,18:30,FK Javor,Mladost Lučani,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,14/04/2024,,FK Napredak,Radnik Surdulica,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,14/04/2024,16:30,Vojvodina,TSC Bačka Topola,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,14/04/2024,17:00,Crvena Zvezda,Železničar Pančevo,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,14/04/2024,19:15,FK Čukarički,Partizan,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,15/04/2024,,Mladost Lučani,IMT Beograd,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,15/04/2024,16:00,FK Novi Pazar,Radnički Niš,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,15/04/2024,18:00,Spartak Subotica,FK Javor,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,15/04/2024,20:00,FK Voždovac,FK Radnički 1923,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/04/2024,14:00,FK Radnički 1923,FK Čukarički,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/04/2024,15:00,TSC Bačka Topola,Vojvodina,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,20/04/2024,18:00,Crvena Zvezda,Partizan,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/04/2024,,Radnički Niš,Radnik Surdulica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/04/2024,16:00,Spartak Subotica,FK Javor,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,21/04/2024,20:00,FK Novi Pazar,FK Voždovac,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/04/2024,16:00,IMT Beograd,Železničar Pančevo,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,22/04/2024,18:00,Mladost Lučani,FK Napredak,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/04/2024,17:00,FK Voždovac,Spartak Subotica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,26/04/2024,19:00,FK Čukarički,Mladost Lučani,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/04/2024,16:00,Radnik Surdulica,FK Novi Pazar,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/04/2024,18:00,FK Javor,IMT Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,27/04/2024,20:00,Železničar Pančevo,Radnički Niš,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,28/04/2024,17:30,Vojvodina,Crvena Zvezda,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,28/04/2024,18:00,FK Napredak,FK Radnički 1923,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,28/04/2024,19:30,Partizan,TSC Bačka Topola,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/05/2024,,Radnički Niš,FK Voždovac,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/05/2024,16:00,IMT Beograd,Radnik Surdulica,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/05/2024,18:00,FK Novi Pazar,FK Javor,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,01/05/2024,18:30,Spartak Subotica,Železničar Pančevo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/05/2024,16:00,FK Radnički 1923,Mladost Lučani,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/05/2024,16:55,Partizan,Vojvodina,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/05/2024,18:30,FK Čukarički,FK Napredak,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,02/05/2024,19:00,Crvena Zvezda,TSC Bačka Topola,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/05/2024,,Radnik Surdulica,FK Javor,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/05/2024,14:00,IMT Beograd,FK Novi Pazar,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/05/2024,18:00,Spartak Subotica,Radnički Niš,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,07/05/2024,19:00,FK Voždovac,Železničar Pančevo,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/05/2024,,FK Napredak,Partizan,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/05/2024,16:00,TSC Bačka Topola,FK Radnički 1923,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/05/2024,18:00,Vojvodina,FK Čukarički,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,08/05/2024,18:30,Mladost Lučani,Crvena Zvezda,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/05/2024,14:30,TSC Bačka Topola,FK Čukarički,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/05/2024,16:30,Partizan,Mladost Lučani,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/05/2024,18:30,Crvena Zvezda,FK Radnički 1923,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,12/05/2024,19:30,Vojvodina,FK Napredak,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/05/2024,,FK Javor,FK Voždovac,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/05/2024,16:00,FK Novi Pazar,Spartak Subotica,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/05/2024,18:00,Radnički Niš,IMT Beograd,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,13/05/2024,20:00,Železničar Pančevo,Radnik Surdulica,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/05/2024,16:55,FK Radnički 1923,Vojvodina,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,16/05/2024,19:00,FK Napredak,Crvena Zvezda,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/05/2024,,Mladost Lučani,TSC Bačka Topola,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,17/05/2024,18:30,FK Čukarički,Partizan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/05/2024,,Radnički Niš,FK Javor,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/05/2024,,IMT Beograd,FK Voždovac,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/05/2024,16:00,Železničar Pančevo,FK Novi Pazar,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,18/05/2024,18:00,Radnik Surdulica,Spartak Subotica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,23/05/2024,18:30,TSC Bačka Topola,FK Napredak,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/05/2024,,FK Javor,Železničar Pančevo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/05/2024,,Spartak Subotica,IMT Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/05/2024,,FK Voždovac,Radnik Surdulica,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,24/05/2024,18:30,FK Novi Pazar,Radnički Niš,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/05/2024,,Vojvodina,Mladost Lučani,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/05/2024,18:00,Partizan,FK Radnički 1923,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2023/2024,25/05/2024,19:00,Crvena Zvezda,FK Čukarički,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2023-24_rs1.txt
+Serbia,Serbia Super League,2024/2025,19/07/2024,19:00,FK Radnički 1923,Železničar Pančevo,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,19/07/2024,21:00,FK Napredak,Partizan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,20/07/2024,,Mladost Lučani,OFK Beograd,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,20/07/2024,,FK Čukarički,Radnički Niš,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,20/07/2024,20:00,Crvena Zvezda,Jedinstvo Ub,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/07/2024,,TSC Bačka Topola,IMT Beograd,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/07/2024,17:30,FK Novi Pazar,Spartak Subotica,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/07/2024,19:30,Tekstilac Odžaci,Vojvodina,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/07/2024,,Železničar Pančevo,FK Napredak,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/07/2024,,Crvena Zvezda,Mladost Lučani,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/07/2024,20:00,Jedinstvo Ub,Partizan,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/07/2024,,Spartak Subotica,FK Čukarički,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/07/2024,21:00,Radnički Niš,TSC Bačka Topola,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/07/2024,20:00,OFK Beograd,Tekstilac Odžaci,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/08/2024,20:00,FK Napredak,IMT Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/08/2024,,Tekstilac Odžaci,Crvena Zvezda,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/08/2024,17:30,FK Novi Pazar,OFK Beograd,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/08/2024,20:00,Mladost Lučani,Jedinstvo Ub,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/08/2024,,Partizan,Železničar Pančevo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/08/2024,17:30,TSC Bačka Topola,Spartak Subotica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/08/2024,20:00,FK Čukarički,Vojvodina,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/08/2024,21:00,FK Radnički 1923,Radnički Niš,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/08/2024,18:00,OFK Beograd,FK Čukarički,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/08/2024,20:00,Radnički Niš,FK Napredak,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/08/2024,,Crvena Zvezda,FK Novi Pazar,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/08/2024,,Mladost Lučani,Tekstilac Odžaci,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/08/2024,20:00,Spartak Subotica,FK Radnički 1923,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,11/08/2024,,Vojvodina,TSC Bačka Topola,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,11/08/2024,18:00,Jedinstvo Ub,Železničar Pančevo,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,11/08/2024,20:00,IMT Beograd,Partizan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/08/2024,20:00,FK Čukarički,Crvena Zvezda,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/08/2024,18:55,TSC Bačka Topola,OFK Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/08/2024,,FK Napredak,Spartak Subotica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/08/2024,17:30,FK Novi Pazar,Mladost Lučani,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/08/2024,19:30,Tekstilac Odžaci,Jedinstvo Ub,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/08/2024,19:30,Železničar Pančevo,IMT Beograd,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,19/08/2024,19:00,FK Radnički 1923,Vojvodina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/08/2024,21:00,Mladost Lučani,FK Čukarički,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/08/2024,,Tekstilac Odžaci,FK Novi Pazar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/08/2024,19:00,Radnički Niš,Železničar Pančevo,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/08/2024,21:00,Jedinstvo Ub,IMT Beograd,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,25/08/2024,19:00,OFK Beograd,FK Radnički 1923,3,5,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,25/08/2024,19:30,Vojvodina,FK Napredak,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/08/2024,18:30,IMT Beograd,Radnički Niš,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/08/2024,20:30,FK Čukarički,Tekstilac Odžaci,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,31/08/2024,,Železničar Pančevo,Spartak Subotica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,31/08/2024,17:00,FK Novi Pazar,Jedinstvo Ub,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,31/08/2024,20:30,FK Napredak,OFK Beograd,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,01/09/2024,,FK Radnički 1923,Crvena Zvezda,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,01/09/2024,19:00,TSC Bačka Topola,Mladost Lučani,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,01/09/2024,21:05,Partizan,Vojvodina,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,13/09/2024,19:00,Spartak Subotica,IMT Beograd,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/09/2024,,Mladost Lučani,FK Radnički 1923,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/09/2024,18:00,Vojvodina,Železničar Pančevo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/09/2024,20:00,Crvena Zvezda,FK Napredak,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/09/2024,,Tekstilac Odžaci,TSC Bačka Topola,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/09/2024,17:00,FK Novi Pazar,FK Čukarički,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/09/2024,19:00,OFK Beograd,Partizan,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/09/2024,20:00,Jedinstvo Ub,Radnički Niš,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/09/2024,18:00,IMT Beograd,FK Radnički 1923,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/09/2024,,TSC Bačka Topola,FK Novi Pazar,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/09/2024,18:00,FK Čukarički,Jedinstvo Ub,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/09/2024,20:00,FK Napredak,Mladost Lučani,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/09/2024,,Radnički Niš,Spartak Subotica,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/09/2024,19:00,IMT Beograd,Vojvodina,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/09/2024,20:00,Železničar Pančevo,OFK Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/09/2024,17:00,FK Radnički 1923,Tekstilac Odžaci,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/09/2024,19:00,Partizan,Crvena Zvezda,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/09/2024,19:00,Crvena Zvezda,Železničar Pančevo,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/09/2024,,FK Čukarički,TSC Bačka Topola,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/09/2024,17:00,OFK Beograd,IMT Beograd,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/09/2024,18:00,FK Novi Pazar,FK Radnički 1923,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/09/2024,20:00,Vojvodina,Radnički Niš,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/09/2024,15:00,Tekstilac Odžaci,FK Napredak,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/09/2024,17:00,Mladost Lučani,Partizan,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/09/2024,19:00,Jedinstvo Ub,Spartak Subotica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/10/2024,19:00,Vojvodina,FK Novi Pazar,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/10/2024,17:30,Radnički Niš,OFK Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,05/10/2024,14:00,FK Radnički 1923,FK Čukarički,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,05/10/2024,16:00,Železničar Pančevo,Mladost Lučani,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,05/10/2024,18:30,Partizan,Tekstilac Odžaci,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,06/10/2024,,Spartak Subotica,Vojvodina,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,06/10/2024,14:00,FK Napredak,FK Novi Pazar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,06/10/2024,19:00,IMT Beograd,Crvena Zvezda,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,06/10/2024,21:00,TSC Bačka Topola,Jedinstvo Ub,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/10/2024,16:00,Crvena Zvezda,Radnički Niš,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/10/2024,18:00,FK Čukarički,FK Napredak,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/10/2024,19:00,TSC Bačka Topola,FK Radnički 1923,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,19/10/2024,14:00,OFK Beograd,Spartak Subotica,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,19/10/2024,16:00,Tekstilac Odžaci,Železničar Pančevo,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,19/10/2024,18:00,Jedinstvo Ub,Vojvodina,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,20/10/2024,17:00,Mladost Lučani,IMT Beograd,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/10/2024,16:00,FK Novi Pazar,Partizan,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,25/10/2024,16:30,IMT Beograd,Tekstilac Odžaci,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,25/10/2024,18:30,FK Radnički 1923,Jedinstvo Ub,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/10/2024,,Spartak Subotica,Crvena Zvezda,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/10/2024,15:55,Partizan,FK Čukarički,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/10/2024,18:00,Železničar Pančevo,FK Novi Pazar,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/10/2024,20:00,Vojvodina,OFK Beograd,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/10/2024,19:00,FK Napredak,TSC Bačka Topola,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/10/2024,20:00,Radnički Niš,Mladost Lučani,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/11/2024,,FK Novi Pazar,IMT Beograd,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/11/2024,,FK Radnički 1923,FK Napredak,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/11/2024,13:00,Tekstilac Odžaci,Radnički Niš,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/11/2024,17:00,Crvena Zvezda,Vojvodina,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/11/2024,19:30,TSC Bačka Topola,Partizan,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/11/2024,,FK Čukarički,Železničar Pančevo,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/11/2024,16:30,Mladost Lučani,Spartak Subotica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/11/2024,18:30,Jedinstvo Ub,OFK Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/11/2024,13:00,Radnički Niš,FK Novi Pazar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/11/2024,15:00,IMT Beograd,FK Čukarički,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/11/2024,16:00,Spartak Subotica,Tekstilac Odžaci,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/11/2024,18:30,Vojvodina,Mladost Lučani,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/11/2024,,Železničar Pančevo,TSC Bačka Topola,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/11/2024,13:00,FK Napredak,Jedinstvo Ub,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/11/2024,15:00,Partizan,FK Radnički 1923,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/11/2024,17:00,OFK Beograd,Crvena Zvezda,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/11/2024,14:00,Radnički Niš,FK Čukarički,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/11/2024,15:00,Spartak Subotica,FK Novi Pazar,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/11/2024,19:00,Vojvodina,Tekstilac Odžaci,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/11/2024,14:00,OFK Beograd,Mladost Lučani,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/11/2024,16:00,Partizan,FK Napredak,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/11/2024,18:00,Železničar Pančevo,FK Radnički 1923,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/11/2024,14:30,FK Novi Pazar,Vojvodina,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/11/2024,16:30,FK Čukarički,Spartak Subotica,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/11/2024,18:30,Tekstilac Odžaci,OFK Beograd,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/11/2024,,FK Radnički 1923,IMT Beograd,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/11/2024,14:00,FK Napredak,Železničar Pančevo,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/11/2024,14:55,Partizan,Jedinstvo Ub,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/11/2024,17:00,Mladost Lučani,Crvena Zvezda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,01/12/2024,17:00,TSC Bačka Topola,Radnički Niš,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/12/2024,16:30,Partizan,Radnički Niš,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/12/2024,18:30,Crvena Zvezda,TSC Bačka Topola,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/12/2024,17:00,Crvena Zvezda,Tekstilac Odžaci,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/12/2024,13:00,Jedinstvo Ub,Mladost Lučani,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/12/2024,15:00,Vojvodina,FK Čukarički,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/12/2024,17:00,Spartak Subotica,TSC Bačka Topola,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/12/2024,19:00,Železničar Pančevo,Partizan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/12/2024,14:00,OFK Beograd,FK Novi Pazar,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/12/2024,16:00,IMT Beograd,FK Napredak,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/12/2024,18:00,Radnički Niš,FK Radnički 1923,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,12/12/2024,16:30,Spartak Subotica,Partizan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/12/2024,13:00,Tekstilac Odžaci,Mladost Lučani,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/12/2024,16:00,Železničar Pančevo,Jedinstvo Ub,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/12/2024,13:00,FK Napredak,Radnički Niš,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/12/2024,14:00,FK Čukarički,OFK Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/12/2024,15:00,FK Novi Pazar,Crvena Zvezda,1,7,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/12/2024,16:30,TSC Bačka Topola,Vojvodina,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/12/2024,17:00,FK Radnički 1923,Spartak Subotica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/12/2024,19:00,Partizan,IMT Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/12/2024,16:00,Jedinstvo Ub,Crvena Zvezda,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,20/12/2024,17:00,Mladost Lučani,FK Novi Pazar,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/12/2024,13:00,IMT Beograd,Železničar Pančevo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/12/2024,14:00,Vojvodina,FK Radnički 1923,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/12/2024,16:00,Radnički Niš,Partizan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/12/2024,13:00,Jedinstvo Ub,Tekstilac Odžaci,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/12/2024,15:00,Crvena Zvezda,FK Čukarički,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/12/2024,17:00,Spartak Subotica,FK Napredak,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/12/2024,14:30,OFK Beograd,TSC Bačka Topola,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/12/2024,13:00,IMT Beograd,TSC Bačka Topola,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,31/01/2025,17:00,FK Napredak,Vojvodina,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,01/02/2025,14:00,FK Čukarički,Mladost Lučani,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,01/02/2025,16:00,FK Novi Pazar,Tekstilac Odžaci,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,01/02/2025,18:30,Partizan,Spartak Subotica,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/02/2025,14:00,IMT Beograd,Jedinstvo Ub,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/02/2025,16:00,TSC Bačka Topola,Crvena Zvezda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/02/2025,17:00,Železničar Pančevo,Radnički Niš,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/02/2025,17:00,FK Radnički 1923,OFK Beograd,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/02/2025,15:00,Tekstilac Odžaci,FK Čukarički,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/02/2025,14:00,Mladost Lučani,TSC Bačka Topola,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/02/2025,16:00,Crvena Zvezda,FK Radnički 1923,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/02/2025,18:30,Vojvodina,Partizan,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/02/2025,14:00,Jedinstvo Ub,FK Novi Pazar,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/02/2025,16:00,OFK Beograd,FK Napredak,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/02/2025,18:00,Radnički Niš,IMT Beograd,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/02/2025,18:30,Spartak Subotica,Železničar Pančevo,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/02/2025,13:00,IMT Beograd,Spartak Subotica,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/02/2025,14:00,Partizan,OFK Beograd,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/02/2025,15:00,FK Napredak,Crvena Zvezda,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/02/2025,13:00,FK Radnički 1923,Mladost Lučani,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/02/2025,13:55,Radnički Niš,Jedinstvo Ub,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/02/2025,17:00,TSC Bačka Topola,Tekstilac Odžaci,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/02/2025,15:00,FK Čukarički,FK Novi Pazar,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/02/2025,17:00,Železničar Pančevo,Vojvodina,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/02/2025,15:00,Spartak Subotica,Radnički Niš,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,21/02/2025,16:00,Tekstilac Odžaci,FK Radnički 1923,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/02/2025,13:00,Vojvodina,IMT Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/02/2025,16:00,Crvena Zvezda,Partizan,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/02/2025,17:00,Mladost Lučani,FK Napredak,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/02/2025,20:00,Jedinstvo Ub,FK Čukarički,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/02/2025,16:30,FK Novi Pazar,TSC Bačka Topola,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/02/2025,13:00,Spartak Subotica,Jedinstvo Ub,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/02/2025,16:00,Železničar Pančevo,Crvena Zvezda,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/02/2025,18:05,Partizan,Mladost Lučani,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/02/2025,18:30,Radnički Niš,Vojvodina,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/02/2025,19:30,IMT Beograd,OFK Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/02/2025,17:00,FK Napredak,Tekstilac Odžaci,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/02/2025,18:30,FK Radnički 1923,FK Novi Pazar,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/02/2025,19:00,TSC Bačka Topola,FK Čukarički,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/03/2025,13:00,OFK Beograd,Radnički Niš,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/03/2025,14:00,Tekstilac Odžaci,Partizan,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/03/2025,16:00,Crvena Zvezda,IMT Beograd,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/03/2025,17:00,Vojvodina,Spartak Subotica,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/03/2025,14:00,Jedinstvo Ub,TSC Bačka Topola,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/03/2025,16:30,FK Novi Pazar,FK Napredak,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/03/2025,18:30,Mladost Lučani,Železničar Pančevo,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/03/2025,20:00,FK Čukarički,FK Radnički 1923,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/03/2025,18:00,Spartak Subotica,OFK Beograd,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/03/2025,20:00,Železničar Pančevo,Tekstilac Odžaci,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/03/2025,13:00,FK Napredak,FK Čukarički,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/03/2025,16:00,Radnički Niš,Crvena Zvezda,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/03/2025,18:05,Partizan,FK Novi Pazar,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,08/03/2025,19:00,FK Radnički 1923,TSC Bačka Topola,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/03/2025,15:00,IMT Beograd,Mladost Lučani,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,09/03/2025,17:00,Vojvodina,Jedinstvo Ub,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,12/03/2025,14:00,OFK Beograd,Železničar Pančevo,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/03/2025,19:00,Jedinstvo Ub,FK Radnički 1923,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,15/03/2025,14:00,Tekstilac Odžaci,IMT Beograd,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/03/2025,13:00,TSC Bačka Topola,FK Napredak,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/03/2025,16:00,Crvena Zvezda,Spartak Subotica,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/03/2025,16:30,OFK Beograd,Vojvodina,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/03/2025,18:05,FK Čukarički,Partizan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,16/03/2025,20:00,Mladost Lučani,Radnički Niš,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/03/2025,19:00,FK Novi Pazar,Železničar Pančevo,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/03/2025,18:00,IMT Beograd,FK Novi Pazar,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/03/2025,15:30,Radnički Niš,Tekstilac Odžaci,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/03/2025,16:30,Partizan,TSC Bačka Topola,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/03/2025,19:00,Vojvodina,Crvena Zvezda,3,5,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,29/03/2025,20:00,FK Napredak,FK Radnički 1923,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/03/2025,15:00,OFK Beograd,Jedinstvo Ub,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/03/2025,16:30,Spartak Subotica,Mladost Lučani,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,30/03/2025,19:30,Železničar Pančevo,FK Čukarički,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,05/04/2025,17:30,Tekstilac Odžaci,Spartak Subotica,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,06/04/2025,15:00,FK Radnički 1923,Partizan,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,06/04/2025,17:00,Crvena Zvezda,OFK Beograd,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,06/04/2025,20:00,Jedinstvo Ub,FK Napredak,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/04/2025,,FK Čukarički,IMT Beograd,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/04/2025,,FK Novi Pazar,Radnički Niš,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/04/2025,,Mladost Lučani,Vojvodina,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,07/04/2025,18:00,TSC Bačka Topola,Železničar Pančevo,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,12/04/2025,14:00,OFK Beograd,FK Radnički 1923,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,12/04/2025,16:00,Crvena Zvezda,Partizan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,13/04/2025,14:00,FK Čukarički,Radnički Niš,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,13/04/2025,16:00,TSC Bačka Topola,FK Novi Pazar,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,13/04/2025,18:00,Vojvodina,Mladost Lučani,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,13/04/2025,20:00,IMT Beograd,Spartak Subotica,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/04/2025,16:00,FK Napredak,Tekstilac Odžaci,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,14/04/2025,18:00,Železničar Pančevo,Jedinstvo Ub,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/04/2025,17:00,Radnički Niš,IMT Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,22/04/2025,18:30,Tekstilac Odžaci,Železničar Pančevo,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/04/2025,16:00,FK Novi Pazar,Vojvodina,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/04/2025,17:00,Mladost Lučani,TSC Bačka Topola,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/04/2025,18:00,Partizan,OFK Beograd,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/04/2025,19:00,FK Radnički 1923,Crvena Zvezda,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/04/2025,17:00,Spartak Subotica,FK Napredak,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/04/2025,18:00,Jedinstvo Ub,FK Čukarički,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,26/04/2025,17:30,IMT Beograd,Tekstilac Odžaci,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/04/2025,18:00,Crvena Zvezda,OFK Beograd,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/04/2025,19:30,Partizan,FK Radnički 1923,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,27/04/2025,20:00,Vojvodina,TSC Bačka Topola,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/04/2025,16:30,FK Napredak,Jedinstvo Ub,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/04/2025,17:00,FK Čukarički,Spartak Subotica,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/04/2025,18:00,Mladost Lučani,FK Novi Pazar,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,28/04/2025,18:30,Železničar Pančevo,Radnički Niš,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,02/05/2025,18:30,OFK Beograd,Vojvodina,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/05/2025,14:00,FK Napredak,FK Čukarički,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/05/2025,19:00,TSC Bačka Topola,Crvena Zvezda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,03/05/2025,20:00,Radnički Niš,Tekstilac Odžaci,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/05/2025,15:00,IMT Beograd,Železničar Pančevo,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/05/2025,16:30,Jedinstvo Ub,Spartak Subotica,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/05/2025,17:00,FK Novi Pazar,Partizan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,04/05/2025,20:00,FK Radnički 1923,Mladost Lučani,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/05/2025,18:00,Tekstilac Odžaci,Jedinstvo Ub,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,10/05/2025,20:00,FK Radnički 1923,FK Novi Pazar,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,11/05/2025,16:30,OFK Beograd,Mladost Lučani,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,11/05/2025,17:00,Spartak Subotica,Radnički Niš,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,11/05/2025,19:00,Crvena Zvezda,Vojvodina,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,11/05/2025,20:00,Partizan,TSC Bačka Topola,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,12/05/2025,18:00,FK Čukarički,IMT Beograd,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,12/05/2025,20:00,Železničar Pančevo,FK Napredak,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/05/2025,,TSC Bačka Topola,OFK Beograd,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/05/2025,,Mladost Lučani,Partizan,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/05/2025,,Vojvodina,FK Radnički 1923,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,17/05/2025,18:30,FK Novi Pazar,Crvena Zvezda,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/05/2025,,Tekstilac Odžaci,FK Čukarički,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/05/2025,,Jedinstvo Ub,IMT Beograd,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/05/2025,,FK Napredak,Radnički Niš,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,18/05/2025,17:00,Železničar Pančevo,Spartak Subotica,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,23/05/2025,19:00,FK Čukarički,Železničar Pančevo,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/05/2025,,IMT Beograd,FK Napredak,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/05/2025,,Radnički Niš,Jedinstvo Ub,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/05/2025,17:00,Spartak Subotica,Tekstilac Odžaci,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,24/05/2025,19:00,Crvena Zvezda,Mladost Lučani,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,25/05/2025,,Partizan,Vojvodina,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,25/05/2025,,OFK Beograd,FK Novi Pazar,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt
+Serbia,Serbia Super League,2024/2025,25/05/2025,19:00,FK Radnički 1923,TSC Bačka Topola,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/serbia/2024-25_rs1.txt

@@ -1,0 +1,380 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Malta,Malta Premier League,2023/2024,15/09/2023,19:00,Marsaxlokk FC,Naxxar Lions FC,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/09/2023,18:00,Hamrun Spartans,Balzan FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/09/2023,20:15,Gżira United,Hibernians FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/09/2023,,St. Luċija FC,Floriana FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/09/2023,18:00,Birkirkara FC,Sliema Wanderers,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/09/2023,20:00,Valletta FC,Sirens FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/09/2023,20:15,Mosta FC,Gudja United,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,22/09/2023,19:00,Sirens FC,Mosta FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,23/09/2023,,Hibernians FC,St. Luċija FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,23/09/2023,18:00,Floriana FC,Birkirkara FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,23/09/2023,20:00,Balzan FC,Gżira United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,23/09/2023,20:15,Naxxar Lions FC,Hamrun Spartans,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,24/09/2023,18:00,Sliema Wanderers,Valletta FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,24/09/2023,20:00,Gudja United,Marsaxlokk FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,26/09/2023,18:00,St. Luċija FC,Balzan FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,26/09/2023,19:00,Floriana FC,Hibernians FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,26/09/2023,20:00,Gżira United,Naxxar Lions FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/09/2023,,Marsaxlokk FC,Sirens FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/09/2023,18:00,Hamrun Spartans,Gudja United,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/09/2023,19:00,Birkirkara FC,Valletta FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/09/2023,20:00,Mosta FC,Sliema Wanderers,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,30/09/2023,15:00,Hibernians FC,Birkirkara FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,30/09/2023,17:15,Valletta FC,Mosta FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,01/10/2023,,Sirens FC,Hamrun Spartans,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,01/10/2023,11:00,Balzan FC,Floriana FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,01/10/2023,15:00,Naxxar Lions FC,St. Luċija FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,01/10/2023,17:00,Sliema Wanderers,Marsaxlokk FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,01/10/2023,17:15,Gudja United,Gżira United,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/10/2023,,Floriana FC,Naxxar Lions FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/10/2023,15:00,Birkirkara FC,Mosta FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/10/2023,17:00,St. Luċija FC,Gudja United,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/10/2023,17:15,Hamrun Spartans,Sliema Wanderers,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,22/10/2023,11:00,Marsaxlokk FC,Valletta FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,22/10/2023,15:00,Hibernians FC,Balzan FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,22/10/2023,17:00,Gżira United,Sirens FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/10/2023,15:00,Valletta FC,Hamrun Spartans,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/10/2023,17:30,Naxxar Lions FC,Hibernians FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/10/2023,18:00,Mosta FC,Marsaxlokk FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,29/10/2023,,Gudja United,Floriana FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,29/10/2023,11:00,Sirens FC,St. Luċija FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,29/10/2023,15:00,Balzan FC,Birkirkara FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,29/10/2023,17:00,Sliema Wanderers,Gżira United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,04/11/2023,14:00,Birkirkara FC,Marsaxlokk FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,04/11/2023,16:30,Gżira United,Valletta FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,05/11/2023,,St. Luċija FC,Sliema Wanderers,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,05/11/2023,,Balzan FC,Naxxar Lions FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,05/11/2023,11:00,Hamrun Spartans,Mosta FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,05/11/2023,14:00,Hibernians FC,Gudja United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,05/11/2023,16:30,Floriana FC,Sirens FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/11/2023,13:00,Sirens FC,Hibernians FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/11/2023,14:00,Sliema Wanderers,Floriana FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/11/2023,15:30,Gudja United,Balzan FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/11/2023,16:15,Marsaxlokk FC,Hamrun Spartans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,26/11/2023,11:00,Mosta FC,Gżira United,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,26/11/2023,14:00,Naxxar Lions FC,Birkirkara FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,26/11/2023,16:15,Valletta FC,St. Luċija FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/12/2023,,St. Luċija FC,Mosta FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/12/2023,14:00,Birkirkara FC,Hamrun Spartans,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/12/2023,16:15,Balzan FC,Sirens FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/12/2023,,Gżira United,Marsaxlokk FC,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/12/2023,11:00,Naxxar Lions FC,Gudja United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/12/2023,14:00,Floriana FC,Valletta FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/12/2023,16:15,Hibernians FC,Sliema Wanderers,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,09/12/2023,,Sliema Wanderers,Balzan FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,09/12/2023,14:00,Valletta FC,Hibernians FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,09/12/2023,17:00,Mosta FC,Floriana FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/12/2023,11:00,Marsaxlokk FC,St. Luċija FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/12/2023,14:00,Sirens FC,Naxxar Lions FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,13/12/2023,10:55,Gudja United,Birkirkara FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,13/12/2023,14:00,Hamrun Spartans,Gżira United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/12/2023,,Gudja United,Sirens FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/12/2023,14:00,Birkirkara FC,Gżira United,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/12/2023,16:15,Balzan FC,Valletta FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/12/2023,,St. Luċija FC,Hamrun Spartans,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/12/2023,11:00,Naxxar Lions FC,Sliema Wanderers,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/12/2023,14:00,Hibernians FC,Mosta FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/12/2023,16:15,Floriana FC,Marsaxlokk FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,06/01/2024,14:00,Hamrun Spartans,Floriana FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,06/01/2024,17:00,Gżira United,St. Luċija FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/01/2024,,Sirens FC,Birkirkara FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/01/2024,,Mosta FC,Balzan FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/01/2024,11:00,Sliema Wanderers,Gudja United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/01/2024,14:00,Marsaxlokk FC,Hibernians FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/01/2024,16:15,Valletta FC,Naxxar Lions FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/01/2024,,Sirens FC,Sliema Wanderers,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/01/2024,14:00,Hibernians FC,Hamrun Spartans,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/01/2024,16:15,Gudja United,Valletta FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/01/2024,17:00,Naxxar Lions FC,Mosta FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/01/2024,11:00,Birkirkara FC,St. Luċija FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/01/2024,14:00,Floriana FC,Gżira United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/01/2024,16:15,Balzan FC,Marsaxlokk FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/01/2024,14:00,Floriana FC,St. Luċija FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/01/2024,16:15,Balzan FC,Hamrun Spartans,1,7,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/01/2024,,Naxxar Lions FC,Marsaxlokk FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/01/2024,,Sliema Wanderers,Birkirkara FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/01/2024,11:00,Sirens FC,Valletta FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/01/2024,14:00,Hibernians FC,Gżira United,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/01/2024,16:15,Gudja United,Mosta FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/02/2024,,Valletta FC,Sliema Wanderers,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/02/2024,,Mosta FC,Sirens FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/02/2024,14:00,Birkirkara FC,Floriana FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/02/2024,16:15,Marsaxlokk FC,Gudja United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,04/02/2024,11:00,St. Luċija FC,Hibernians FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,04/02/2024,14:00,Hamrun Spartans,Naxxar Lions FC,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,04/02/2024,16:15,Gżira United,Balzan FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,09/02/2024,19:00,Valletta FC,Birkirkara FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/02/2024,,Hibernians FC,Floriana FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/02/2024,,Sliema Wanderers,Mosta FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/02/2024,14:00,Balzan FC,St. Luċija FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/02/2024,16:15,Naxxar Lions FC,Gżira United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,11/02/2024,14:00,Gudja United,Hamrun Spartans,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,11/02/2024,16:15,Sirens FC,Marsaxlokk FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/02/2024,,Mosta FC,Valletta FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/02/2024,,St. Luċija FC,Naxxar Lions FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/02/2024,14:00,Birkirkara FC,Hibernians FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/02/2024,16:15,Marsaxlokk FC,Sliema Wanderers,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,18/02/2024,11:00,Hamrun Spartans,Sirens FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,18/02/2024,14:00,Floriana FC,Balzan FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,18/02/2024,16:15,Gżira United,Gudja United,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,24/02/2024,14:00,Balzan FC,Hibernians FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,24/02/2024,16:15,Mosta FC,Birkirkara FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/02/2024,,Gudja United,St. Luċija FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/02/2024,11:00,Sirens FC,Gżira United,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/02/2024,14:00,Valletta FC,Marsaxlokk FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/02/2024,16:15,Sliema Wanderers,Hamrun Spartans,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,25/02/2024,16:30,Naxxar Lions FC,Floriana FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/03/2024,,Hibernians FC,Naxxar Lions FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/03/2024,,St. Luċija FC,Sirens FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/03/2024,14:00,Hamrun Spartans,Valletta FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/03/2024,16:15,Birkirkara FC,Balzan FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/03/2024,11:00,Marsaxlokk FC,Mosta FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/03/2024,14:00,Gżira United,Sliema Wanderers,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/03/2024,16:15,Floriana FC,Gudja United,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,08/03/2024,18:15,Naxxar Lions FC,Balzan FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,09/03/2024,14:00,Marsaxlokk FC,Birkirkara FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,09/03/2024,16:15,Sirens FC,Floriana FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/03/2024,,Mosta FC,Hamrun Spartans,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/03/2024,,Sliema Wanderers,St. Luċija FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/03/2024,14:00,Gudja United,Hibernians FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,10/03/2024,16:15,Valletta FC,Gżira United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,14/03/2024,18:00,Birkirkara FC,Naxxar Lions FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/03/2024,,Hibernians FC,Sirens FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/03/2024,,St. Luċija FC,Valletta FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/03/2024,14:00,Floriana FC,Sliema Wanderers,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,16/03/2024,16:15,Hamrun Spartans,Marsaxlokk FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/03/2024,14:00,Balzan FC,Gudja United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,17/03/2024,16:15,Gżira United,Mosta FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,06/04/2024,,Valletta FC,Floriana FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,06/04/2024,14:00,Sirens FC,Balzan FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,06/04/2024,16:30,Gudja United,Naxxar Lions FC,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,06/04/2024,16:45,Marsaxlokk FC,Gżira United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/04/2024,,Mosta FC,St. Luċija FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/04/2024,14:00,Hamrun Spartans,Birkirkara FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,07/04/2024,16:15,Sliema Wanderers,Hibernians FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,12/04/2024,18:00,St. Luċija FC,Marsaxlokk FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,13/04/2024,14:00,Floriana FC,Mosta FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,13/04/2024,16:15,Gżira United,Hamrun Spartans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,14/04/2024,,Birkirkara FC,Gudja United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,14/04/2024,,Naxxar Lions FC,Sirens FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,14/04/2024,14:00,Balzan FC,Sliema Wanderers,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,14/04/2024,16:15,Hibernians FC,Valletta FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/04/2024,,Hamrun Spartans,St. Luċija FC,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/04/2024,,Marsaxlokk FC,Floriana FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/04/2024,14:00,Gżira United,Birkirkara FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,20/04/2024,16:15,Sliema Wanderers,Naxxar Lions FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/04/2024,11:00,Sirens FC,Gudja United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/04/2024,14:00,Mosta FC,Hibernians FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,21/04/2024,16:15,Valletta FC,Balzan FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/04/2024,14:00,Gudja United,Sliema Wanderers,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/04/2024,15:00,Floriana FC,Hamrun Spartans,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,27/04/2024,16:15,Hibernians FC,Marsaxlokk FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/04/2024,,Balzan FC,Mosta FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/04/2024,,Birkirkara FC,Sirens FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/04/2024,14:00,Naxxar Lions FC,Valletta FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,28/04/2024,16:15,St. Luċija FC,Gżira United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/05/2024,18:00,Sliema Wanderers,Sirens FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,02/05/2024,20:30,Valletta FC,Gudja United,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/05/2024,,St. Luċija FC,Birkirkara FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/05/2024,,Gżira United,Floriana FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/05/2024,,Marsaxlokk FC,Balzan FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,03/05/2024,19:00,Mosta FC,Naxxar Lions FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2023/2024,04/05/2024,14:00,Hamrun Spartans,Hibernians FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2023-24_mt1.txt
+Malta,Malta Premier League,2024/2025,16/08/2024,18:00,Balzan FC,Birkirkara FC,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,16/08/2024,20:15,Sliema Wanderers,Mosta FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,17/08/2024,18:00,Floriana FC,Melita FC,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,17/08/2024,20:15,Naxxar Lions FC,Hibernians FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,18/08/2024,18:00,Hamrun Spartans,St. Patrick FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,18/08/2024,20:15,Marsaxlokk FC,Gżira United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/08/2024,18:00,Naxxar Lions FC,Mosta FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/08/2024,20:15,Birkirkara FC,St. Patrick FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,24/08/2024,18:00,Hamrun Spartans,Floriana FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,24/08/2024,20:15,Marsaxlokk FC,Melita FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/08/2024,18:00,Hibernians FC,Gżira United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/08/2024,20:15,Sliema Wanderers,Balzan FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,28/08/2024,18:00,St. Patrick FC,Floriana FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,28/08/2024,20:30,Hamrun Spartans,Melita FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/08/2024,,Balzan FC,Naxxar Lions FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/08/2024,18:00,Marsaxlokk FC,Birkirkara FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/08/2024,20:15,Gżira United,Mosta FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/08/2024,20:30,Hibernians FC,Sliema Wanderers,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,14/09/2024,18:00,Hibernians FC,Birkirkara FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,14/09/2024,20:30,Melita FC,Gżira United,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,15/09/2024,18:00,Marsaxlokk FC,Sliema Wanderers,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,15/09/2024,20:15,Mosta FC,Hamrun Spartans,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,16/09/2024,18:00,Naxxar Lions FC,Floriana FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,16/09/2024,20:30,Balzan FC,St. Patrick FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/09/2024,18:00,Gżira United,Sliema Wanderers,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/09/2024,20:30,Balzan FC,Hamrun Spartans,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,22/09/2024,18:00,Floriana FC,Hibernians FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,22/09/2024,20:30,St. Patrick FC,Naxxar Lions FC,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/09/2024,18:00,Melita FC,Birkirkara FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/09/2024,20:15,Marsaxlokk FC,Mosta FC,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/09/2024,18:00,Floriana FC,Gżira United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/09/2024,20:30,Naxxar Lions FC,Hamrun Spartans,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,28/09/2024,18:00,St. Patrick FC,Hibernians FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,28/09/2024,20:15,Marsaxlokk FC,Balzan FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/09/2024,18:00,Mosta FC,Birkirkara FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/09/2024,20:30,Sliema Wanderers,Melita FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/10/2024,18:00,Hamrun Spartans,Hibernians FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/10/2024,20:30,St. Patrick FC,Marsaxlokk FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,03/10/2024,,Naxxar Lions FC,Melita FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,03/10/2024,18:00,Mosta FC,Floriana FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,03/10/2024,20:15,Balzan FC,Gżira United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,03/10/2024,20:30,Birkirkara FC,Sliema Wanderers,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/10/2024,13:30,Mosta FC,Hibernians FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/10/2024,18:00,Birkirkara FC,Hamrun Spartans,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,20/10/2024,15:00,Sliema Wanderers,St. Patrick FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,20/10/2024,17:30,Naxxar Lions FC,Gżira United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,20/10/2024,18:30,Melita FC,Balzan FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/10/2024,19:00,Marsaxlokk FC,Floriana FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/10/2024,18:00,Hibernians FC,Melita FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/10/2024,20:30,Sliema Wanderers,Hamrun Spartans,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,26/10/2024,15:00,Floriana FC,Balzan FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,26/10/2024,17:30,Gżira United,Birkirkara FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/10/2024,16:00,Naxxar Lions FC,Marsaxlokk FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/10/2024,18:30,Mosta FC,St. Patrick FC,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/11/2024,18:00,Floriana FC,Sliema Wanderers,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/11/2024,20:30,Balzan FC,Hibernians FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/11/2024,,Melita FC,Mosta FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/11/2024,15:00,Hamrun Spartans,Marsaxlokk FC,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/11/2024,17:30,Gżira United,St. Patrick FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/11/2024,19:00,Birkirkara FC,Naxxar Lions FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,06/11/2024,18:00,St. Patrick FC,Melita FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,06/11/2024,20:30,Mosta FC,Balzan FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,07/11/2024,,Gżira United,Hamrun Spartans,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,07/11/2024,,Naxxar Lions FC,Sliema Wanderers,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,07/11/2024,18:00,Marsaxlokk FC,Hibernians FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,07/11/2024,20:30,Birkirkara FC,Floriana FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/11/2024,13:30,Floriana FC,Mosta FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/11/2024,14:15,Birkirkara FC,Hamrun Spartans,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/11/2024,17:00,Sliema Wanderers,Hibernians FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,24/11/2024,13:30,Gżira United,St. Patrick FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,24/11/2024,16:00,Marsaxlokk FC,Balzan FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/11/2024,19:00,Melita FC,Naxxar Lions FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/11/2024,18:00,Birkirkara FC,Mosta FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/11/2024,20:30,Sliema Wanderers,Hamrun Spartans,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,30/11/2024,14:15,Floriana FC,Hibernians FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,30/11/2024,17:00,Gżira United,Naxxar Lions FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/12/2024,13:30,Melita FC,Marsaxlokk FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/12/2024,16:00,Balzan FC,St. Patrick FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,07/12/2024,14:15,Birkirkara FC,Sliema Wanderers,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,07/12/2024,17:00,Hibernians FC,Mosta FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/12/2024,13:30,Gżira United,Marsaxlokk FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/12/2024,15:00,Floriana FC,Hamrun Spartans,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/12/2024,16:00,Naxxar Lions FC,St. Patrick FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/12/2024,18:30,Melita FC,Balzan FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,14/12/2024,14:15,Birkirkara FC,Hibernians FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,14/12/2024,17:00,Melita FC,St. Patrick FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,15/12/2024,13:30,Marsaxlokk FC,Naxxar Lions FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,15/12/2024,16:00,Gżira United,Balzan FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,17/12/2024,18:00,Hamrun Spartans,Mosta FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,17/12/2024,19:00,Floriana FC,Sliema Wanderers,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/12/2024,,Hibernians FC,Hamrun Spartans,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/12/2024,14:00,Birkirkara FC,Floriana FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/12/2024,16:00,Sliema Wanderers,Mosta FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,22/12/2024,,Marsaxlokk FC,St. Patrick FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,22/12/2024,,Balzan FC,Naxxar Lions FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,22/12/2024,17:00,Gżira United,Melita FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,04/01/2025,14:00,St. Patrick FC,Sliema Wanderers,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,04/01/2025,16:15,Melita FC,Hibernians FC,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,04/01/2025,19:00,Mosta FC,Gżira United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,05/01/2025,13:00,Floriana FC,Naxxar Lions FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,05/01/2025,15:15,Marsaxlokk FC,Hamrun Spartans,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,06/01/2025,19:00,Birkirkara FC,Balzan FC,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,17/01/2025,18:00,Balzan FC,Mosta FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,17/01/2025,20:15,Sliema Wanderers,Naxxar Lions FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,18/01/2025,14:00,Melita FC,Floriana FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,18/01/2025,16:15,Birkirkara FC,Gżira United,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/01/2025,14:00,Hibernians FC,Hamrun Spartans,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/01/2025,16:15,Marsaxlokk FC,St. Patrick FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/01/2025,14:00,Mosta FC,Sliema Wanderers,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/01/2025,15:00,Floriana FC,Hamrun Spartans,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/01/2025,16:15,Gżira United,Naxxar Lions FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,25/01/2025,19:00,St. Patrick FC,Balzan FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,26/01/2025,14:00,Hibernians FC,Marsaxlokk FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,26/01/2025,16:15,Birkirkara FC,Melita FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,31/01/2025,18:00,Balzan FC,Marsaxlokk FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,31/01/2025,20:15,Sliema Wanderers,Hibernians FC,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/02/2025,15:00,Hamrun Spartans,Birkirkara FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/02/2025,19:00,Gżira United,Melita FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/02/2025,14:00,Floriana FC,St. Patrick FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/02/2025,16:15,Mosta FC,Naxxar Lions FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/02/2025,14:00,Birkirkara FC,Mosta FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/02/2025,16:15,Gżira United,Hibernians FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/02/2025,19:00,Melita FC,Sliema Wanderers,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,09/02/2025,14:00,St. Patrick FC,Hamrun Spartans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,09/02/2025,16:15,Floriana FC,Marsaxlokk FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,10/02/2025,15:00,Naxxar Lions FC,Balzan FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,14/02/2025,20:30,Mosta FC,Marsaxlokk FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,15/02/2025,14:00,Naxxar Lions FC,Birkirkara FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,15/02/2025,16:15,Hibernians FC,St. Patrick FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,15/02/2025,19:00,Sliema Wanderers,Gżira United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,16/02/2025,14:00,Balzan FC,Floriana FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,16/02/2025,16:15,Melita FC,Hamrun Spartans,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/02/2025,20:30,Gżira United,Marsaxlokk FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,22/02/2025,13:45,Sliema Wanderers,Floriana FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,22/02/2025,16:00,Hamrun Spartans,Balzan FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/02/2025,13:45,Hibernians FC,Mosta FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/02/2025,16:00,St. Patrick FC,Birkirkara FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,23/02/2025,18:00,Melita FC,Naxxar Lions FC,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/03/2025,13:45,Sliema Wanderers,Marsaxlokk FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/03/2025,16:00,Birkirkara FC,Hibernians FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/03/2025,16:30,Naxxar Lions FC,St. Patrick FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/03/2025,19:00,Balzan FC,Melita FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/03/2025,13:45,Floriana FC,Mosta FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,02/03/2025,16:00,Hamrun Spartans,Gżira United,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/03/2025,,Birkirkara FC,Marsaxlokk FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/03/2025,,Melita FC,St. Patrick FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/03/2025,13:45,Balzan FC,Sliema Wanderers,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,08/03/2025,16:00,Gżira United,Floriana FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,09/03/2025,13:45,Hibernians FC,Naxxar Lions FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,09/03/2025,16:00,Hamrun Spartans,Mosta FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,12/03/2025,19:00,Floriana FC,Birkirkara FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,13/03/2025,,Mosta FC,Melita FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,13/03/2025,,St. Patrick FC,Gżira United,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,13/03/2025,18:00,Naxxar Lions FC,Marsaxlokk FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,13/03/2025,18:30,Hamrun Spartans,Sliema Wanderers,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,13/03/2025,20:45,Hibernians FC,Balzan FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,28/03/2025,20:00,Gżira United,Balzan FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/03/2025,14:00,Floriana FC,Hibernians FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,29/03/2025,17:00,St. Patrick FC,Mosta FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,30/03/2025,14:00,Sliema Wanderers,Birkirkara FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,30/03/2025,17:00,Melita FC,Marsaxlokk FC,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,31/03/2025,15:00,Hamrun Spartans,Naxxar Lions FC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,04/04/2025,18:00,Gżira United,Balzan FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,04/04/2025,20:15,Mosta FC,Marsaxlokk FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,05/04/2025,13:45,St. Patrick FC,Naxxar Lions FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,05/04/2025,16:00,Birkirkara FC,Hamrun Spartans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,06/04/2025,13:45,Floriana FC,Sliema Wanderers,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,06/04/2025,16:00,Hibernians FC,Melita FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,11/04/2025,18:00,Hibernians FC,Naxxar Lions FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,11/04/2025,20:15,St. Patrick FC,Gżira United,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,12/04/2025,13:45,Floriana FC,Marsaxlokk FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,12/04/2025,16:00,Mosta FC,Hamrun Spartans,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,13/04/2025,13:45,Birkirkara FC,Sliema Wanderers,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,13/04/2025,16:00,Balzan FC,Melita FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/04/2025,,St. Patrick FC,Balzan FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/04/2025,,Birkirkara FC,Mosta FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/04/2025,13:45,Marsaxlokk FC,Sliema Wanderers,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,19/04/2025,16:00,Hibernians FC,Gżira United,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/04/2025,19:00,Naxxar Lions FC,Melita FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,21/04/2025,19:00,Floriana FC,Hamrun Spartans,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/04/2025,14:30,Sliema Wanderers,Hamrun Spartans,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/04/2025,15:15,Birkirkara FC,Marsaxlokk FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/04/2025,17:30,Hibernians FC,Balzan FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,27/04/2025,17:45,Floriana FC,Mosta FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,28/04/2025,18:00,St. Patrick FC,Melita FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,28/04/2025,20:15,Gżira United,Naxxar Lions FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,30/04/2025,,Mosta FC,Sliema Wanderers,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,30/04/2025,,Marsaxlokk FC,Hamrun Spartans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,30/04/2025,18:30,Birkirkara FC,Floriana FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,01/05/2025,13:00,St. Patrick FC,Hibernians FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,03/05/2025,,Gżira United,Melita FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,03/05/2025,17:00,Balzan FC,Naxxar Lions FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,04/05/2025,18:00,Sliema Wanderers,Birkirkara FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,05/05/2025,19:15,Floriana FC,Hamrun Spartans,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,09/05/2025,18:15,Melita FC,Naxxar Lions FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,09/05/2025,20:30,Sliema Wanderers,Floriana FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt
+Malta,Malta Premier League,2024/2025,10/05/2025,18:00,Hamrun Spartans,Birkirkara FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/malta/2024-25_mt1.txt

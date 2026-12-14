@@ -1,0 +1,241 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Czech Republic,Czech Republic National League,2024/2025,19/07/2024,18:00,SFC Opava,FC Sellier & Bellot Vlašim,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/07/2024,,MFK Vyškov,1. SK Prostějov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/07/2024,10:15,MFK Chrudim,Sigma Olomouc B,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/07/2024,16:30,SK Líšeň,FC Zlín,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/07/2024,17:00,FK MAS Táborsko,Slavia Praha B,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,21/07/2024,10:30,AC Sparta Praha B,Baník Ostrava B,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,21/07/2024,17:00,FK Varnsdorf,Viktoria Žižkov,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,22/07/2024,17:30,Vysočina Jihlava,Zbrojovka Brno,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/07/2024,,FC Sellier & Bellot Vlašim,MFK Chrudim,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/07/2024,,Vysočina Jihlava,MFK Vyškov,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/07/2024,,SFC Opava,Zbrojovka Brno,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/07/2024,18:00,FC Zlín,FK MAS Táborsko,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,27/07/2024,10:15,Sigma Olomouc B,1. SK Prostějov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/07/2024,10:15,Viktoria Žižkov,SK Líšeň,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/07/2024,10:30,Slavia Praha B,AC Sparta Praha B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,,SK Líšeň,Slavia Praha B,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,,FK Varnsdorf,SFC Opava,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,,AC Sparta Praha B,Vysočina Jihlava,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,,MFK Chrudim,Zbrojovka Brno,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,,FK MAS Táborsko,Baník Ostrava B,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,17:00,MFK Vyškov,FC Sellier & Bellot Vlašim,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,17:30,1. SK Prostějov,FC Zlín,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,31/07/2024,18:00,Sigma Olomouc B,Viktoria Žižkov,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/08/2024,18:00,Zbrojovka Brno,FK Varnsdorf,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/08/2024,,Slavia Praha B,MFK Chrudim,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/08/2024,,Baník Ostrava B,MFK Vyškov,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/08/2024,,Vysočina Jihlava,FK MAS Táborsko,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/08/2024,10:15,Viktoria Žižkov,1. SK Prostějov,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/08/2024,16:00,SFC Opava,AC Sparta Praha B,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/08/2024,17:00,FC Sellier & Bellot Vlašim,SK Líšeň,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,05/08/2024,17:30,FC Zlín,Sigma Olomouc B,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/08/2024,17:00,Baník Ostrava B,FK Varnsdorf,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/08/2024,,FC Zlín,Viktoria Žižkov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/08/2024,18:00,1. SK Prostějov,FC Sellier & Bellot Vlašim,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,10/08/2024,10:15,MFK Chrudim,Baník Ostrava B,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,10/08/2024,15:00,FK MAS Táborsko,Zbrojovka Brno,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,10/08/2024,17:00,SK Líšeň,SFC Opava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/08/2024,10:15,Sigma Olomouc B,Vysočina Jihlava,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/08/2024,10:30,AC Sparta Praha B,FK Varnsdorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,12/08/2024,17:30,MFK Vyškov,Slavia Praha B,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/08/2024,,Vysočina Jihlava,SK Líšeň,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/08/2024,,SFC Opava,MFK Vyškov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/08/2024,18:00,FC Sellier & Bellot Vlašim,FC Zlín,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/08/2024,,Slavia Praha B,Sigma Olomouc B,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/08/2024,,Baník Ostrava B,1. SK Prostějov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/08/2024,10:15,Viktoria Žižkov,FK MAS Táborsko,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/08/2024,18:00,Zbrojovka Brno,AC Sparta Praha B,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,23/08/2024,18:00,1. SK Prostějov,Vysočina Jihlava,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,24/08/2024,10:15,MFK Chrudim,AC Sparta Praha B,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,24/08/2024,17:00,SK Líšeň,FK Varnsdorf,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/08/2024,,Viktoria Žižkov,FC Sellier & Bellot Vlašim,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/08/2024,10:15,Sigma Olomouc B,Baník Ostrava B,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/08/2024,17:00,FK MAS Táborsko,SFC Opava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/08/2024,17:30,MFK Vyškov,Zbrojovka Brno,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,30/08/2024,,Vysočina Jihlava,Viktoria Žižkov,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,30/08/2024,,SFC Opava,MFK Chrudim,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,30/08/2024,18:00,FC Sellier & Bellot Vlašim,Sigma Olomouc B,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/09/2024,,Baník Ostrava B,SK Líšeň,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/09/2024,10:15,Slavia Praha B,1. SK Prostějov,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/09/2024,15:00,AC Sparta Praha B,FK MAS Táborsko,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/09/2024,17:30,FK Varnsdorf,MFK Vyškov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/09/2024,18:00,Zbrojovka Brno,FC Zlín,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/09/2024,17:30,FC Zlín,Slavia Praha B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/09/2024,16:30,FK Varnsdorf,MFK Chrudim,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,21/09/2024,10:15,MFK Chrudim,FK MAS Táborsko,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,21/09/2024,10:30,AC Sparta Praha B,MFK Vyškov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,21/09/2024,17:00,Zbrojovka Brno,SK Líšeň,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,22/09/2024,,Baník Ostrava B,FC Zlín,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,22/09/2024,10:15,Slavia Praha B,Viktoria Žižkov,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,22/09/2024,16:30,FK Varnsdorf,Sigma Olomouc B,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,23/09/2024,17:45,Vysočina Jihlava,FC Sellier & Bellot Vlašim,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,27/09/2024,18:00,FC Sellier & Bellot Vlašim,Baník Ostrava B,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/09/2024,,SK Líšeň,MFK Chrudim,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/09/2024,10:15,Viktoria Žižkov,SFC Opava,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/09/2024,16:00,FC Zlín,AC Sparta Praha B,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/09/2024,16:30,FK MAS Táborsko,MFK Vyškov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/09/2024,18:00,1. SK Prostějov,FK Varnsdorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,29/09/2024,,Slavia Praha B,Vysočina Jihlava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,29/09/2024,10:15,Sigma Olomouc B,Zbrojovka Brno,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/10/2024,,Viktoria Žižkov,Baník Ostrava B,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/10/2024,,MFK Vyškov,MFK Chrudim,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/10/2024,,FK MAS Táborsko,FK Varnsdorf,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/10/2024,,SK Líšeň,AC Sparta Praha B,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/10/2024,,FC Sellier & Bellot Vlašim,Slavia Praha B,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/10/2024,16:00,Sigma Olomouc B,SFC Opava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/10/2024,18:00,1. SK Prostějov,Zbrojovka Brno,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,05/10/2024,10:15,MFK Chrudim,Viktoria Žižkov,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,05/10/2024,16:00,FK MAS Táborsko,SK Líšeň,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,05/10/2024,17:00,Zbrojovka Brno,FC Sellier & Bellot Vlašim,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/10/2024,,AC Sparta Praha B,1. SK Prostějov,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/10/2024,,MFK Vyškov,Sigma Olomouc B,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/10/2024,10:15,Baník Ostrava B,Vysočina Jihlava,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/10/2024,14:00,SFC Opava,Slavia Praha B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/10/2024,16:00,FK Varnsdorf,FC Zlín,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/10/2024,,FC Sellier & Bellot Vlašim,FK MAS Táborsko,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/10/2024,,Vysočina Jihlava,FK Varnsdorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,18/10/2024,18:00,FC Zlín,SFC Opava,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,19/10/2024,15:30,SK Líšeň,MFK Vyškov,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/10/2024,,Viktoria Žižkov,Zbrojovka Brno,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/10/2024,,Slavia Praha B,Baník Ostrava B,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/10/2024,10:15,Sigma Olomouc B,AC Sparta Praha B,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,21/10/2024,17:00,1. SK Prostějov,MFK Chrudim,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,22/10/2024,17:30,FC Zlín,Vysočina Jihlava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/10/2024,,Zbrojovka Brno,Slavia Praha B,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/10/2024,18:00,SFC Opava,Baník Ostrava B,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/10/2024,,MFK Vyškov,FC Zlín,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/10/2024,10:15,MFK Chrudim,Vysočina Jihlava,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/10/2024,13:30,FK MAS Táborsko,Sigma Olomouc B,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/10/2024,14:30,SK Líšeň,1. SK Prostějov,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,27/10/2024,10:30,AC Sparta Praha B,Viktoria Žižkov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,27/10/2024,14:30,FK Varnsdorf,FC Sellier & Bellot Vlašim,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/11/2024,17:00,1. SK Prostějov,FK MAS Táborsko,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/11/2024,18:00,FC Sellier & Bellot Vlašim,AC Sparta Praha B,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/11/2024,18:00,Vysočina Jihlava,SFC Opava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/11/2024,,Viktoria Žižkov,MFK Vyškov,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/11/2024,,Slavia Praha B,FK Varnsdorf,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/11/2024,,Baník Ostrava B,Zbrojovka Brno,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/11/2024,10:15,Sigma Olomouc B,SK Líšeň,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/11/2024,18:00,FC Zlín,MFK Chrudim,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,08/11/2024,17:00,1. SK Prostějov,Sigma Olomouc B,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/11/2024,,SK Líšeň,Viktoria Žižkov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/11/2024,10:15,MFK Chrudim,FC Sellier & Bellot Vlašim,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/11/2024,14:00,FK MAS Táborsko,FC Zlín,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/11/2024,15:00,Zbrojovka Brno,SFC Opava,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,10/11/2024,,MFK Vyškov,Vysočina Jihlava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,10/11/2024,10:15,AC Sparta Praha B,Slavia Praha B,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,10/11/2024,14:00,FK Varnsdorf,Baník Ostrava B,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/11/2024,13:30,SFC Opava,1. SK Prostějov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/03/2025,14:00,SFC Opava,FK Varnsdorf,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/03/2025,15:00,Zbrojovka Brno,MFK Chrudim,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/03/2025,10:15,Viktoria Žižkov,Sigma Olomouc B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/03/2025,11:00,Slavia Praha B,SK Líšeň,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/03/2025,14:30,Baník Ostrava B,FK MAS Táborsko,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/03/2025,15:00,Vysočina Jihlava,AC Sparta Praha B,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/03/2025,17:30,FC Zlín,1. SK Prostějov,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/03/2025,18:00,1. SK Prostějov,Viktoria Žižkov,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,08/03/2025,,MFK Vyškov,Baník Ostrava B,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,08/03/2025,10:15,MFK Chrudim,Slavia Praha B,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,08/03/2025,14:30,SK Líšeň,FC Sellier & Bellot Vlašim,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/03/2025,10:15,Sigma Olomouc B,FC Zlín,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/03/2025,10:30,AC Sparta Praha B,SFC Opava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,09/03/2025,14:30,FK Varnsdorf,Zbrojovka Brno,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,10/03/2025,16:30,FK MAS Táborsko,Vysočina Jihlava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,14/03/2025,17:00,Vysočina Jihlava,Sigma Olomouc B,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,14/03/2025,17:30,FC Sellier & Bellot Vlašim,1. SK Prostějov,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,15/03/2025,14:00,SFC Opava,SK Líšeň,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,15/03/2025,15:00,Zbrojovka Brno,FK MAS Táborsko,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/03/2025,,Baník Ostrava B,MFK Chrudim,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/03/2025,10:15,Viktoria Žižkov,FC Zlín,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/03/2025,11:00,Slavia Praha B,MFK Vyškov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/03/2025,14:30,FK Varnsdorf,AC Sparta Praha B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/03/2025,17:00,FC Zlín,FC Sellier & Bellot Vlašim,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/03/2025,18:00,1. SK Prostějov,Baník Ostrava B,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,29/03/2025,,MFK Chrudim,FK Varnsdorf,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,29/03/2025,,SK Líšeň,Vysočina Jihlava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,29/03/2025,10:15,MFK Vyškov,SFC Opava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,29/03/2025,15:00,FK MAS Táborsko,Viktoria Žižkov,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,30/03/2025,10:15,Sigma Olomouc B,Slavia Praha B,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,30/03/2025,10:30,AC Sparta Praha B,Zbrojovka Brno,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,01/04/2025,17:00,FC Sellier & Bellot Vlašim,MFK Vyškov,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/04/2025,18:00,Vysočina Jihlava,1. SK Prostějov,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,05/04/2025,,SFC Opava,FK MAS Táborsko,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,05/04/2025,14:00,Zbrojovka Brno,MFK Vyškov,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/04/2025,10:15,Slavia Praha B,FC Zlín,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/04/2025,10:30,AC Sparta Praha B,MFK Chrudim,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/04/2025,16:30,FK Varnsdorf,SK Líšeň,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,06/04/2025,17:00,FC Sellier & Bellot Vlašim,Viktoria Žižkov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/04/2025,17:00,Baník Ostrava B,Sigma Olomouc B,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/04/2025,,FC Zlín,Zbrojovka Brno,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/04/2025,18:00,1. SK Prostějov,Slavia Praha B,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,12/04/2025,,MFK Vyškov,FK Varnsdorf,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,12/04/2025,,FK MAS Táborsko,AC Sparta Praha B,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,12/04/2025,10:15,MFK Chrudim,SFC Opava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,12/04/2025,16:00,SK Líšeň,Baník Ostrava B,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,13/04/2025,,Viktoria Žižkov,Vysočina Jihlava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,13/04/2025,10:15,Sigma Olomouc B,FC Sellier & Bellot Vlašim,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,,Vysočina Jihlava,FC Zlín,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,,Baník Ostrava B,Viktoria Žižkov,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,,Slavia Praha B,FC Sellier & Bellot Vlašim,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,,MFK Chrudim,MFK Vyškov,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,,FK Varnsdorf,FK MAS Táborsko,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,16:30,AC Sparta Praha B,SK Líšeň,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,17:00,SFC Opava,Sigma Olomouc B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,16/04/2025,18:00,Zbrojovka Brno,1. SK Prostějov,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,19/04/2025,10:15,MFK Vyškov,AC Sparta Praha B,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,19/04/2025,12:30,SK Líšeň,Zbrojovka Brno,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,19/04/2025,17:00,FK MAS Táborsko,MFK Chrudim,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/04/2025,,Sigma Olomouc B,FK Varnsdorf,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/04/2025,,FC Zlín,Baník Ostrava B,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/04/2025,10:15,Viktoria Žižkov,Slavia Praha B,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/04/2025,17:00,FC Sellier & Bellot Vlašim,Vysočina Jihlava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,20/04/2025,18:00,1. SK Prostějov,SFC Opava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/04/2025,18:00,Vysočina Jihlava,Slavia Praha B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/04/2025,,SFC Opava,Viktoria Žižkov,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/04/2025,10:15,MFK Chrudim,SK Líšeň,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,26/04/2025,17:00,Zbrojovka Brno,Sigma Olomouc B,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,27/04/2025,10:30,AC Sparta Praha B,FC Zlín,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,27/04/2025,17:00,FK Varnsdorf,1. SK Prostějov,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/04/2025,,MFK Vyškov,FK MAS Táborsko,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,28/04/2025,17:00,Baník Ostrava B,FC Sellier & Bellot Vlašim,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/05/2025,17:30,FC Zlín,FK Varnsdorf,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/05/2025,18:00,FC Sellier & Bellot Vlašim,Zbrojovka Brno,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,02/05/2025,19:00,Vysočina Jihlava,Baník Ostrava B,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/05/2025,17:00,SK Líšeň,FK MAS Táborsko,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,03/05/2025,18:00,1. SK Prostějov,AC Sparta Praha B,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/05/2025,,Viktoria Žižkov,MFK Chrudim,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/05/2025,,Sigma Olomouc B,MFK Vyškov,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,04/05/2025,10:15,Slavia Praha B,SFC Opava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,,Zbrojovka Brno,Viktoria Žižkov,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,,Baník Ostrava B,Slavia Praha B,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,,SFC Opava,FC Zlín,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,,FK MAS Táborsko,FC Sellier & Bellot Vlašim,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,,FK Varnsdorf,Vysočina Jihlava,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,,MFK Vyškov,SK Líšeň,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,17:00,AC Sparta Praha B,Sigma Olomouc B,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,07/05/2025,17:30,MFK Chrudim,1. SK Prostějov,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/05/2025,,Viktoria Žižkov,AC Sparta Praha B,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/05/2025,,Sigma Olomouc B,FK MAS Táborsko,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/05/2025,,Vysočina Jihlava,MFK Chrudim,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/05/2025,,FC Zlín,MFK Vyškov,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/05/2025,10:15,Slavia Praha B,Zbrojovka Brno,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/05/2025,17:00,FC Sellier & Bellot Vlašim,FK Varnsdorf,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,11/05/2025,18:00,1. SK Prostějov,SK Líšeň,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,12/05/2025,17:00,Baník Ostrava B,SFC Opava,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,,SK Líšeň,Sigma Olomouc B,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,,MFK Chrudim,FC Zlín,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,,MFK Vyškov,Viktoria Žižkov,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,,AC Sparta Praha B,FC Sellier & Bellot Vlašim,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,,FK Varnsdorf,Slavia Praha B,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,,SFC Opava,Vysočina Jihlava,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,,Zbrojovka Brno,Baník Ostrava B,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,17/05/2025,15:00,FK MAS Táborsko,1. SK Prostějov,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,,Zbrojovka Brno,Vysočina Jihlava,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,,Viktoria Žižkov,FK Varnsdorf,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,,Baník Ostrava B,AC Sparta Praha B,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,,Sigma Olomouc B,MFK Chrudim,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,,1. SK Prostějov,MFK Vyškov,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,,Slavia Praha B,FK MAS Táborsko,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,,FC Zlín,SK Líšeň,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt
+Czech Republic,Czech Republic National League,2024/2025,25/05/2025,17:00,FC Sellier & Bellot Vlašim,SFC Opava,,,,https://raw.githubusercontent.com/openfootball/europe/master/czech-republic/2024-25_cz2.txt

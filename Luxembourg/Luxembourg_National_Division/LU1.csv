@@ -1,0 +1,481 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Luxembourg,Luxembourg National Division,2023/2024,05/08/2023,18:00,FC Schifflange 95,Union Titus Pétange,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/08/2023,,UN Käerjéng,FC Mondercange,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/08/2023,,Marisca Mersch,Victoria Rosport,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/08/2023,,US Mondorf,RFCU Luxemburg,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/08/2023,,UNA Strassen,Swift Hesperange,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/08/2023,16:00,F91 Dudelange,FC Wiltz 71,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/08/2023,18:30,Jeunesse Esch,Progrès Niedercorn,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/08/2023,19:00,FC Differdange 03,CS FOLA Esch,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,,FC Mondercange,US Mondorf,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,,RFCU Luxemburg,FC Differdange 03,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,,UNA Strassen,UN Käerjéng,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,,Union Titus Pétange,Swift Hesperange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,,Victoria Rosport,FC Schifflange 95,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,,FC Wiltz 71,Jeunesse Esch,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,16:00,CS FOLA Esch,F91 Dudelange,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/08/2023,18:30,Progrès Niedercorn,Marisca Mersch,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,,FC Differdange 03,FC Mondercange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,,Swift Hesperange,Victoria Rosport,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,,Jeunesse Esch,CS FOLA Esch,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,,Marisca Mersch,FC Wiltz 71,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,,US Mondorf,UN Käerjéng,5,3,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,,FC Schifflange 95,Progrès Niedercorn,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,16:00,F91 Dudelange,RFCU Luxemburg,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/08/2023,18:30,Union Titus Pétange,UNA Strassen,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,,UN Käerjéng,FC Differdange 03,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,,FC Mondercange,F91 Dudelange,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,,RFCU Luxemburg,Jeunesse Esch,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,,UNA Strassen,US Mondorf,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,,Victoria Rosport,Union Titus Pétange,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,,FC Wiltz 71,FC Schifflange 95,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,16:00,CS FOLA Esch,Marisca Mersch,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/08/2023,18:30,Progrès Niedercorn,Swift Hesperange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,,FC Differdange 03,US Mondorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,,Jeunesse Esch,FC Mondercange,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,,Marisca Mersch,RFCU Luxemburg,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,,FC Schifflange 95,CS FOLA Esch,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,,Union Titus Pétange,Progrès Niedercorn,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,,Victoria Rosport,UNA Strassen,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,16:00,F91 Dudelange,UN Käerjéng,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/09/2023,18:30,Swift Hesperange,FC Wiltz 71,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,,Progrès Niedercorn,Victoria Rosport,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,,UN Käerjéng,Jeunesse Esch,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,,FC Mondercange,Marisca Mersch,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,,US Mondorf,F91 Dudelange,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,,RFCU Luxemburg,FC Schifflange 95,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,,FC Wiltz 71,Union Titus Pétange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,16:00,CS FOLA Esch,Swift Hesperange,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/09/2023,18:30,UNA Strassen,FC Differdange 03,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/09/2023,20:00,Marisca Mersch,UN Käerjéng,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,23/09/2023,,Union Titus Pétange,CS FOLA Esch,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,23/09/2023,18:00,F91 Dudelange,FC Differdange 03,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,23/09/2023,18:30,Progrès Niedercorn,UNA Strassen,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,23/09/2023,19:30,Swift Hesperange,RFCU Luxemburg,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,24/09/2023,,FC Schifflange 95,FC Mondercange,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,24/09/2023,,Victoria Rosport,FC Wiltz 71,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,24/09/2023,16:00,Jeunesse Esch,US Mondorf,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,,FC Differdange 03,Jeunesse Esch,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,,UN Käerjéng,FC Schifflange 95,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,,FC Mondercange,Swift Hesperange,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,,US Mondorf,Marisca Mersch,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,,RFCU Luxemburg,Union Titus Pétange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,,UNA Strassen,F91 Dudelange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,,FC Wiltz 71,Progrès Niedercorn,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,27/09/2023,20:00,CS FOLA Esch,Victoria Rosport,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,,Jeunesse Esch,F91 Dudelange,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,,Marisca Mersch,FC Differdange 03,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,,FC Schifflange 95,US Mondorf,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,,Union Titus Pétange,FC Mondercange,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,,Victoria Rosport,RFCU Luxemburg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,,FC Wiltz 71,UNA Strassen,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,16:00,Swift Hesperange,UN Käerjéng,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,08/10/2023,18:30,Progrès Niedercorn,CS FOLA Esch,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,21/10/2023,18:00,FC Differdange 03,FC Schifflange 95,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/10/2023,,F91 Dudelange,Marisca Mersch,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/10/2023,,FC Mondercange,Victoria Rosport,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/10/2023,,US Mondorf,Swift Hesperange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/10/2023,,RFCU Luxemburg,Progrès Niedercorn,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/10/2023,,UNA Strassen,Jeunesse Esch,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/10/2023,16:00,CS FOLA Esch,FC Wiltz 71,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,22/10/2023,18:30,UN Käerjéng,Union Titus Pétange,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/11/2023,,FC Wiltz 71,RFCU Luxemburg,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/11/2023,,Swift Hesperange,FC Differdange 03,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/11/2023,,Union Titus Pétange,US Mondorf,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/11/2023,,Victoria Rosport,UN Käerjéng,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/11/2023,14:30,FC Schifflange 95,F91 Dudelange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/11/2023,15:30,Progrès Niedercorn,FC Mondercange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/11/2023,16:00,CS FOLA Esch,UNA Strassen,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/11/2023,18:00,RFCU Luxemburg,CS FOLA Esch,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/11/2023,,FC Differdange 03,Union Titus Pétange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/11/2023,,Jeunesse Esch,FC Schifflange 95,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/11/2023,,UN Käerjéng,Progrès Niedercorn,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/11/2023,,FC Mondercange,FC Wiltz 71,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/11/2023,,UNA Strassen,Marisca Mersch,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/11/2023,16:00,F91 Dudelange,Swift Hesperange,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,,Swift Hesperange,Jeunesse Esch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,,RFCU Luxemburg,UNA Strassen,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,,Union Titus Pétange,F91 Dudelange,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,,Victoria Rosport,FC Differdange 03,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,,FC Wiltz 71,UN Käerjéng,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,14:30,FC Schifflange 95,Marisca Mersch,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,15:30,Progrès Niedercorn,US Mondorf,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/11/2023,16:00,CS FOLA Esch,FC Mondercange,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,29/11/2023,20:00,Marisca Mersch,Jeunesse Esch,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,29/11/2023,20:00,US Mondorf,Victoria Rosport,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,02/12/2023,,Marisca Mersch,Swift Hesperange,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,02/12/2023,16:00,Jeunesse Esch,Union Titus Pétange,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,02/12/2023,17:00,FC Mondercange,RFCU Luxemburg,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/12/2023,,FC Differdange 03,Progrès Niedercorn,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/12/2023,,US Mondorf,FC Wiltz 71,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/12/2023,,UNA Strassen,FC Schifflange 95,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/12/2023,15:00,UN Käerjéng,CS FOLA Esch,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/12/2023,16:00,F91 Dudelange,Victoria Rosport,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,09/12/2023,,FC Wiltz 71,FC Differdange 03,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,09/12/2023,16:00,Union Titus Pétange,Marisca Mersch,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,09/12/2023,16:30,Victoria Rosport,Jeunesse Esch,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/12/2023,,FC Mondercange,UNA Strassen,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/12/2023,,RFCU Luxemburg,UN Käerjéng,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/12/2023,15:00,CS FOLA Esch,US Mondorf,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/12/2023,15:30,Progrès Niedercorn,F91 Dudelange,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/12/2023,16:00,Swift Hesperange,FC Schifflange 95,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,,FC Differdange 03,RFCU Luxemburg,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,,Swift Hesperange,Union Titus Pétange,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,,Jeunesse Esch,FC Wiltz 71,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,,UN Käerjéng,UNA Strassen,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,,Marisca Mersch,Progrès Niedercorn,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,,US Mondorf,FC Mondercange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,14:30,FC Schifflange 95,Victoria Rosport,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,11/02/2024,16:00,F91 Dudelange,CS FOLA Esch,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,,UN Käerjéng,US Mondorf,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,,FC Mondercange,FC Differdange 03,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,,RFCU Luxemburg,F91 Dudelange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,,UNA Strassen,Union Titus Pétange,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,,Victoria Rosport,Swift Hesperange,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,,FC Wiltz 71,Marisca Mersch,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,16:00,Progrès Niedercorn,FC Schifflange 95,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/02/2024,18:30,CS FOLA Esch,Jeunesse Esch,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,24/02/2024,17:00,Jeunesse Esch,RFCU Luxemburg,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,25/02/2024,,FC Differdange 03,UN Käerjéng,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,25/02/2024,,Swift Hesperange,Progrès Niedercorn,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,25/02/2024,,US Mondorf,UNA Strassen,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,25/02/2024,,Union Titus Pétange,Victoria Rosport,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,25/02/2024,15:00,FC Schifflange 95,FC Wiltz 71,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,25/02/2024,16:00,F91 Dudelange,FC Mondercange,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,,Progrès Niedercorn,Union Titus Pétange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,,UN Käerjéng,F91 Dudelange,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,,FC Mondercange,Jeunesse Esch,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,,US Mondorf,FC Differdange 03,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,,RFCU Luxemburg,Marisca Mersch,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,,UNA Strassen,Victoria Rosport,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,,FC Wiltz 71,Swift Hesperange,4,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,03/03/2024,16:00,CS FOLA Esch,FC Schifflange 95,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,06/03/2024,20:00,Marisca Mersch,CS FOLA Esch,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,09/03/2024,16:00,Union Titus Pétange,FC Wiltz 71,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/03/2024,,FC Differdange 03,UNA Strassen,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/03/2024,,Swift Hesperange,CS FOLA Esch,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/03/2024,,Jeunesse Esch,UN Käerjéng,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/03/2024,,Marisca Mersch,FC Mondercange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/03/2024,,Victoria Rosport,Progrès Niedercorn,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/03/2024,15:00,FC Schifflange 95,RFCU Luxemburg,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,10/03/2024,16:00,F91 Dudelange,US Mondorf,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,16/03/2024,17:00,FC Differdange 03,F91 Dudelange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/03/2024,,UN Käerjéng,Marisca Mersch,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/03/2024,,FC Mondercange,FC Schifflange 95,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/03/2024,,US Mondorf,Jeunesse Esch,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/03/2024,,RFCU Luxemburg,Swift Hesperange,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/03/2024,,UNA Strassen,Progrès Niedercorn,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/03/2024,,FC Wiltz 71,Victoria Rosport,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,17/03/2024,16:00,CS FOLA Esch,Union Titus Pétange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,,FC Schifflange 95,UN Käerjéng,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,,Swift Hesperange,FC Mondercange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,,Marisca Mersch,US Mondorf,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,,Union Titus Pétange,RFCU Luxemburg,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,16:00,Jeunesse Esch,FC Differdange 03,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,16:30,Victoria Rosport,CS FOLA Esch,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,18:00,F91 Dudelange,UNA Strassen,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,30/03/2024,18:30,Progrès Niedercorn,FC Wiltz 71,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,,F91 Dudelange,Jeunesse Esch,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,,FC Differdange 03,Marisca Mersch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,,UN Käerjéng,Swift Hesperange,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,,FC Mondercange,Union Titus Pétange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,,US Mondorf,FC Schifflange 95,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,,RFCU Luxemburg,Victoria Rosport,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,,UNA Strassen,FC Wiltz 71,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,07/04/2024,16:00,CS FOLA Esch,Progrès Niedercorn,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,,Swift Hesperange,US Mondorf,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,,Jeunesse Esch,UNA Strassen,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,,Marisca Mersch,F91 Dudelange,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,,FC Schifflange 95,FC Differdange 03,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,,Union Titus Pétange,UN Käerjéng,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,,Victoria Rosport,FC Mondercange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,,FC Wiltz 71,CS FOLA Esch,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,14/04/2024,16:00,Progrès Niedercorn,RFCU Luxemburg,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/04/2024,,Jeunesse Esch,Marisca Mersch,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/04/2024,,FC Mondercange,Progrès Niedercorn,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/04/2024,,US Mondorf,Union Titus Pétange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,20/04/2024,18:00,FC Differdange 03,Swift Hesperange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,21/04/2024,,UN Käerjéng,Victoria Rosport,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,21/04/2024,,RFCU Luxemburg,FC Wiltz 71,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,21/04/2024,,UNA Strassen,CS FOLA Esch,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,21/04/2024,16:00,F91 Dudelange,FC Schifflange 95,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,,Marisca Mersch,UNA Strassen,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,,FC Schifflange 95,Jeunesse Esch,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,,Union Titus Pétange,FC Differdange 03,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,,Victoria Rosport,US Mondorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,,FC Wiltz 71,FC Mondercange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,16:00,CS FOLA Esch,RFCU Luxemburg,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,18:00,Swift Hesperange,F91 Dudelange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,28/04/2024,18:30,Progrès Niedercorn,UN Käerjéng,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,,FC Differdange 03,Victoria Rosport,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,,Jeunesse Esch,Swift Hesperange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,,UN Käerjéng,FC Wiltz 71,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,,Marisca Mersch,FC Schifflange 95,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,,FC Mondercange,CS FOLA Esch,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,,US Mondorf,Progrès Niedercorn,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,,UNA Strassen,RFCU Luxemburg,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,05/05/2024,16:00,F91 Dudelange,Union Titus Pétange,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/05/2024,,RFCU Luxemburg,FC Mondercange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/05/2024,,Union Titus Pétange,Jeunesse Esch,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/05/2024,,Victoria Rosport,F91 Dudelange,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/05/2024,,FC Wiltz 71,US Mondorf,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/05/2024,16:00,Swift Hesperange,Marisca Mersch,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/05/2024,18:00,FC Schifflange 95,UNA Strassen,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,12/05/2024,18:30,CS FOLA Esch,UN Käerjéng,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,13/05/2024,20:00,Progrès Niedercorn,FC Differdange 03,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,,FC Differdange 03,FC Wiltz 71,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,,Jeunesse Esch,Victoria Rosport,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,,UN Käerjéng,RFCU Luxemburg,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,,Marisca Mersch,Union Titus Pétange,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,,US Mondorf,CS FOLA Esch,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,,FC Schifflange 95,Swift Hesperange,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,,UNA Strassen,FC Mondercange,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,18/05/2024,18:00,F91 Dudelange,Progrès Niedercorn,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,,Progrès Niedercorn,Jeunesse Esch,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,,Swift Hesperange,UNA Strassen,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,,FC Mondercange,UN Käerjéng,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,,RFCU Luxemburg,US Mondorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,,Union Titus Pétange,FC Schifflange 95,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,,Victoria Rosport,Marisca Mersch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,,FC Wiltz 71,F91 Dudelange,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2023/2024,26/05/2024,16:00,CS FOLA Esch,FC Differdange 03,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2023-24_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/08/2024,18:00,FC Rodange 91,RFCU Luxemburg,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/08/2024,,Victoria Rosport,CS FOLA Esch,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/08/2024,,SC Bettembourg,F91 Dudelange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/08/2024,,Jeunesse Esch,US Mondorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/08/2024,,Swift Hesperange,Union Titus Pétange,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/08/2024,16:00,US Hostert,FC Wiltz 71,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/08/2024,18:30,FC Mondercange,Progrès Niedercorn,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,05/08/2024,20:00,FC Differdange 03,UNA Strassen,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,,Union Titus Pétange,FC Mondercange,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,,US Mondorf,SC Bettembourg,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,,F91 Dudelange,Victoria Rosport,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,,CS FOLA Esch,FC Differdange 03,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,,UNA Strassen,FC Rodange 91,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,,RFCU Luxemburg,FC Wiltz 71,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,16:00,US Hostert,Swift Hesperange,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/08/2024,18:30,Progrès Niedercorn,Jeunesse Esch,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,17/08/2024,18:00,RFCU Luxemburg,US Hostert,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/08/2024,,FC Rodange 91,CS FOLA Esch,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/08/2024,,Victoria Rosport,US Mondorf,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/08/2024,,Jeunesse Esch,Union Titus Pétange,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/08/2024,,SC Bettembourg,Progrès Niedercorn,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/08/2024,,FC Mondercange,Swift Hesperange,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/08/2024,16:00,FC Wiltz 71,UNA Strassen,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/08/2024,18:30,FC Differdange 03,F91 Dudelange,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,24/08/2024,18:00,Swift Hesperange,Jeunesse Esch,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/08/2024,,Union Titus Pétange,SC Bettembourg,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/08/2024,,Progrès Niedercorn,Victoria Rosport,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/08/2024,,F91 Dudelange,FC Rodange 91,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/08/2024,,CS FOLA Esch,FC Wiltz 71,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/08/2024,,UNA Strassen,RFCU Luxemburg,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/08/2024,16:00,US Hostert,FC Mondercange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/08/2024,18:30,US Mondorf,FC Differdange 03,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,31/08/2024,17:00,FC Wiltz 71,F91 Dudelange,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/09/2024,,RFCU Luxemburg,CS FOLA Esch,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/09/2024,,FC Rodange 91,US Mondorf,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/09/2024,,Victoria Rosport,Union Titus Pétange,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/09/2024,,SC Bettembourg,Swift Hesperange,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/09/2024,,Jeunesse Esch,FC Mondercange,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/09/2024,16:00,UNA Strassen,US Hostert,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/09/2024,18:30,FC Differdange 03,Progrès Niedercorn,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,14/09/2024,16:00,US Hostert,Jeunesse Esch,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/09/2024,,Swift Hesperange,Victoria Rosport,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/09/2024,,Union Titus Pétange,FC Differdange 03,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/09/2024,,US Mondorf,FC Wiltz 71,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/09/2024,,F91 Dudelange,RFCU Luxemburg,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/09/2024,,CS FOLA Esch,UNA Strassen,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/09/2024,16:00,FC Mondercange,SC Bettembourg,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/09/2024,18:30,Progrès Niedercorn,FC Rodange 91,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,21/09/2024,,UNA Strassen,F91 Dudelange,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,21/09/2024,,FC Rodange 91,Union Titus Pétange,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,21/09/2024,17:00,CS FOLA Esch,US Hostert,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,21/09/2024,18:00,RFCU Luxemburg,US Mondorf,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,21/09/2024,20:00,FC Wiltz 71,Progrès Niedercorn,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,22/09/2024,,Victoria Rosport,FC Mondercange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,22/09/2024,16:00,FC Differdange 03,Swift Hesperange,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,22/09/2024,18:30,SC Bettembourg,Jeunesse Esch,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/09/2024,,FC Mondercange,FC Differdange 03,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/09/2024,,Swift Hesperange,FC Rodange 91,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/09/2024,,Union Titus Pétange,FC Wiltz 71,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/09/2024,,US Mondorf,UNA Strassen,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/09/2024,,F91 Dudelange,CS FOLA Esch,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/09/2024,20:00,Jeunesse Esch,Victoria Rosport,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/09/2024,21:00,SC Bettembourg,US Hostert,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,,CS FOLA Esch,US Mondorf,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,,UNA Strassen,Progrès Niedercorn,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,,FC Wiltz 71,Swift Hesperange,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,,FC Rodange 91,FC Mondercange,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,,Victoria Rosport,SC Bettembourg,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,16:00,F91 Dudelange,US Hostert,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,17:00,FC Differdange 03,Jeunesse Esch,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/09/2024,18:30,RFCU Luxemburg,Union Titus Pétange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,19/10/2024,17:00,Swift Hesperange,RFCU Luxemburg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,20/10/2024,,SC Bettembourg,FC Differdange 03,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,20/10/2024,,Jeunesse Esch,FC Rodange 91,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,20/10/2024,,FC Mondercange,FC Wiltz 71,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,20/10/2024,,Union Titus Pétange,UNA Strassen,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,20/10/2024,,Progrès Niedercorn,CS FOLA Esch,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,20/10/2024,,US Mondorf,F91 Dudelange,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,20/10/2024,16:00,US Hostert,Victoria Rosport,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,26/10/2024,17:00,UNA Strassen,Swift Hesperange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/10/2024,,CS FOLA Esch,Union Titus Pétange,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/10/2024,,RFCU Luxemburg,FC Mondercange,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/10/2024,,FC Wiltz 71,Jeunesse Esch,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/10/2024,,FC Rodange 91,SC Bettembourg,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/10/2024,,FC Differdange 03,Victoria Rosport,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/10/2024,16:00,US Mondorf,US Hostert,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/10/2024,18:30,F91 Dudelange,Progrès Niedercorn,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/10/2024,20:00,Progrès Niedercorn,RFCU Luxemburg,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/11/2024,17:00,Union Titus Pétange,F91 Dudelange,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/11/2024,,SC Bettembourg,FC Wiltz 71,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/11/2024,,FC Mondercange,UNA Strassen,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/11/2024,,Progrès Niedercorn,US Mondorf,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/11/2024,,Swift Hesperange,CS FOLA Esch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/11/2024,15:00,US Hostert,FC Differdange 03,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/11/2024,16:00,Victoria Rosport,FC Rodange 91,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/11/2024,17:00,Jeunesse Esch,RFCU Luxemburg,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/11/2024,,F91 Dudelange,Swift Hesperange,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/11/2024,17:00,RFCU Luxemburg,SC Bettembourg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,24/11/2024,,FC Rodange 91,FC Differdange 03,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,24/11/2024,,UNA Strassen,Jeunesse Esch,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,24/11/2024,,CS FOLA Esch,FC Mondercange,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,24/11/2024,15:00,Progrès Niedercorn,US Hostert,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,24/11/2024,16:00,US Mondorf,Union Titus Pétange,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,24/11/2024,17:00,FC Wiltz 71,Victoria Rosport,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/11/2024,16:00,FC Mondercange,F91 Dudelange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/12/2024,,Swift Hesperange,US Mondorf,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/12/2024,,Union Titus Pétange,Progrès Niedercorn,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/12/2024,15:00,FC Differdange 03,FC Wiltz 71,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/12/2024,16:00,SC Bettembourg,UNA Strassen,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/12/2024,17:00,Victoria Rosport,RFCU Luxemburg,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,07/12/2024,,RFCU Luxemburg,FC Differdange 03,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,07/12/2024,16:00,Union Titus Pétange,US Hostert,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,07/12/2024,17:00,F91 Dudelange,Jeunesse Esch,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/12/2024,,FC Wiltz 71,FC Rodange 91,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/12/2024,,CS FOLA Esch,SC Bettembourg,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/12/2024,15:00,UNA Strassen,Victoria Rosport,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/12/2024,16:00,US Mondorf,FC Mondercange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/12/2024,,Jeunesse Esch,CS FOLA Esch,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/12/2024,20:00,US Hostert,FC Rodange 91,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/12/2024,20:00,Progrès Niedercorn,Swift Hesperange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,,Jeunesse Esch,Progrès Niedercorn,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,,FC Rodange 91,UNA Strassen,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,,FC Wiltz 71,RFCU Luxemburg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,,SC Bettembourg,US Mondorf,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,,Victoria Rosport,F91 Dudelange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,,FC Differdange 03,CS FOLA Esch,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,15:00,Swift Hesperange,US Hostert,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/02/2025,16:00,FC Mondercange,Union Titus Pétange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,15/02/2025,16:00,F91 Dudelange,FC Differdange 03,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/02/2025,,UNA Strassen,FC Wiltz 71,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/02/2025,,Progrès Niedercorn,SC Bettembourg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/02/2025,,Union Titus Pétange,Jeunesse Esch,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/02/2025,,Swift Hesperange,FC Mondercange,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/02/2025,15:00,US Hostert,RFCU Luxemburg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/02/2025,16:00,US Mondorf,Victoria Rosport,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/02/2025,17:30,CS FOLA Esch,FC Rodange 91,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,22/02/2025,17:00,RFCU Luxemburg,UNA Strassen,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/02/2025,,Jeunesse Esch,Swift Hesperange,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/02/2025,,FC Rodange 91,F91 Dudelange,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/02/2025,,FC Wiltz 71,CS FOLA Esch,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/02/2025,,FC Differdange 03,US Mondorf,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/02/2025,15:00,FC Mondercange,US Hostert,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/02/2025,16:00,Victoria Rosport,Progrès Niedercorn,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,23/02/2025,17:30,SC Bettembourg,Union Titus Pétange,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,01/03/2025,18:00,Progrès Niedercorn,FC Differdange 03,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/03/2025,,CS FOLA Esch,RFCU Luxemburg,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/03/2025,,F91 Dudelange,FC Wiltz 71,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/03/2025,,US Mondorf,FC Rodange 91,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/03/2025,,Union Titus Pétange,Victoria Rosport,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/03/2025,,Swift Hesperange,SC Bettembourg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/03/2025,,FC Mondercange,Jeunesse Esch,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,02/03/2025,16:00,US Hostert,UNA Strassen,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/03/2025,,Victoria Rosport,Swift Hesperange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/03/2025,,FC Differdange 03,Union Titus Pétange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/03/2025,,FC Rodange 91,Progrès Niedercorn,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/03/2025,,RFCU Luxemburg,F91 Dudelange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/03/2025,,UNA Strassen,CS FOLA Esch,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,08/03/2025,18:00,Jeunesse Esch,US Hostert,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/03/2025,,FC Wiltz 71,US Mondorf,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,09/03/2025,16:00,SC Bettembourg,FC Mondercange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,,F91 Dudelange,UNA Strassen,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,,US Mondorf,RFCU Luxemburg,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,,Union Titus Pétange,FC Rodange 91,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,,Swift Hesperange,FC Differdange 03,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,,FC Mondercange,Victoria Rosport,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,16:00,US Hostert,CS FOLA Esch,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,18:00,Jeunesse Esch,SC Bettembourg,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,16/03/2025,18:30,Progrès Niedercorn,FC Wiltz 71,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,28/03/2025,20:00,FC Rodange 91,Swift Hesperange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,29/03/2025,18:30,RFCU Luxemburg,Progrès Niedercorn,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/03/2025,,Victoria Rosport,Jeunesse Esch,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/03/2025,,FC Differdange 03,FC Mondercange,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/03/2025,,FC Wiltz 71,Union Titus Pétange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/03/2025,,UNA Strassen,US Mondorf,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/03/2025,,CS FOLA Esch,F91 Dudelange,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,30/03/2025,16:00,US Hostert,SC Bettembourg,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,05/04/2025,18:00,Progrès Niedercorn,UNA Strassen,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,06/04/2025,,US Mondorf,CS FOLA Esch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,06/04/2025,,Union Titus Pétange,RFCU Luxemburg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,06/04/2025,,Swift Hesperange,FC Wiltz 71,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,06/04/2025,,FC Mondercange,FC Rodange 91,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,06/04/2025,,Jeunesse Esch,FC Differdange 03,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,06/04/2025,,SC Bettembourg,Victoria Rosport,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,06/04/2025,16:00,US Hostert,F91 Dudelange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,12/04/2025,15:00,RFCU Luxemburg,Swift Hesperange,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,12/04/2025,17:00,FC Differdange 03,SC Bettembourg,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,13/04/2025,,FC Rodange 91,Jeunesse Esch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,13/04/2025,,FC Wiltz 71,FC Mondercange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,13/04/2025,,UNA Strassen,Union Titus Pétange,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,13/04/2025,,CS FOLA Esch,Progrès Niedercorn,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,13/04/2025,,F91 Dudelange,US Mondorf,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,13/04/2025,16:00,Victoria Rosport,US Hostert,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/04/2025,,FC Mondercange,RFCU Luxemburg,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/04/2025,20:00,Union Titus Pétange,CS FOLA Esch,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,19/04/2025,,Victoria Rosport,FC Differdange 03,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,19/04/2025,,Progrès Niedercorn,F91 Dudelange,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,19/04/2025,,Swift Hesperange,UNA Strassen,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,19/04/2025,,SC Bettembourg,FC Rodange 91,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,19/04/2025,17:00,Jeunesse Esch,FC Wiltz 71,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,19/04/2025,18:00,US Hostert,US Mondorf,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,,FC Rodange 91,Victoria Rosport,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,,FC Wiltz 71,SC Bettembourg,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,,RFCU Luxemburg,Jeunesse Esch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,,UNA Strassen,FC Mondercange,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,,CS FOLA Esch,Swift Hesperange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,,F91 Dudelange,Union Titus Pétange,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,,US Mondorf,Progrès Niedercorn,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,27/04/2025,16:00,FC Differdange 03,US Hostert,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,03/05/2025,17:00,Swift Hesperange,F91 Dudelange,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/05/2025,,FC Differdange 03,FC Rodange 91,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/05/2025,,Victoria Rosport,FC Wiltz 71,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/05/2025,,SC Bettembourg,RFCU Luxemburg,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/05/2025,,Jeunesse Esch,UNA Strassen,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/05/2025,,FC Mondercange,CS FOLA Esch,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/05/2025,,Union Titus Pétange,US Mondorf,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,04/05/2025,16:00,US Hostert,Progrès Niedercorn,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,10/05/2025,17:00,FC Wiltz 71,FC Differdange 03,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,10/05/2025,18:00,Progrès Niedercorn,Union Titus Pétange,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/05/2025,,RFCU Luxemburg,Victoria Rosport,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/05/2025,,UNA Strassen,SC Bettembourg,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/05/2025,,F91 Dudelange,FC Mondercange,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/05/2025,,US Mondorf,Swift Hesperange,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,11/05/2025,16:00,FC Rodange 91,US Hostert,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,12/05/2025,20:00,CS FOLA Esch,Jeunesse Esch,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,,Swift Hesperange,Progrès Niedercorn,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,,FC Mondercange,US Mondorf,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,,Jeunesse Esch,F91 Dudelange,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,,SC Bettembourg,CS FOLA Esch,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,,Victoria Rosport,UNA Strassen,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,,FC Differdange 03,RFCU Luxemburg,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,,FC Rodange 91,FC Wiltz 71,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,18/05/2025,16:00,US Hostert,Union Titus Pétange,1,8,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,,RFCU Luxemburg,FC Rodange 91,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,,UNA Strassen,FC Differdange 03,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,,CS FOLA Esch,Victoria Rosport,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,,F91 Dudelange,SC Bettembourg,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,,US Mondorf,Jeunesse Esch,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,,Progrès Niedercorn,FC Mondercange,7,2,H,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,,Union Titus Pétange,Swift Hesperange,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt
+Luxembourg,Luxembourg National Division,2024/2025,25/05/2025,16:00,FC Wiltz 71,US Hostert,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/luxembourg/2024-25_lu1.txt

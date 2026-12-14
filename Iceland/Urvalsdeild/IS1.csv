@@ -1,0 +1,457 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Iceland,Iceland Urvalsdeild,2023,10/04/2023,14:00,KA Akureyri,KR Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/04/2023,,Fylkir Reykjavík,Keflavík ÍF,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/04/2023,19:15,Valur Reykjavík,ÍBV Vestmannaeyjar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/04/2023,,Fram Reykjavík,FH Hafnarfjörður,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/04/2023,,UMF Stjarnan,Víkingur Reykjavík,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/04/2023,20:00,Breiðablik,HK Kópavogur,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,15/04/2000,14:00,Keflavík ÍF,KR Reykjavík,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,15/04/2000,16:00,KA Akureyri,ÍBV Vestmannaeyjar,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,15/04/2000,,FH Hafnarfjörður,UMF Stjarnan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,16/04/2000,17:00,Víkingur Reykjavík,Fylkir Reykjavík,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,16/04/2000,19:15,HK Kópavogur,Fram Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,16/04/2000,,Valur Reykjavík,Breiðablik,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/04/2000,16:00,ÍBV Vestmannaeyjar,Breiðablik,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/04/2000,,KA Akureyri,Keflavík ÍF,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/04/2000,19:15,Fram Reykjavík,Valur Reykjavík,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/04/2000,19:15,Víkingur Reykjavík,KR Reykjavík,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/04/2000,,Fylkir Reykjavík,FH Hafnarfjörður,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/04/2000,,UMF Stjarnan,HK Kópavogur,5,4,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/04/2000,20:00,Breiðablik,Fram Reykjavík,5,4,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/04/2000,14:00,FH Hafnarfjörður,KR Reykjavík,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/04/2000,,HK Kópavogur,Fylkir Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/04/2000,17:00,Keflavík ÍF,ÍBV Vestmannaeyjar,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/04/2000,,Víkingur Reykjavík,KA Akureyri,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/04/2000,19:15,Valur Reykjavík,UMF Stjarnan,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/05/2000,18:00,Fram Reykjavík,ÍBV Vestmannaeyjar,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/05/2000,,KA Akureyri,FH Hafnarfjörður,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/05/2000,19:15,KR Reykjavík,HK Kópavogur,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/05/2000,20:15,Fylkir Reykjavík,Valur Reykjavík,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,04/05/2000,19:15,UMF Stjarnan,Breiðablik,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,04/05/2000,,Víkingur Reykjavík,Keflavík ÍF,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/05/2000,17:00,HK Kópavogur,KA Akureyri,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/05/2000,19:15,Valur Reykjavík,KR Reykjavík,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/05/2000,18:00,ÍBV Vestmannaeyjar,Víkingur Reykjavík,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/05/2000,19:15,FH Hafnarfjörður,Keflavík ÍF,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/05/2000,,Fram Reykjavík,UMF Stjarnan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/05/2000,20:15,Fylkir Reykjavík,Breiðablik,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/05/2000,14:00,UMF Stjarnan,ÍBV Vestmannaeyjar,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/05/2000,16:00,KA Akureyri,Valur Reykjavík,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/05/2000,,KR Reykjavík,Breiðablik,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,14/05/2000,17:00,Keflavík ÍF,HK Kópavogur,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,14/05/2000,19:15,Víkingur Reykjavík,FH Hafnarfjörður,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,14/05/2000,,Fylkir Reykjavík,Fram Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,21/05/2000,17:00,Breiðablik,KA Akureyri,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,21/05/2000,19:15,HK Kópavogur,Víkingur Reykjavík,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,21/05/2000,,Valur Reykjavík,Keflavík ÍF,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,22/05/2000,18:00,ÍBV Vestmannaeyjar,FH Hafnarfjörður,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,22/05/2000,19:15,Fram Reykjavík,KR Reykjavík,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,22/05/2000,,UMF Stjarnan,Fylkir Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/05/2000,17:00,Fylkir Reykjavík,ÍBV Vestmannaeyjar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/05/2000,19:15,KR Reykjavík,UMF Stjarnan,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/05/2000,,FH Hafnarfjörður,HK Kópavogur,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/05/2000,16:00,KA Akureyri,Fram Reykjavík,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/05/2000,19:15,Keflavík ÍF,Breiðablik,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/05/2000,,Víkingur Reykjavík,Valur Reykjavík,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,01/06/2000,18:00,ÍBV Vestmannaeyjar,HK Kópavogur,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,01/06/2000,19:15,Fylkir Reykjavík,KR Reykjavík,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,02/06/2000,18:00,UMF Stjarnan,KA Akureyri,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,02/06/2000,19:15,Breiðablik,Víkingur Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,02/06/2000,,Fram Reykjavík,Keflavík ÍF,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,02/06/2000,,Valur Reykjavík,FH Hafnarfjörður,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/06/2000,14:00,KA Akureyri,Fylkir Reykjavík,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/06/2000,,KR Reykjavík,ÍBV Vestmannaeyjar,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,10/06/2000,15:00,FH Hafnarfjörður,Breiðablik,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,11/06/2000,17:00,HK Kópavogur,Valur Reykjavík,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,11/06/2000,19:15,Keflavík ÍF,UMF Stjarnan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,11/06/2000,,Víkingur Reykjavík,Fram Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/06/2000,19:15,FH Hafnarfjörður,Fram Reykjavík,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/06/2000,,HK Kópavogur,Breiðablik,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/06/2000,,Keflavík ÍF,Fylkir Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/06/2000,14:00,ÍBV Vestmannaeyjar,Valur Reykjavík,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/06/2000,17:00,KR Reykjavík,KA Akureyri,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/06/2000,19:15,Víkingur Reykjavík,UMF Stjarnan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,25/05/2000,19:15,Breiðablik,Valur Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/06/2000,17:00,ÍBV Vestmannaeyjar,KA Akureyri,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/06/2000,19:15,KR Reykjavík,Keflavík ÍF,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/06/2000,,Fram Reykjavík,HK Kópavogur,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/06/2000,19:15,Fylkir Reykjavík,Víkingur Reykjavík,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/06/2000,,UMF Stjarnan,FH Hafnarfjörður,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/07/2000,16:00,ÍBV Vestmannaeyjar,Fram Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/07/2000,17:00,Keflavík ÍF,Víkingur Reykjavík,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,12/07/2000,19:15,Valur Reykjavík,Fylkir Reykjavík,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/07/2000,19:15,HK Kópavogur,KR Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,29/07/2000,18:15,Breiðablik,UMF Stjarnan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,30/08/2000,17:30,FH Hafnarfjörður,KA Akureyri,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,25/05/2000,18:00,KA Akureyri,Víkingur Reykjavík,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,14/07/2000,20:15,Fram Reykjavík,Breiðablik,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,16/07/2000,16:00,ÍBV Vestmannaeyjar,Keflavík ÍF,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,17/07/2000,19:15,UMF Stjarnan,Valur Reykjavík,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,18/07/2000,20:00,KR Reykjavík,FH Hafnarfjörður,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,18/07/2000,,Fylkir Reykjavík,HK Kópavogur,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,21/07/2000,18:00,Breiðablik,ÍBV Vestmannaeyjar,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/07/2000,19:15,KR Reykjavík,Víkingur Reykjavík,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/07/2000,,HK Kópavogur,UMF Stjarnan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/07/2000,,Valur Reykjavík,Fram Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/07/2000,18:00,Keflavík ÍF,KA Akureyri,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/07/2000,19:15,FH Hafnarfjörður,Fylkir Reykjavík,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/07/2000,19:15,Breiðablik,Fylkir Reykjavík,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,26/07/2000,19:15,UMF Stjarnan,Fram Reykjavík,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,30/07/2000,16:00,KA Akureyri,HK Kópavogur,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,30/07/2000,17:00,Víkingur Reykjavík,ÍBV Vestmannaeyjar,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,31/07/2000,19:15,Keflavík ÍF,FH Hafnarfjörður,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,31/07/2000,,KR Reykjavík,Valur Reykjavík,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,05/08/2000,14:00,ÍBV Vestmannaeyjar,UMF Stjarnan,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,06/08/2000,14:00,Breiðablik,KR Reykjavík,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/08/2000,16:00,Valur Reykjavík,KA Akureyri,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/08/2000,19:15,FH Hafnarfjörður,Víkingur Reykjavík,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/08/2000,,Fram Reykjavík,Fylkir Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,09/08/2000,19:15,HK Kópavogur,Keflavík ÍF,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/08/2000,16:00,KA Akureyri,Breiðablik,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/08/2000,17:00,FH Hafnarfjörður,ÍBV Vestmannaeyjar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/08/2000,,Keflavík ÍF,Valur Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/08/2000,18:15,KR Reykjavík,Fram Reykjavík,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,13/08/2000,19:15,Víkingur Reykjavík,HK Kópavogur,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,14/08/2000,19:15,Fylkir Reykjavík,UMF Stjarnan,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,20/08/2000,16:15,ÍBV Vestmannaeyjar,Fylkir Reykjavík,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,20/08/2000,17:00,Fram Reykjavík,KA Akureyri,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,20/08/2000,18:00,Breiðablik,Keflavík ÍF,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,20/08/2000,19:15,HK Kópavogur,FH Hafnarfjörður,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,20/08/2000,,Valur Reykjavík,Víkingur Reykjavík,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,21/08/2000,19:15,UMF Stjarnan,KR Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,26/08/2000,16:00,KA Akureyri,UMF Stjarnan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,26/08/2000,17:00,FH Hafnarfjörður,Valur Reykjavík,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,27/08/2000,17:00,Keflavík ÍF,Fram Reykjavík,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,27/08/2000,,KR Reykjavík,Fylkir Reykjavík,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,27/08/2000,19:15,Víkingur Reykjavík,Breiðablik,5,3,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/08/2000,18:00,HK Kópavogur,ÍBV Vestmannaeyjar,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/09/2000,14:00,Breiðablik,FH Hafnarfjörður,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/09/2000,,Fram Reykjavík,Víkingur Reykjavík,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/09/2000,,Fylkir Reykjavík,KA Akureyri,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/09/2000,,ÍBV Vestmannaeyjar,KR Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/09/2000,,UMF Stjarnan,Keflavík ÍF,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,03/09/2000,,Valur Reykjavík,HK Kópavogur,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,17/09/2000,18:00,Breiðablik,FH Hafnarfjörður,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,17/09/2000,19:15,Valur Reykjavík,UMF Stjarnan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,20/09/2000,19:15,Víkingur Reykjavík,KR Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/09/2000,14:00,FH Hafnarfjörður,UMF Stjarnan,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/09/2000,,KR Reykjavík,Valur Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,25/09/2000,19:15,Breiðablik,Víkingur Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/09/2000,19:15,UMF Stjarnan,KR Reykjavík,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/09/2000,,Víkingur Reykjavík,FH Hafnarfjörður,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/09/2000,,Valur Reykjavík,Breiðablik,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,01/10/2000,14:00,KR Reykjavík,Breiðablik,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,01/10/2000,19:15,Valur Reykjavík,FH Hafnarfjörður,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,02/10/2000,19:15,UMF Stjarnan,Víkingur Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/10/2000,14:00,Víkingur Reykjavík,Valur Reykjavík,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/10/2000,,FH Hafnarfjörður,KR Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,08/10/2000,14:00,Breiðablik,UMF Stjarnan,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,17/09/2000,17:00,Fylkir Reykjavík,ÍBV Vestmannaeyjar,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,18/09/2000,19:15,HK Kópavogur,Fram Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,20/09/2000,16:15,KA Akureyri,Keflavík ÍF,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,23/09/2000,14:00,ÍBV Vestmannaeyjar,Fram Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/09/2000,14:00,Keflavík ÍF,HK Kópavogur,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,24/09/2000,17:00,Fylkir Reykjavík,KA Akureyri,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/09/2000,16:15,KA Akureyri,ÍBV Vestmannaeyjar,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/09/2000,19:15,Fram Reykjavík,Keflavík ÍF,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,28/09/2000,,HK Kópavogur,Fylkir Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,01/10/2000,14:00,Keflavík ÍF,Fylkir Reykjavík,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,01/10/2000,17:00,HK Kópavogur,ÍBV Vestmannaeyjar,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,01/10/2000,,Fram Reykjavík,KA Akureyri,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/10/2000,14:00,ÍBV Vestmannaeyjar,Keflavík ÍF,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/10/2000,,KA Akureyri,HK Kópavogur,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Urvalsdeild,2023,07/10/2000,,Fylkir Reykjavík,Fram Reykjavík,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2023_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/04/2024,19:15,Víkingur Reykjavík,UMF Stjarnan,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,07/04/2000,13:00,Fram Reykjavík,IF Vestri,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,07/04/2000,,KA Akureyri,HK Kópavogur,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,07/04/2000,19:15,Fylkir Reykjavík,KR Reykjavík,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,07/04/2000,,Valur Reykjavík,ÍA Akranes,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,08/04/2000,19:15,Breiðablik,FH Hafnarfjörður,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,12/04/2000,19:15,UMF Stjarnan,KR Reykjavík,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,13/04/2000,14:00,Breiðablik,IF Vestri,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,13/04/2000,15:00,KA Akureyri,FH Hafnarfjörður,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,14/04/2000,17:00,HK Kópavogur,ÍA Akranes,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,14/04/2000,19:15,Fylkir Reykjavík,Valur Reykjavík,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/04/2000,19:15,Fram Reykjavík,Víkingur Reykjavík,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/04/2000,19:15,UMF Stjarnan,Valur Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/04/2000,14:00,HK Kópavogur,FH Hafnarfjörður,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/04/2000,16:15,KR Reykjavík,Fram Reykjavík,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/04/2000,14:00,KA Akureyri,IF Vestri,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/04/2000,17:00,ÍA Akranes,Fylkir Reykjavík,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/04/2000,19:15,Víkingur Reykjavík,Breiðablik,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/04/2000,14:00,ÍA Akranes,FH Hafnarfjörður,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/04/2000,,IF Vestri,HK Kópavogur,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/04/2000,16:15,Víkingur Reykjavík,KA Akureyri,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/04/2000,18:30,KR Reykjavík,Breiðablik,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/04/2000,18:00,Valur Reykjavík,Fram Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/04/2000,19:15,Fylkir Reykjavík,UMF Stjarnan,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,04/05/2000,14:00,FH Hafnarfjörður,IF Vestri,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,05/05/2000,16:00,KA Akureyri,KR Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,05/05/2000,17:00,UMF Stjarnan,ÍA Akranes,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,05/05/2000,19:15,Fram Reykjavík,Fylkir Reykjavík,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,05/05/2000,,HK Kópavogur,Víkingur Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/05/2000,19:15,Breiðablik,Valur Reykjavík,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,10/05/2000,19:15,UMF Stjarnan,Fram Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,11/05/2000,14:00,ÍA Akranes,IF Vestri,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,11/05/2000,17:00,Valur Reykjavík,KA Akureyri,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,12/05/2000,17:00,KR Reykjavík,HK Kópavogur,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,12/05/2000,19:15,Fylkir Reykjavík,Breiðablik,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,12/05/2000,,Víkingur Reykjavík,FH Hafnarfjörður,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/05/2000,14:00,IF Vestri,Víkingur Reykjavík,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/05/2000,16:15,KA Akureyri,Fylkir Reykjavík,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/05/2000,17:00,FH Hafnarfjörður,KR Reykjavík,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/05/2000,19:15,HK Kópavogur,Valur Reykjavík,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/05/2000,,Breiðablik,UMF Stjarnan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/05/2000,,Fram Reykjavík,ÍA Akranes,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/05/2000,16:00,KR Reykjavík,IF Vestri,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/05/2000,17:00,ÍA Akranes,Víkingur Reykjavík,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/05/2000,19:15,Valur Reykjavík,FH Hafnarfjörður,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/05/2000,17:00,UMF Stjarnan,KA Akureyri,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/05/2000,,Fram Reykjavík,Breiðablik,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,27/05/2000,19:15,Fylkir Reykjavík,HK Kópavogur,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,31/05/2000,19:15,FH Hafnarfjörður,Fram Reykjavík,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,01/06/2000,16:00,KA Akureyri,ÍA Akranes,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,02/06/2000,14:00,IF Vestri,UMF Stjarnan,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,02/06/2000,17:00,Víkingur Reykjavík,Fylkir Reykjavík,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,02/06/2000,19:15,HK Kópavogur,Breiðablik,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,03/06/2000,19:15,KR Reykjavík,Valur Reykjavík,3,5,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,18/06/2000,18:00,Fylkir Reykjavík,IF Vestri,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,18/06/2000,19:15,Fram Reykjavík,HK Kópavogur,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,18/06/2000,,ÍA Akranes,KR Reykjavík,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,18/06/2000,,UMF Stjarnan,FH Hafnarfjörður,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,18/06/2000,20:15,Valur Reykjavík,Víkingur Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/06/2000,19:15,Breiðablik,KA Akureyri,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,22/06/2000,14:00,IF Vestri,Valur Reykjavík,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,22/06/2000,17:00,HK Kópavogur,UMF Stjarnan,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,22/06/2000,19:15,Víkingur Reykjavík,KR Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,23/06/2000,17:00,KA Akureyri,Fram Reykjavík,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,23/06/2000,19:15,Breiðablik,ÍA Akranes,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,23/06/2000,,FH Hafnarfjörður,Fylkir Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,27/06/2000,18:00,IF Vestri,Fram Reykjavík,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,27/06/2000,19:15,KR Reykjavík,Fylkir Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,27/06/2000,,UMF Stjarnan,Víkingur Reykjavík,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/06/2000,18:00,HK Kópavogur,KA Akureyri,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/06/2000,19:15,FH Hafnarfjörður,Breiðablik,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/06/2000,,ÍA Akranes,Valur Reykjavík,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,30/06/2000,19:15,Víkingur Reykjavík,Fram Reykjavík,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/07/2000,14:00,ÍA Akranes,HK Kópavogur,8,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/07/2000,,KR Reykjavík,UMF Stjarnan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/07/2000,,IF Vestri,Breiðablik,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/07/2000,17:00,Valur Reykjavík,Fylkir Reykjavík,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,08/07/2000,19:15,FH Hafnarfjörður,KA Akureyri,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,30/05/2000,18:00,Valur Reykjavík,UMF Stjarnan,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,30/05/2000,20:15,Breiðablik,Víkingur Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,11/07/2000,19:15,Fram Reykjavík,KR Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,14/07/2000,14:00,IF Vestri,KA Akureyri,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/07/2000,19:15,Fylkir Reykjavík,ÍA Akranes,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/07/2000,,FH Hafnarfjörður,HK Kópavogur,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/07/2000,14:00,HK Kópavogur,IF Vestri,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/07/2000,16:15,KA Akureyri,Víkingur Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/07/2000,19:15,Breiðablik,KR Reykjavík,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,21/07/2000,,UMF Stjarnan,Fylkir Reykjavík,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,22/07/2000,19:15,FH Hafnarfjörður,ÍA Akranes,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/07/2000,19:15,Fram Reykjavík,Valur Reykjavík,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/07/2000,16:00,IF Vestri,FH Hafnarfjörður,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/07/2000,17:00,ÍA Akranes,UMF Stjarnan,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,28/07/2000,19:15,Víkingur Reykjavík,HK Kópavogur,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/07/2000,18:00,KR Reykjavík,KA Akureyri,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,31/07/2000,19:15,Fylkir Reykjavík,Fram Reykjavík,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/08/2000,19:15,Valur Reykjavík,Breiðablik,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,05/08/2000,19:15,FH Hafnarfjörður,Víkingur Reykjavík,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/08/2000,19:15,Breiðablik,Fylkir Reykjavík,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/08/2000,,Fram Reykjavík,UMF Stjarnan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/08/2000,,KA Akureyri,Valur Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,07/08/2000,18:00,IF Vestri,ÍA Akranes,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,22/08/2000,20:00,HK Kópavogur,KR Reykjavík,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,11/08/2000,14:00,Víkingur Reykjavík,IF Vestri,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,11/08/2000,17:00,Fylkir Reykjavík,KA Akureyri,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,11/08/2000,19:15,UMF Stjarnan,Breiðablik,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,11/08/2000,,Valur Reykjavík,HK Kópavogur,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,12/08/2000,18:15,ÍA Akranes,Fram Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,12/08/2000,,KR Reykjavík,FH Hafnarfjörður,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,17/08/2000,14:00,IF Vestri,KR Reykjavík,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,18/08/2000,17:00,KA Akureyri,UMF Stjarnan,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,18/08/2000,19:15,HK Kópavogur,Fylkir Reykjavík,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/08/2000,18:00,FH Hafnarfjörður,Valur Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/08/2000,19:15,Breiðablik,Fram Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/08/2000,,Víkingur Reykjavík,ÍA Akranes,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/08/2000,16:15,Valur Reykjavík,IF Vestri,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/08/2000,17:00,Fram Reykjavík,KA Akureyri,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/08/2000,,ÍA Akranes,Breiðablik,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/08/2000,19:15,Fylkir Reykjavík,FH Hafnarfjörður,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/08/2000,19:15,UMF Stjarnan,HK Kópavogur,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,13/09/2000,17:00,KR Reykjavík,Víkingur Reykjavík,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,01/09/2000,14:00,IF Vestri,Fylkir Reykjavík,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,01/09/2000,16:15,KA Akureyri,Breiðablik,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,01/09/2000,17:00,FH Hafnarfjörður,UMF Stjarnan,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,01/09/2000,,KR Reykjavík,ÍA Akranes,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,01/09/2000,19:15,HK Kópavogur,Fram Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,01/09/2000,,Víkingur Reykjavík,Valur Reykjavík,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/09/2000,14:00,Fram Reykjavík,FH Hafnarfjörður,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/09/2000,,ÍA Akranes,KA Akureyri,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/09/2000,,UMF Stjarnan,IF Vestri,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,15/09/2000,17:00,Breiðablik,HK Kópavogur,5,3,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,16/09/2000,19:15,Fylkir Reykjavík,Víkingur Reykjavík,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,16/09/2000,,Valur Reykjavík,KR Reykjavík,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,23/09/2000,19:15,Breiðablik,ÍA Akranes,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,23/09/2000,,Valur Reykjavík,UMF Stjarnan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/09/2000,19:15,Víkingur Reykjavík,FH Hafnarfjörður,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/09/2000,14:00,FH Hafnarfjörður,Breiðablik,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/09/2000,19:15,Valur Reykjavík,Víkingur Reykjavík,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,30/09/2000,19:15,UMF Stjarnan,ÍA Akranes,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/10/2000,14:00,ÍA Akranes,FH Hafnarfjörður,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/10/2000,17:00,Víkingur Reykjavík,UMF Stjarnan,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/10/2000,19:15,Breiðablik,Valur Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/10/2000,14:00,ÍA Akranes,Víkingur Reykjavík,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/10/2000,,FH Hafnarfjörður,Valur Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/10/2000,17:00,Breiðablik,UMF Stjarnan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/10/2000,16:15,UMF Stjarnan,FH Hafnarfjörður,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/10/2000,,Valur Reykjavík,ÍA Akranes,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,27/10/2000,18:30,Víkingur Reykjavík,Breiðablik,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,22/09/2000,14:00,KR Reykjavík,IF Vestri,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,22/09/2000,19:15,Fram Reykjavík,Fylkir Reykjavík,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,25/09/2000,16:15,KA Akureyri,HK Kópavogur,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/09/2000,14:00,KR Reykjavík,Fram Reykjavík,7,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/09/2000,,IF Vestri,HK Kópavogur,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,29/09/2000,17:00,Fylkir Reykjavík,KA Akureyri,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,05/10/2000,14:00,Fram Reykjavík,IF Vestri,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/10/2000,14:00,KA Akureyri,KR Reykjavík,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,06/10/2000,17:00,HK Kópavogur,Fylkir Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,19/10/2000,14:00,KA Akureyri,IF Vestri,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/10/2000,19:15,HK Kópavogur,Fram Reykjavík,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,20/10/2000,,Fylkir Reykjavík,KR Reykjavík,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/10/2000,14:00,IF Vestri,Fylkir Reykjavík,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/10/2000,,KR Reykjavík,HK Kópavogur,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2024,26/10/2000,,Fram Reykjavík,KA Akureyri,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2024_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/04/2025,19:15,Breiðablik,UMF Afturelding,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,06/04/2000,14:00,Valur Reykjavík,IF Vestri,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,06/04/2000,16:15,KA Akureyri,KR Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,06/04/2000,19:15,Fram Reykjavík,ÍA Akranes,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,07/04/2000,18:00,Víkingur Reykjavík,ÍBV Vestmannaeyjar,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,07/04/2000,19:15,UMF Stjarnan,FH Hafnarfjörður,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,13/04/2000,14:00,IF Vestri,FH Hafnarfjörður,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,13/04/2000,17:00,UMF Afturelding,ÍBV Vestmannaeyjar,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,13/04/2000,19:15,Víkingur Reykjavík,KA Akureyri,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,13/04/2000,,Fram Reykjavík,Breiðablik,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/04/2000,19:15,UMF Stjarnan,ÍA Akranes,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/04/2000,,KR Reykjavík,Valur Reykjavík,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,23/04/2000,18:00,FH Hafnarfjörður,KR Reykjavík,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,23/04/2000,,ÍA Akranes,IF Vestri,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,23/04/2000,,Valur Reykjavík,KA Akureyri,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,23/04/2000,19:15,Breiðablik,UMF Stjarnan,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/04/2000,16:00,ÍBV Vestmannaeyjar,Fram Reykjavík,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/04/2000,19:15,UMF Afturelding,Víkingur Reykjavík,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/04/2000,14:00,IF Vestri,Breiðablik,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/04/2000,16:15,KA Akureyri,FH Hafnarfjörður,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/04/2000,19:15,KR Reykjavík,ÍA Akranes,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,28/04/2000,17:45,UMF Stjarnan,ÍBV Vestmannaeyjar,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,28/04/2000,19:15,Fram Reykjavík,UMF Afturelding,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,28/04/2000,,Valur Reykjavík,Víkingur Reykjavík,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,04/05/2000,14:00,ÍBV Vestmannaeyjar,IF Vestri,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,04/05/2000,17:00,ÍA Akranes,KA Akureyri,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,04/05/2000,19:15,FH Hafnarfjörður,Valur Reykjavík,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/05/2000,19:15,Víkingur Reykjavík,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/05/2000,,UMF Afturelding,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/05/2000,,Breiðablik,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,10/05/2000,14:00,IF Vestri,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,10/05/2000,17:00,KR Reykjavík,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,10/05/2000,19:15,Valur Reykjavík,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,11/05/2000,17:30,KA Akureyri,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,11/05/2000,19:15,UMF Stjarnan,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,11/05/2000,,Víkingur Reykjavík,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,18/05/2000,14:00,Fram Reykjavík,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,18/05/2000,17:00,ÍBV Vestmannaeyjar,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,18/05/2000,19:15,UMF Stjarnan,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,18/05/2000,,UMF Afturelding,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,19/05/2000,19:15,Breiðablik,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,19/05/2000,,ÍA Akranes,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/05/2000,17:00,KA Akureyri,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/05/2000,,Valur Reykjavík,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/05/2000,19:15,IF Vestri,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/05/2000,,Víkingur Reykjavík,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,25/05/2000,19:15,KR Reykjavík,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,25/05/2000,,FH Hafnarfjörður,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/05/2000,14:00,IF Vestri,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/05/2000,16:15,UMF Afturelding,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/05/2000,,ÍBV Vestmannaeyjar,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/05/2000,,Fram Reykjavík,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/05/2000,,Breiðablik,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/05/2000,19:15,UMF Stjarnan,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,01/06/2000,14:00,KR Reykjavík,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,01/06/2000,17:00,ÍA Akranes,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,01/06/2000,,KA Akureyri,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,01/06/2000,19:15,Valur Reykjavík,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,01/06/2000,,Breiðablik,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,01/06/2000,,FH Hafnarfjörður,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,15/06/2000,14:00,IF Vestri,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,15/06/2000,17:00,ÍBV Vestmannaeyjar,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,15/06/2000,19:15,Fram Reykjavík,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,15/06/2000,,Víkingur Reykjavík,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,15/06/2000,,UMF Afturelding,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,16/06/2000,19:15,UMF Stjarnan,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,22/06/2000,14:00,FH Hafnarfjörður,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,22/06/2000,17:00,KA Akureyri,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,22/06/2000,19:15,ÍA Akranes,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,22/06/2000,,Breiðablik,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,23/06/2000,18:00,ÍBV Vestmannaeyjar,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,23/06/2000,19:15,Valur Reykjavík,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,26/06/2000,19:15,UMF Stjarnan,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,28/06/2000,17:00,KA Akureyri,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/06/2000,17:00,Fram Reykjavík,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/06/2000,,IF Vestri,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/06/2000,19:15,Víkingur Reykjavík,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,29/06/2000,,KR Reykjavík,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,03/07/2000,19:15,UMF Afturelding,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/07/2000,14:00,IF Vestri,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/07/2000,,ÍA Akranes,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/07/2000,,ÍBV Vestmannaeyjar,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,06/07/2000,16:00,KR Reykjavík,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,07/07/2000,19:15,FH Hafnarfjörður,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/07/2000,18:00,ÍBV Vestmannaeyjar,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/07/2000,19:15,UMF Afturelding,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/07/2000,,ÍA Akranes,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,19/07/2000,14:00,Breiðablik,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,20/07/2000,17:00,FH Hafnarfjörður,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,20/07/2000,19:15,Víkingur Reykjavík,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/07/2000,14:00,IF Vestri,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/07/2000,19:15,KR Reykjavík,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/07/2000,,Valur Reykjavík,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/07/2000,,KA Akureyri,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,27/07/2000,,Fram Reykjavík,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,28/07/2000,19:15,UMF Stjarnan,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,02/08/2000,14:00,ÍBV Vestmannaeyjar,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/08/2000,19:15,FH Hafnarfjörður,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/08/2000,,ÍA Akranes,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,05/08/2000,,Breiðablik,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,06/08/2000,18:00,UMF Afturelding,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,06/08/2000,19:15,Fram Reykjavík,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,10/08/2000,14:00,KA Akureyri,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,10/08/2000,,IF Vestri,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,10/08/2000,19:15,Víkingur Reykjavík,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,10/08/2000,,Valur Reykjavík,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,11/08/2000,19:15,KR Reykjavík,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,11/08/2000,,FH Hafnarfjörður,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,17/08/2000,14:00,UMF Stjarnan,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,17/08/2000,,ÍBV Vestmannaeyjar,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,17/08/2000,17:00,UMF Afturelding,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,17/08/2000,18:00,ÍA Akranes,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,17/08/2000,19:15,Breiðablik,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,18/08/2000,19:15,Fram Reykjavík,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/08/2000,14:00,Víkingur Reykjavík,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/08/2000,17:00,KA Akureyri,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/08/2000,,ÍA Akranes,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,24/08/2000,18:00,FH Hafnarfjörður,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,25/08/2000,18:00,KR Reykjavík,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,25/08/2000,19:15,Valur Reykjavík,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,31/08/2000,14:00,IF Vestri,KR Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,31/08/2000,,ÍBV Vestmannaeyjar,ÍA Akranes,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,31/08/2000,17:00,UMF Afturelding,FH Hafnarfjörður,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,31/08/2000,,UMF Stjarnan,KA Akureyri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,31/08/2000,19:15,Fram Reykjavík,Valur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,31/08/2000,,Víkingur Reykjavík,Breiðablik,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/09/2000,14:00,FH Hafnarfjörður,Fram Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/09/2000,,KR Reykjavík,Víkingur Reykjavík,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/09/2000,,ÍA Akranes,UMF Afturelding,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/09/2000,,Breiðablik,ÍBV Vestmannaeyjar,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/09/2000,,KA Akureyri,IF Vestri,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt
+Iceland,Iceland Úrvalsdeild,2025,14/09/2000,,Valur Reykjavík,UMF Stjarnan,,,,https://raw.githubusercontent.com/openfootball/europe/master/iceland/2025_is1.txt

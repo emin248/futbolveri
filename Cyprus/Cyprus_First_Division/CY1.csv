@@ -1,0 +1,509 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Cyprus,Cyprus First Division,2023/2024,18/08/2023,20:00,Paphos FC,Karmiotissa Polemidion,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,19/08/2023,,Apollon Limassol,Othellos Athienou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,19/08/2023,20:00,Anorthosis Famagusta,Ethnikos Achna,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,20/08/2023,20:00,AE Zakakiou,APOEL Nikosia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/08/2023,,Doxa Katokopias,AEL Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/08/2023,,Omonia Nikosia,Nea Salamina,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/08/2023,20:00,Aris Limassol,AEK Larnaca,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/08/2023,,Othellos Athienou,Anorthosis Famagusta,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/08/2023,20:00,Karmiotissa Polemidion,Omonia Nikosia,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/08/2023,,Nea Salamina,Apollon Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/08/2023,20:00,AEL Limassol,AE Zakakiou,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/08/2023,,Aris Limassol,Doxa Katokopias,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/08/2023,20:00,AEK Larnaca,Ethnikos Achna,5,5,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,01/09/2023,20:00,Anorthosis Famagusta,Nea Salamina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/09/2023,,Doxa Katokopias,AEK Larnaca,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/09/2023,,Paphos FC,AEL Limassol,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/09/2023,20:00,Ethnikos Achna,Othellos Athienou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/09/2023,,AE Zakakiou,Aris Limassol,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/09/2023,20:00,Apollon Limassol,Karmiotissa Polemidion,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/09/2023,21:00,Omonia Nikosia,APOEL Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/09/2023,,Doxa Katokopias,AE Zakakiou,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/09/2023,19:00,AEK Larnaca,Othellos Athienou,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/09/2023,20:00,AEL Limassol,Omonia Nikosia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/09/2023,18:00,Karmiotissa Polemidion,Anorthosis Famagusta,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/09/2023,19:00,Aris Limassol,Paphos FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/09/2023,20:30,APOEL Nikosia,Apollon Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/09/2023,19:00,AE Zakakiou,AEK Larnaca,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/09/2023,18:00,Paphos FC,Doxa Katokopias,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/09/2023,19:00,Ethnikos Achna,Karmiotissa Polemidion,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/09/2023,20:30,Anorthosis Famagusta,APOEL Nikosia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,24/09/2023,,Othellos Athienou,Nea Salamina,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,24/09/2023,19:00,Apollon Limassol,AEL Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,25/09/2023,19:00,Omonia Nikosia,Aris Limassol,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/09/2023,19:00,APOEL Nikosia,Paphos FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,30/09/2023,,Karmiotissa Polemidion,Othellos Athienou,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,30/09/2023,18:00,AEK Larnaca,Nea Salamina,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,30/09/2023,19:00,Aris Limassol,Apollon Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,01/10/2023,,Doxa Katokopias,Omonia Nikosia,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,01/10/2023,19:00,AEL Limassol,Anorthosis Famagusta,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/10/2023,,AE Zakakiou,Paphos FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/10/2023,19:00,APOEL Nikosia,Ethnikos Achna,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/10/2023,19:00,Nea Salamina,Karmiotissa Polemidion,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/10/2023,,Othellos Athienou,APOEL Nikosia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/10/2023,,Paphos FC,AEK Larnaca,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/10/2023,19:00,Omonia Nikosia,AE Zakakiou,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/10/2023,,Anorthosis Famagusta,Aris Limassol,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/10/2023,,Apollon Limassol,Doxa Katokopias,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/10/2023,19:00,Ethnikos Achna,AEL Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/10/2023,,APOEL Nikosia,Nea Salamina,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/10/2023,,Aris Limassol,Ethnikos Achna,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/10/2023,19:00,AEK Larnaca,Karmiotissa Polemidion,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/10/2023,,AE Zakakiou,Apollon Limassol,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/10/2023,17:00,AEL Limassol,Othellos Athienou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/10/2023,19:00,Doxa Katokopias,Anorthosis Famagusta,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/10/2023,19:00,Paphos FC,Omonia Nikosia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,25/10/2023,19:00,Nea Salamina,Ethnikos Achna,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/10/2023,,Nea Salamina,AEL Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/10/2023,18:00,Ethnikos Achna,Doxa Katokopias,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/10/2023,19:00,Karmiotissa Polemidion,APOEL Nikosia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/10/2023,,Apollon Limassol,Paphos FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/10/2023,18:00,Omonia Nikosia,AEK Larnaca,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/10/2023,19:00,Anorthosis Famagusta,AE Zakakiou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,30/10/2023,19:00,Othellos Athienou,Aris Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/11/2023,19:00,AE Zakakiou,Ethnikos Achna,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/11/2023,,Omonia Nikosia,Apollon Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/11/2023,18:00,Doxa Katokopias,Othellos Athienou,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/11/2023,19:00,Aris Limassol,Nea Salamina,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,05/11/2023,,Paphos FC,Anorthosis Famagusta,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,05/11/2023,18:00,AEK Larnaca,APOEL Nikosia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,05/11/2023,19:00,AEL Limassol,Karmiotissa Polemidion,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/11/2023,20:00,Anorthosis Famagusta,Omonia Nikosia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/11/2023,,APOEL Nikosia,AEL Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/11/2023,18:00,Nea Salamina,Doxa Katokopias,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/11/2023,19:00,Ethnikos Achna,Paphos FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/11/2023,,Karmiotissa Polemidion,Aris Limassol,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/11/2023,17:00,Othellos Athienou,AE Zakakiou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/11/2023,19:00,Apollon Limassol,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,25/11/2023,,Paphos FC,Othellos Athienou,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,25/11/2023,19:00,Aris Limassol,APOEL Nikosia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/11/2023,,AE Zakakiou,Nea Salamina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/11/2023,18:00,Omonia Nikosia,Ethnikos Achna,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/11/2023,19:00,Apollon Limassol,Anorthosis Famagusta,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/11/2023,,Doxa Katokopias,Karmiotissa Polemidion,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/11/2023,19:00,AEK Larnaca,AEL Limassol,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,01/12/2023,19:00,Othellos Athienou,Omonia Nikosia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/12/2023,,Anorthosis Famagusta,AEK Larnaca,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/12/2023,19:00,Ethnikos Achna,Apollon Limassol,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/12/2023,,Nea Salamina,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/12/2023,16:30,Karmiotissa Polemidion,AE Zakakiou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/12/2023,19:00,APOEL Nikosia,Doxa Katokopias,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/12/2023,19:00,AEL Limassol,Aris Limassol,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/12/2023,19:00,Othellos Athienou,Apollon Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,09/12/2023,,APOEL Nikosia,AE Zakakiou,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,09/12/2023,17:00,AEK Larnaca,Aris Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,09/12/2023,19:00,AEL Limassol,Doxa Katokopias,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/12/2023,17:00,Ethnikos Achna,Anorthosis Famagusta,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/12/2023,18:00,Karmiotissa Polemidion,Paphos FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/12/2023,19:00,Nea Salamina,Omonia Nikosia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/12/2023,,Omonia Nikosia,Karmiotissa Polemidion,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/12/2023,18:00,Ethnikos Achna,AEK Larnaca,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/12/2023,19:00,Anorthosis Famagusta,Othellos Athienou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/12/2023,17:00,AE Zakakiou,AEL Limassol,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/12/2023,18:00,Paphos FC,APOEL Nikosia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/12/2023,19:00,Apollon Limassol,Nea Salamina,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,18/12/2023,19:00,Doxa Katokopias,Aris Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/12/2023,19:00,Othellos Athienou,Ethnikos Achna,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/12/2023,,Aris Limassol,AE Zakakiou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/12/2023,,Karmiotissa Polemidion,Apollon Limassol,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/12/2023,19:00,AEK Larnaca,Doxa Katokopias,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/12/2023,,APOEL Nikosia,Omonia Nikosia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/12/2023,17:00,AEL Limassol,Paphos FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/12/2023,19:00,Nea Salamina,Anorthosis Famagusta,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/01/2024,,Omonia Nikosia,AEL Limassol,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/01/2024,17:00,Apollon Limassol,APOEL Nikosia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/01/2024,19:00,Anorthosis Famagusta,Karmiotissa Polemidion,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/01/2024,,Othellos Athienou,AEK Larnaca,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/01/2024,,Paphos FC,Aris Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/01/2024,19:00,Ethnikos Achna,Nea Salamina,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/01/2024,19:00,AE Zakakiou,Doxa Katokopias,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/01/2024,17:00,APOEL Nikosia,Anorthosis Famagusta,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/01/2024,19:00,AEL Limassol,Apollon Limassol,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/01/2024,,Nea Salamina,Othellos Athienou,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/01/2024,17:00,Karmiotissa Polemidion,Ethnikos Achna,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/01/2024,19:00,Aris Limassol,Omonia Nikosia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/01/2024,,Doxa Katokopias,Paphos FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/01/2024,19:00,AEK Larnaca,AE Zakakiou,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/01/2024,,Nea Salamina,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/01/2024,19:00,Ethnikos Achna,APOEL Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,13/01/2024,17:00,Othellos Athienou,Karmiotissa Polemidion,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,13/01/2024,18:00,Omonia Nikosia,Doxa Katokopias,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,13/01/2024,19:00,Anorthosis Famagusta,AEL Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/01/2024,16:00,Paphos FC,AE Zakakiou,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/01/2024,19:00,Apollon Limassol,Aris Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,20/01/2024,17:00,Doxa Katokopias,Apollon Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,20/01/2024,19:00,AEL Limassol,Ethnikos Achna,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/01/2024,,AE Zakakiou,Omonia Nikosia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/01/2024,16:00,APOEL Nikosia,Othellos Athienou,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/01/2024,19:00,Karmiotissa Polemidion,Nea Salamina,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/01/2024,,Aris Limassol,Anorthosis Famagusta,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,22/01/2024,19:00,AEK Larnaca,Paphos FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/01/2024,,Nea Salamina,APOEL Nikosia,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/01/2024,19:00,Karmiotissa Polemidion,AEK Larnaca,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/01/2024,17:00,Omonia Nikosia,Paphos FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/01/2024,18:00,Anorthosis Famagusta,Doxa Katokopias,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/01/2024,19:00,Apollon Limassol,AE Zakakiou,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/01/2024,,Othellos Athienou,AEL Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/01/2024,19:00,Ethnikos Achna,Aris Limassol,2,6,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,31/01/2024,,Aris Limassol,Othellos Athienou,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,31/01/2024,,Paphos FC,Apollon Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,31/01/2024,19:00,AEK Larnaca,Omonia Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,01/02/2024,,Doxa Katokopias,Ethnikos Achna,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,01/02/2024,16:00,APOEL Nikosia,Karmiotissa Polemidion,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,01/02/2024,19:00,AEL Limassol,Nea Salamina,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/02/2024,16:00,Anorthosis Famagusta,Paphos FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/02/2024,19:00,Apollon Limassol,Omonia Nikosia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,05/02/2024,,APOEL Nikosia,AEK Larnaca,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,05/02/2024,,Othellos Athienou,Doxa Katokopias,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,05/02/2024,19:00,Ethnikos Achna,AE Zakakiou,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/02/2024,,Nea Salamina,Aris Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/02/2024,19:00,Karmiotissa Polemidion,AEL Limassol,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,09/02/2024,,AE Zakakiou,Othellos Athienou,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,09/02/2024,19:00,Omonia Nikosia,Anorthosis Famagusta,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/02/2024,17:00,Paphos FC,Ethnikos Achna,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/02/2024,18:00,Aris Limassol,Karmiotissa Polemidion,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/02/2024,19:00,AEK Larnaca,Apollon Limassol,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/02/2024,17:00,Doxa Katokopias,Nea Salamina,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/02/2024,19:00,AEL Limassol,APOEL Nikosia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,13/02/2024,19:00,Othellos Athienou,Paphos FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/02/2024,,AEL Limassol,AEK Larnaca,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/02/2024,,Anorthosis Famagusta,Apollon Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/02/2024,19:00,Ethnikos Achna,Omonia Nikosia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,15/02/2024,17:00,Karmiotissa Polemidion,Doxa Katokopias,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,15/02/2024,19:00,Nea Salamina,AE Zakakiou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,15/02/2024,20:00,APOEL Nikosia,Aris Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/02/2024,,Apollon Limassol,Ethnikos Achna,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/02/2024,16:30,Omonia Nikosia,Othellos Athienou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/02/2024,19:00,AEK Larnaca,Anorthosis Famagusta,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,18/02/2024,,Doxa Katokopias,APOEL Nikosia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,18/02/2024,16:00,AE Zakakiou,Karmiotissa Polemidion,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,18/02/2024,19:00,Aris Limassol,AEL Limassol,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,19/02/2024,19:00,Paphos FC,Nea Salamina,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/02/2024,19:00,AE Zakakiou,Anorthosis Famagusta,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,24/02/2024,16:30,Ethnikos Achna,Karmiotissa Polemidion,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,24/02/2024,18:00,AEL Limassol,AE Zakakiou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,24/02/2024,19:00,Nea Salamina,Othellos Athienou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,25/02/2024,,Paphos FC,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,25/02/2024,16:00,Anorthosis Famagusta,APOEL Nikosia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,25/02/2024,19:00,Aris Limassol,Omonia Nikosia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,26/02/2024,19:00,Apollon Limassol,Doxa Katokopias,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/03/2024,18:00,Doxa Katokopias,Karmiotissa Polemidion,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,02/03/2024,19:00,Othellos Athienou,AEL Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/03/2024,17:00,APOEL Nikosia,Paphos FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/03/2024,19:00,AE Zakakiou,Ethnikos Achna,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/03/2024,18:00,AEK Larnaca,Aris Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/03/2024,19:00,Apollon Limassol,Nea Salamina,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/03/2024,20:30,Omonia Nikosia,Anorthosis Famagusta,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/03/2024,,Karmiotissa Polemidion,AE Zakakiou,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/03/2024,19:00,Ethnikos Achna,Othellos Athienou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/03/2024,19:00,Nea Salamina,Doxa Katokopias,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/03/2024,19:00,AEL Limassol,Apollon Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,09/03/2024,17:00,Omonia Nikosia,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/03/2024,17:00,Anorthosis Famagusta,Paphos FC,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/03/2024,18:00,Othellos Athienou,Karmiotissa Polemidion,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/03/2024,19:00,Aris Limassol,APOEL Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/03/2024,17:00,Doxa Katokopias,AE Zakakiou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/03/2024,19:00,Apollon Limassol,Ethnikos Achna,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/03/2024,19:30,Nea Salamina,AEL Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,15/03/2024,,AEL Limassol,Doxa Katokopias,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,15/03/2024,19:00,Karmiotissa Polemidion,Apollon Limassol,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/03/2024,16:00,APOEL Nikosia,Omonia Nikosia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/03/2024,19:00,Paphos FC,Aris Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,16/03/2024,19:00,AE Zakakiou,Othellos Athienou,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/03/2024,17:00,Anorthosis Famagusta,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,17/03/2024,17:00,Ethnikos Achna,Nea Salamina,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/03/2024,,Apollon Limassol,AE Zakakiou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/03/2024,19:00,Doxa Katokopias,Othellos Athienou,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,30/03/2024,,AEL Limassol,Ethnikos Achna,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,30/03/2024,19:00,Nea Salamina,Karmiotissa Polemidion,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,31/03/2024,17:00,AEK Larnaca,APOEL Nikosia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,31/03/2024,19:00,Aris Limassol,Anorthosis Famagusta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,31/03/2024,19:30,Omonia Nikosia,Paphos FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/04/2024,,Othellos Athienou,Apollon Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/04/2024,17:00,Ethnikos Achna,Doxa Katokopias,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,03/04/2024,19:00,Karmiotissa Polemidion,AEL Limassol,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,04/04/2024,19:00,AE Zakakiou,Nea Salamina,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/04/2024,17:00,Omonia Nikosia,Aris Limassol,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/04/2024,18:00,Doxa Katokopias,Apollon Limassol,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,06/04/2024,19:30,AEK Larnaca,Paphos FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/04/2024,17:00,APOEL Nikosia,Anorthosis Famagusta,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/04/2024,19:00,Othellos Athienou,Nea Salamina,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/04/2024,19:30,Karmiotissa Polemidion,Ethnikos Achna,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/04/2024,19:00,AE Zakakiou,AEL Limassol,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/04/2024,19:00,AEL Limassol,Othellos Athienou,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,13/04/2024,17:00,Nea Salamina,Apollon Limassol,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,13/04/2024,18:00,Karmiotissa Polemidion,Doxa Katokopias,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,13/04/2024,19:00,Ethnikos Achna,AE Zakakiou,6,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/04/2024,17:00,Paphos FC,APOEL Nikosia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/04/2024,19:00,Aris Limassol,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,14/04/2024,19:30,Anorthosis Famagusta,Omonia Nikosia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,19/04/2024,,Doxa Katokopias,Nea Salamina,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,19/04/2024,19:00,Othellos Athienou,Ethnikos Achna,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,20/04/2024,19:00,AE Zakakiou,Karmiotissa Polemidion,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,20/04/2024,19:30,Apollon Limassol,AEL Limassol,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/04/2024,17:00,Paphos FC,Anorthosis Famagusta,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/04/2024,19:00,AEK Larnaca,Omonia Nikosia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,21/04/2024,19:30,APOEL Nikosia,Aris Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/04/2024,17:00,Ethnikos Achna,Apollon Limassol,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,23/04/2024,19:00,AE Zakakiou,Doxa Katokopias,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,24/04/2024,18:00,Karmiotissa Polemidion,Othellos Athienou,6,6,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,24/04/2024,19:00,AEL Limassol,Nea Salamina,5,4,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,27/04/2024,19:00,Nea Salamina,Ethnikos Achna,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/04/2024,,Omonia Nikosia,APOEL Nikosia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/04/2024,,Aris Limassol,Paphos FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,28/04/2024,19:00,AEK Larnaca,Anorthosis Famagusta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/04/2024,,Doxa Katokopias,AEL Limassol,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/04/2024,17:00,Othellos Athienou,AE Zakakiou,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,29/04/2024,19:30,Apollon Limassol,Karmiotissa Polemidion,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/05/2024,,Karmiotissa Polemidion,Nea Salamina,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/05/2024,,Ethnikos Achna,AEL Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,07/05/2024,19:00,Othellos Athienou,Doxa Katokopias,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,08/05/2024,18:00,AE Zakakiou,Apollon Limassol,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/05/2024,17:00,Doxa Katokopias,Ethnikos Achna,6,3,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,10/05/2024,19:00,AEL Limassol,Karmiotissa Polemidion,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/05/2024,,APOEL Nikosia,AEK Larnaca,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/05/2024,,Anorthosis Famagusta,Aris Limassol,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,11/05/2024,19:00,Paphos FC,Omonia Nikosia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/05/2024,17:00,Nea Salamina,AE Zakakiou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2023/2024,12/05/2024,19:00,Apollon Limassol,Othellos Athienou,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2023-24_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/08/2024,20:00,Omonia Aradippou,Anorthosis Famagusta,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/08/2024,19:00,Omonia 29is Maiou,AEL Limassol,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/08/2024,20:00,Karmiotissa Polemidion,Aris Limassol,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,25/08/2024,,Omonia Nikosia,Ethnikos Achna,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,25/08/2024,20:00,Apollon Limassol,AEK Larnaca,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,30/08/2024,20:00,Aris Limassol,Omonia 29is Maiou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,31/08/2024,,Anorthosis Famagusta,Apollon Limassol,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,31/08/2024,,AEL Limassol,Omonia Aradippou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,31/08/2024,20:00,Enosis Neon Paralimni,Karmiotissa Polemidion,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/09/2024,18:30,AEK Larnaca,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/09/2024,20:00,APOEL Nikosia,Ethnikos Achna,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/09/2024,20:30,Nea Salamina,Omonia Nikosia,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/09/2024,,Paphos FC,Anorthosis Famagusta,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/09/2024,,Ethnikos Achna,Nea Salamina,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/09/2024,19:00,Karmiotissa Polemidion,APOEL Nikosia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/09/2024,,Apollon Limassol,AEL Limassol,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/09/2024,18:00,Omonia 29is Maiou,Enosis Neon Paralimni,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/09/2024,20:30,Omonia Aradippou,Aris Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/09/2024,19:00,Omonia Nikosia,AEK Larnaca,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,18/09/2024,,Paphos FC,Nea Salamina,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,18/09/2024,19:00,Enosis Neon Paralimni,APOEL Nikosia,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,20/09/2024,19:00,Karmiotissa Polemidion,Omonia 29is Maiou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,21/09/2024,,Aris Limassol,Apollon Limassol,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,21/09/2024,19:00,Anorthosis Famagusta,Omonia Nikosia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/09/2024,,AEL Limassol,Paphos FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/09/2024,,APOEL Nikosia,Nea Salamina,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/09/2024,19:00,AEK Larnaca,Ethnikos Achna,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/09/2024,19:00,Enosis Neon Paralimni,Omonia Aradippou,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,27/09/2024,,Nea Salamina,AEK Larnaca,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,27/09/2024,19:00,Omonia Nikosia,AEL Limassol,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/09/2024,,Ethnikos Achna,Anorthosis Famagusta,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/09/2024,19:00,Omonia Aradippou,Karmiotissa Polemidion,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,29/09/2024,,Apollon Limassol,Enosis Neon Paralimni,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,29/09/2024,,Paphos FC,Aris Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,29/09/2024,19:00,Omonia 29is Maiou,APOEL Nikosia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,04/10/2024,19:00,Karmiotissa Polemidion,Apollon Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/10/2024,,AEL Limassol,Ethnikos Achna,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/10/2024,18:00,Omonia 29is Maiou,Omonia Aradippou,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/10/2024,19:00,Anorthosis Famagusta,Nea Salamina,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/10/2024,,Aris Limassol,Omonia Nikosia,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/10/2024,19:00,Enosis Neon Paralimni,Paphos FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/10/2024,20:00,APOEL Nikosia,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,19/10/2024,,Omonia Nikosia,Enosis Neon Paralimni,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,19/10/2024,18:00,Omonia Aradippou,APOEL Nikosia,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,19/10/2024,19:00,Paphos FC,Karmiotissa Polemidion,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,20/10/2024,,AEK Larnaca,Anorthosis Famagusta,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,20/10/2024,16:30,Ethnikos Achna,Aris Limassol,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,20/10/2024,19:00,Apollon Limassol,Omonia 29is Maiou,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,21/10/2024,19:00,Nea Salamina,AEL Limassol,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,26/10/2024,17:00,Enosis Neon Paralimni,Ethnikos Achna,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,26/10/2024,19:00,Aris Limassol,Nea Salamina,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,27/10/2024,17:00,Omonia Aradippou,Apollon Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,27/10/2024,19:00,AEL Limassol,AEK Larnaca,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/10/2024,,Omonia 29is Maiou,Paphos FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/10/2024,19:00,Karmiotissa Polemidion,Omonia Nikosia,2,6,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/10/2024,20:00,APOEL Nikosia,Anorthosis Famagusta,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/11/2024,19:00,Nea Salamina,Enosis Neon Paralimni,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/11/2024,19:00,Omonia Nikosia,Omonia 29is Maiou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/11/2024,20:15,Apollon Limassol,APOEL Nikosia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/11/2024,,Paphos FC,Omonia Aradippou,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/11/2024,17:00,Ethnikos Achna,Karmiotissa Polemidion,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/11/2024,19:00,AEK Larnaca,Aris Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,04/11/2024,19:00,Anorthosis Famagusta,AEL Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/11/2024,19:00,Omonia 29is Maiou,Ethnikos Achna,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/11/2024,17:00,Enosis Neon Paralimni,AEK Larnaca,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/11/2024,19:00,Karmiotissa Polemidion,Nea Salamina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/11/2024,19:30,Aris Limassol,Anorthosis Famagusta,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,10/11/2024,,APOEL Nikosia,AEL Limassol,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,10/11/2024,17:00,Omonia Aradippou,Omonia Nikosia,3,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,10/11/2024,19:00,Apollon Limassol,Paphos FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/11/2024,17:00,Paphos FC,APOEL Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/11/2024,18:00,Nea Salamina,Omonia 29is Maiou,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/11/2024,19:00,Omonia Nikosia,Apollon Limassol,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/11/2024,17:00,Ethnikos Achna,Omonia Aradippou,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/11/2024,18:00,Anorthosis Famagusta,Enosis Neon Paralimni,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/11/2024,19:00,AEL Limassol,Aris Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,25/11/2024,19:00,AEK Larnaca,Karmiotissa Polemidion,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,30/11/2024,17:00,Enosis Neon Paralimni,AEL Limassol,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,30/11/2024,18:00,Karmiotissa Polemidion,Anorthosis Famagusta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,30/11/2024,19:30,Apollon Limassol,Ethnikos Achna,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/12/2024,17:00,Omonia Aradippou,Nea Salamina,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/12/2024,19:00,Omonia 29is Maiou,AEK Larnaca,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/12/2024,,APOEL Nikosia,Aris Limassol,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/12/2024,19:00,Paphos FC,Omonia Nikosia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/12/2024,18:00,Aris Limassol,Enosis Neon Paralimni,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/12/2024,19:00,AEK Larnaca,Omonia Aradippou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/12/2024,17:00,Omonia Nikosia,APOEL Nikosia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/12/2024,19:00,Anorthosis Famagusta,Omonia 29is Maiou,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/12/2024,14:30,Ethnikos Achna,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/12/2024,17:00,AEL Limassol,Karmiotissa Polemidion,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/12/2024,19:00,Nea Salamina,Apollon Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,13/12/2024,19:00,Aris Limassol,Karmiotissa Polemidion,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/12/2024,17:00,AEL Limassol,Omonia 29is Maiou,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/12/2024,19:00,Anorthosis Famagusta,Omonia Aradippou,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/12/2024,17:00,AEK Larnaca,Apollon Limassol,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/12/2024,18:00,APOEL Nikosia,Enosis Neon Paralimni,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/12/2024,19:00,Ethnikos Achna,Omonia Nikosia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/12/2024,19:00,Nea Salamina,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,21/12/2024,16:00,Omonia 29is Maiou,Aris Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,21/12/2024,17:00,Karmiotissa Polemidion,Enosis Neon Paralimni,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,21/12/2024,19:00,Apollon Limassol,Anorthosis Famagusta,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/12/2024,17:00,Omonia Aradippou,AEL Limassol,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/12/2024,18:00,Paphos FC,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/12/2024,19:00,Omonia Nikosia,Nea Salamina,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/12/2024,19:00,Ethnikos Achna,APOEL Nikosia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/01/2025,,Anorthosis Famagusta,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/01/2025,19:00,AEL Limassol,Apollon Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/01/2025,17:00,Enosis Neon Paralimni,Omonia 29is Maiou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/01/2025,19:00,Aris Limassol,Omonia Aradippou,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/01/2025,19:50,AEK Larnaca,Omonia Nikosia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,04/01/2025,18:00,APOEL Nikosia,Karmiotissa Polemidion,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,04/01/2025,19:00,Nea Salamina,Ethnikos Achna,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/01/2025,19:00,Paphos FC,AEL Limassol,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/01/2025,17:00,Omonia Aradippou,Enosis Neon Paralimni,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/01/2025,19:00,Apollon Limassol,Aris Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/01/2025,19:30,Omonia Nikosia,Anorthosis Famagusta,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/01/2025,17:00,Omonia 29is Maiou,Karmiotissa Polemidion,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/01/2025,19:00,Ethnikos Achna,AEK Larnaca,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/01/2025,19:30,Nea Salamina,APOEL Nikosia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,11/01/2025,17:00,Enosis Neon Paralimni,Apollon Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,11/01/2025,19:00,Aris Limassol,Paphos FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/01/2025,17:00,AEK Larnaca,Nea Salamina,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/01/2025,18:00,APOEL Nikosia,Omonia 29is Maiou,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/01/2025,19:00,AEL Limassol,Omonia Nikosia,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,13/01/2025,18:30,Karmiotissa Polemidion,Omonia Aradippou,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,13/01/2025,19:30,Anorthosis Famagusta,Ethnikos Achna,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,18/01/2025,18:00,Apollon Limassol,Karmiotissa Polemidion,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,18/01/2025,19:00,Nea Salamina,Anorthosis Famagusta,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,19/01/2025,16:00,Ethnikos Achna,AEL Limassol,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,19/01/2025,18:00,Paphos FC,Enosis Neon Paralimni,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,19/01/2025,19:00,Omonia Nikosia,Aris Limassol,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,20/01/2025,19:00,AEK Larnaca,APOEL Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,21/01/2025,19:00,Omonia Aradippou,Omonia 29is Maiou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/01/2025,,AEL Limassol,Nea Salamina,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/01/2025,19:00,Enosis Neon Paralimni,Omonia Nikosia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,25/01/2025,17:00,Omonia 29is Maiou,Apollon Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,25/01/2025,19:00,Anorthosis Famagusta,AEK Larnaca,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,26/01/2025,,Karmiotissa Polemidion,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,26/01/2025,17:00,APOEL Nikosia,Omonia Aradippou,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,26/01/2025,19:00,Aris Limassol,Ethnikos Achna,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/02/2025,18:00,Nea Salamina,Aris Limassol,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/02/2025,19:00,Omonia Nikosia,Karmiotissa Polemidion,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/02/2025,16:00,Ethnikos Achna,Enosis Neon Paralimni,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/02/2025,17:00,Apollon Limassol,Omonia Aradippou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/02/2025,19:00,AEK Larnaca,AEL Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/02/2025,17:00,Paphos FC,Omonia 29is Maiou,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/02/2025,20:00,Anorthosis Famagusta,APOEL Nikosia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/02/2025,19:00,Omonia 29is Maiou,Omonia Nikosia,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/02/2025,17:00,APOEL Nikosia,Apollon Limassol,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/02/2025,18:00,Omonia Aradippou,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/02/2025,19:00,AEL Limassol,Anorthosis Famagusta,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/02/2025,16:00,Karmiotissa Polemidion,Ethnikos Achna,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/02/2025,17:00,Enosis Neon Paralimni,Nea Salamina,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/02/2025,19:00,Aris Limassol,AEK Larnaca,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/02/2025,18:30,Nea Salamina,Karmiotissa Polemidion,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/02/2025,19:30,AEK Larnaca,Enosis Neon Paralimni,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/02/2025,16:00,Ethnikos Achna,Omonia 29is Maiou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/02/2025,19:00,Anorthosis Famagusta,Aris Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/02/2025,,Paphos FC,Apollon Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/02/2025,17:00,Omonia Nikosia,Omonia Aradippou,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/02/2025,19:00,AEL Limassol,APOEL Nikosia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/02/2025,17:00,Karmiotissa Polemidion,AEK Larnaca,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/02/2025,19:00,Omonia 29is Maiou,Nea Salamina,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/02/2025,16:00,Omonia Aradippou,Ethnikos Achna,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,23/02/2025,19:00,Aris Limassol,AEL Limassol,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/02/2025,,Apollon Limassol,Omonia Nikosia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/02/2025,,Enosis Neon Paralimni,Anorthosis Famagusta,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,24/02/2025,19:00,APOEL Nikosia,Paphos FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/02/2025,,Anorthosis Famagusta,Karmiotissa Polemidion,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/02/2025,17:00,Ethnikos Achna,Apollon Limassol,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/02/2025,19:00,AEL Limassol,Enosis Neon Paralimni,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/03/2025,16:00,Nea Salamina,Omonia Aradippou,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/03/2025,17:00,Aris Limassol,APOEL Nikosia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/03/2025,19:00,Omonia Nikosia,Paphos FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/03/2025,19:00,AEK Larnaca,Omonia 29is Maiou,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/03/2025,18:00,Karmiotissa Polemidion,AEL Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/03/2025,,Apollon Limassol,Nea Salamina,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/03/2025,,Omonia 29is Maiou,Anorthosis Famagusta,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,08/03/2025,19:00,APOEL Nikosia,Omonia Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/03/2025,,Omonia Aradippou,AEK Larnaca,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/03/2025,16:00,Enosis Neon Paralimni,Aris Limassol,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/03/2025,19:00,Paphos FC,Ethnikos Achna,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,14/03/2025,19:00,Anorthosis Famagusta,Omonia 29is Maiou,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/03/2025,16:00,Karmiotissa Polemidion,Enosis Neon Paralimni,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/03/2025,19:00,Aris Limassol,APOEL Nikosia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,15/03/2025,19:00,Omonia Aradippou,AEL Limassol,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/03/2025,17:00,Ethnikos Achna,Nea Salamina,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/03/2025,19:00,Apollon Limassol,Paphos FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,16/03/2025,20:30,Omonia Nikosia,AEK Larnaca,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,29/03/2025,17:00,APOEL Nikosia,Apollon Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,29/03/2025,19:00,AEK Larnaca,Aris Limassol,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,29/03/2025,19:30,Paphos FC,Omonia Nikosia,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,30/03/2025,,Nea Salamina,Karmiotissa Polemidion,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,30/03/2025,16:00,Omonia 29is Maiou,AEL Limassol,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,30/03/2025,19:00,Enosis Neon Paralimni,Omonia Aradippou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,31/03/2025,19:00,Anorthosis Famagusta,Ethnikos Achna,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,01/04/2025,18:00,Apollon Limassol,Omonia Nikosia,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/04/2025,19:00,Aris Limassol,Paphos FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,02/04/2025,19:30,APOEL Nikosia,AEK Larnaca,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/04/2025,16:30,Ethnikos Achna,Omonia 29is Maiou,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/04/2025,17:00,Karmiotissa Polemidion,Anorthosis Famagusta,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/04/2025,19:30,AEL Limassol,Enosis Neon Paralimni,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/04/2025,,Apollon Limassol,AEK Larnaca,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/04/2025,18:00,Paphos FC,APOEL Nikosia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,06/04/2025,19:00,Omonia Nikosia,Aris Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,07/04/2025,19:00,Omonia Aradippou,Nea Salamina,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,11/04/2025,19:00,Ethnikos Achna,Karmiotissa Polemidion,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/04/2025,,Omonia 29is Maiou,Enosis Neon Paralimni,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/04/2025,,Anorthosis Famagusta,Omonia Aradippou,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/04/2025,19:00,Nea Salamina,AEL Limassol,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,13/04/2025,,Aris Limassol,Apollon Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,13/04/2025,,AEK Larnaca,Paphos FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,13/04/2025,19:00,APOEL Nikosia,Omonia Nikosia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/04/2025,,AEK Larnaca,Omonia Nikosia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/04/2025,,APOEL Nikosia,Aris Limassol,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,22/04/2025,19:00,Paphos FC,Apollon Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,25/04/2025,19:00,AEL Limassol,Anorthosis Famagusta,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,26/04/2025,,Omonia Nikosia,Paphos FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,26/04/2025,19:00,Apollon Limassol,APOEL Nikosia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,27/04/2025,19:00,Aris Limassol,AEK Larnaca,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/04/2025,,Karmiotissa Polemidion,Omonia 29is Maiou,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/04/2025,,Enosis Neon Paralimni,Nea Salamina,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,28/04/2025,19:00,Omonia Aradippou,Ethnikos Achna,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,03/05/2025,17:00,Ethnikos Achna,AEL Limassol,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,04/05/2025,,Paphos FC,Aris Limassol,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,04/05/2025,,AEK Larnaca,APOEL Nikosia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,04/05/2025,19:00,Omonia Nikosia,Apollon Limassol,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/05/2025,,Karmiotissa Polemidion,Omonia Aradippou,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/05/2025,,Omonia 29is Maiou,Nea Salamina,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,05/05/2025,19:00,Anorthosis Famagusta,Enosis Neon Paralimni,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,09/05/2025,19:00,Nea Salamina,Anorthosis Famagusta,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,11/05/2025,,AEL Limassol,Karmiotissa Polemidion,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,11/05/2025,,Enosis Neon Paralimni,Ethnikos Achna,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,11/05/2025,19:00,Omonia Aradippou,Omonia 29is Maiou,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/05/2025,,Aris Limassol,Omonia Nikosia,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/05/2025,,AEK Larnaca,Apollon Limassol,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,12/05/2025,19:00,APOEL Nikosia,Paphos FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,18/05/2025,,Omonia Nikosia,APOEL Nikosia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,18/05/2025,18:00,Paphos FC,AEK Larnaca,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt
+Cyprus,Cyprus First Division,2024/2025,18/05/2025,19:00,Apollon Limassol,Aris Limassol,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/cyprus/2024-25_cy1.txt

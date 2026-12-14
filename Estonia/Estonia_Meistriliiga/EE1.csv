@@ -1,0 +1,541 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Estonia,Estonia Meistriliiga,2023,04/03/2000,17:00,JK Tallinna Kalev,JK Nõmme Kalju,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,05/03/2000,14:00,Paide Linnameeskond,JK Narva Trans,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,05/03/2000,16:00,FCI Levadia,Pärnu JK Vaprus,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/03/2000,18:00,FC Kuressaare,Harju JK,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,14/03/2000,18:00,FC Flora,JK Narva Trans,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,15/03/2000,,FCI Levadia,JK Tammeka,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,15/03/2000,18:00,Harju JK,JK Tallinna Kalev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,15/03/2000,19:00,Paide Linnameeskond,FC Kuressaare,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,16/03/2000,18:00,Pärnu JK Vaprus,JK Nõmme Kalju,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,18/03/2000,17:00,JK Narva Trans,FCI Levadia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,18/03/2000,19:30,JK Tallinna Kalev,FC Flora,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/03/2000,12:30,FC Kuressaare,Pärnu JK Vaprus,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/03/2000,14:30,Harju JK,JK Nõmme Kalju,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/03/2000,17:00,JK Tammeka,Paide Linnameeskond,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/04/2000,14:30,FC Flora,JK Tammeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/04/2000,17:00,Paide Linnameeskond,Harju JK,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/04/2000,19:30,JK Nõmme Kalju,JK Narva Trans,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/04/2000,14:30,Pärnu JK Vaprus,JK Tallinna Kalev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/04/2000,19:00,FCI Levadia,FC Kuressaare,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,08/04/2000,14:30,Harju JK,JK Narva Trans,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,08/04/2000,17:00,FC Kuressaare,FC Flora,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,08/04/2000,19:30,Pärnu JK Vaprus,JK Tammeka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,09/04/2000,14:30,JK Nõmme Kalju,Paide Linnameeskond,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,09/04/2000,19:00,JK Tallinna Kalev,FCI Levadia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,15/04/2000,14:30,Paide Linnameeskond,JK Tallinna Kalev,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,15/04/2000,17:00,FCI Levadia,Harju JK,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,16/04/2000,12:30,JK Tammeka,JK Nõmme Kalju,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,16/04/2000,14:30,FC Flora,Pärnu JK Vaprus,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,16/04/2000,17:00,JK Narva Trans,FC Kuressaare,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,18/04/2000,18:00,Paide Linnameeskond,FCI Levadia,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/04/2000,,Pärnu JK Vaprus,JK Narva Trans,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/04/2000,18:00,JK Tammeka,JK Tallinna Kalev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/04/2000,19:00,JK Nõmme Kalju,FC Flora,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,22/04/2000,19:30,JK Narva Trans,JK Tallinna Kalev,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/04/2000,12:30,Harju JK,JK Tammeka,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/04/2000,14:30,FC Flora,FCI Levadia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/04/2000,17:00,FC Kuressaare,JK Nõmme Kalju,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/04/2000,19:00,Pärnu JK Vaprus,Paide Linnameeskond,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/04/2000,,Harju JK,Pärnu JK Vaprus,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/04/2000,18:00,JK Tammeka,JK Narva Trans,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,29/04/2000,14:00,JK Tallinna Kalev,FC Kuressaare,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,29/04/2000,17:00,Paide Linnameeskond,FC Flora,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,29/04/2000,19:30,JK Nõmme Kalju,FCI Levadia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/05/2000,18:00,JK Narva Trans,Harju JK,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/05/2000,20:00,JK Nõmme Kalju,JK Tallinna Kalev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,03/05/2000,18:00,JK Tammeka,FC Flora,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,03/05/2000,19:00,FCI Levadia,Paide Linnameeskond,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,03/05/2000,20:00,Pärnu JK Vaprus,FC Kuressaare,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,06/05/2000,17:00,Harju JK,FCI Levadia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/05/2000,12:30,FC Kuressaare,Paide Linnameeskond,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/05/2000,14:30,FC Flora,JK Nõmme Kalju,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/05/2000,17:00,Pärnu JK Vaprus,JK Narva Trans,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/05/2000,19:00,JK Tallinna Kalev,JK Tammeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,12/05/2000,19:00,JK Nõmme Kalju,Harju JK,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,13/05/2000,17:00,Pärnu JK Vaprus,JK Tallinna Kalev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,13/05/2000,19:30,Paide Linnameeskond,JK Tammeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,14/05/2000,14:30,FC Kuressaare,FC Flora,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,14/05/2000,17:00,JK Narva Trans,FCI Levadia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/05/2000,19:00,Harju JK,FC Flora,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,20/05/2000,17:00,JK Narva Trans,JK Nõmme Kalju,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,20/05/2000,19:30,FC Kuressaare,JK Tallinna Kalev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,21/05/2000,14:30,JK Tammeka,FCI Levadia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,21/05/2000,17:00,Paide Linnameeskond,Pärnu JK Vaprus,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/05/2000,18:00,JK Narva Trans,FC Flora,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/05/2000,20:00,Harju JK,FC Kuressaare,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,24/05/2000,,JK Nõmme Kalju,JK Tammeka,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,24/05/2000,18:00,JK Tallinna Kalev,Paide Linnameeskond,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,24/05/2000,19:00,Pärnu JK Vaprus,FCI Levadia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/05/2000,17:00,JK Tammeka,FC Kuressaare,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/05/2000,19:30,FC Flora,JK Tallinna Kalev,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/05/2000,14:30,FCI Levadia,JK Nõmme Kalju,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/05/2000,17:00,Pärnu JK Vaprus,Harju JK,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/05/2000,19:00,Paide Linnameeskond,JK Narva Trans,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,06/06/2000,18:00,FC Kuressaare,FCI Levadia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,06/06/2000,20:00,JK Nõmme Kalju,Pärnu JK Vaprus,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/06/2000,,JK Tammeka,Harju JK,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/06/2000,18:00,JK Tallinna Kalev,JK Narva Trans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/06/2000,19:00,FC Flora,Paide Linnameeskond,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,10/06/2000,17:00,Pärnu JK Vaprus,FC Flora,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,10/06/2000,19:30,JK Nõmme Kalju,FC Kuressaare,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,11/06/2000,14:30,Harju JK,Paide Linnameeskond,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,11/06/2000,17:00,FCI Levadia,JK Tallinna Kalev,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,11/06/2000,19:00,JK Narva Trans,JK Tammeka,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/06/2000,18:00,FC Kuressaare,JK Narva Trans,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/06/2000,19:00,JK Tammeka,Pärnu JK Vaprus,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/06/2000,20:00,Paide Linnameeskond,JK Nõmme Kalju,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/06/2000,18:00,JK Tallinna Kalev,Harju JK,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/06/2000,19:00,FCI Levadia,FC Flora,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,30/06/2000,20:00,Pärnu JK Vaprus,Paide Linnameeskond,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/07/2000,17:00,Harju JK,FC Kuressaare,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/07/2000,19:30,FCI Levadia,JK Narva Trans,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/07/2000,17:00,JK Nõmme Kalju,JK Tallinna Kalev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/07/2000,19:00,FC Flora,JK Tammeka,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/07/2000,19:00,Paide Linnameeskond,FC Flora,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,08/07/2000,17:00,JK Narva Trans,Pärnu JK Vaprus,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,08/07/2000,19:30,JK Tallinna Kalev,FC Kuressaare,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,09/07/2000,17:00,Harju JK,JK Tammeka,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,09/07/2000,19:00,FCI Levadia,JK Nõmme Kalju,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,22/07/2000,17:00,JK Tallinna Kalev,Pärnu JK Vaprus,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,22/07/2000,19:30,JK Nõmme Kalju,Harju JK,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/07/2000,16:00,FC Kuressaare,Paide Linnameeskond,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/07/2000,18:00,JK Tammeka,FCI Levadia,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/07/2000,20:00,FC Flora,JK Narva Trans,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/07/2000,19:00,FC Flora,Pärnu JK Vaprus,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,31/07/2000,19:45,FC Kuressaare,JK Tammeka,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,04/08/2000,19:00,FC Flora,FC Kuressaare,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,05/08/2000,17:00,JK Nõmme Kalju,JK Narva Trans,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,05/08/2000,19:30,JK Tallinna Kalev,JK Tammeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,06/08/2000,17:00,Harju JK,Paide Linnameeskond,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,06/08/2000,19:00,Pärnu JK Vaprus,FCI Levadia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,12/08/2000,17:00,Paide Linnameeskond,JK Tallinna Kalev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,12/08/2000,19:30,FCI Levadia,Harju JK,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,13/08/2000,17:00,JK Tammeka,JK Nõmme Kalju,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,13/08/2000,19:00,JK Narva Trans,FC Kuressaare,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,18/08/2000,19:00,Harju JK,JK Narva Trans,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/08/2000,17:00,Paide Linnameeskond,JK Tammeka,6,3,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,19/08/2000,19:00,Pärnu JK Vaprus,JK Nõmme Kalju,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,20/08/2000,14:30,FC Kuressaare,FCI Levadia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,20/08/2000,18:00,JK Tallinna Kalev,FC Flora,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,25/08/2000,19:00,FC Flora,Harju JK,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,26/08/2000,17:00,JK Tammeka,Pärnu JK Vaprus,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,26/08/2000,19:00,FCI Levadia,JK Tallinna Kalev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/08/2000,17:00,JK Narva Trans,Paide Linnameeskond,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/08/2000,18:30,JK Nõmme Kalju,FC Kuressaare,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/09/2000,18:00,JK Narva Trans,JK Tallinna Kalev,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/09/2000,14:30,Harju JK,Pärnu JK Vaprus,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,02/09/2000,17:00,FC Kuressaare,JK Tammeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,03/09/2000,14:30,Paide Linnameeskond,JK Nõmme Kalju,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,03/09/2000,17:00,FC Flora,FCI Levadia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,15/09/2000,19:00,JK Tammeka,JK Narva Trans,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,16/09/2000,17:00,JK Tallinna Kalev,Harju JK,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,16/09/2000,19:30,FCI Levadia,Paide Linnameeskond,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,17/09/2000,14:30,JK Nõmme Kalju,FC Flora,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,17/09/2000,17:00,Pärnu JK Vaprus,FC Kuressaare,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,22/09/2000,19:45,FC Flora,JK Tallinna Kalev,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/09/2000,,Paide Linnameeskond,Pärnu JK Vaprus,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/09/2000,14:30,JK Narva Trans,Harju JK,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/09/2000,17:00,JK Nõmme Kalju,JK Tammeka,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,23/09/2000,19:30,FCI Levadia,FC Kuressaare,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,26/09/2000,17:15,FC Kuressaare,JK Nõmme Kalju,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,26/09/2000,19:45,Harju JK,FCI Levadia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/09/2000,,JK Tammeka,FC Flora,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/09/2000,17:00,JK Tallinna Kalev,Paide Linnameeskond,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/09/2000,19:00,Pärnu JK Vaprus,JK Narva Trans,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,30/09/2000,14:30,Harju JK,JK Nõmme Kalju,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,30/09/2000,17:00,JK Tammeka,Paide Linnameeskond,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/10/2000,14:30,FC Kuressaare,JK Tallinna Kalev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/10/2000,17:00,Pärnu JK Vaprus,FC Flora,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/10/2000,19:00,FCI Levadia,JK Narva Trans,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/10/2000,12:30,JK Nõmme Kalju,Pärnu JK Vaprus,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/10/2000,14:30,JK Tallinna Kalev,FCI Levadia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/10/2000,17:00,JK Narva Trans,JK Tammeka,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,07/10/2000,19:30,FC Flora,FC Kuressaare,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,08/10/2000,14:30,Paide Linnameeskond,Harju JK,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,21/10/2000,12:30,JK Tallinna Kalev,Pärnu JK Vaprus,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,21/10/2000,14:30,JK Narva Trans,JK Nõmme Kalju,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,21/10/2000,17:00,FCI Levadia,JK Tammeka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,22/10/2000,14:30,Paide Linnameeskond,FC Kuressaare,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,22/10/2000,17:00,Harju JK,FC Flora,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/10/2000,,JK Tammeka,JK Tallinna Kalev,2,7,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,27/10/2000,19:00,Pärnu JK Vaprus,Harju JK,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/10/2000,12:30,FC Kuressaare,JK Narva Trans,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/10/2000,14:30,FC Flora,Paide Linnameeskond,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,28/10/2000,17:00,JK Nõmme Kalju,FCI Levadia,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,31/10/2000,18:00,Harju JK,JK Tallinna Kalev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,31/10/2000,19:45,JK Nõmme Kalju,Paide Linnameeskond,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/11/2000,,FCI Levadia,Pärnu JK Vaprus,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/11/2000,18:00,JK Tammeka,FC Kuressaare,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,01/11/2000,19:00,JK Narva Trans,FC Flora,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,04/11/2000,12:30,FC Kuressaare,Harju JK,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,04/11/2000,14:30,Paide Linnameeskond,JK Narva Trans,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,05/11/2000,12:30,JK Tallinna Kalev,JK Nõmme Kalju,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,05/11/2000,14:30,FCI Levadia,FC Flora,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,05/11/2000,17:00,Pärnu JK Vaprus,JK Tammeka,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,10/11/2000,19:00,JK Tammeka,Harju JK,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,11/11/2000,,FC Flora,JK Nõmme Kalju,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,11/11/2000,,JK Tallinna Kalev,JK Narva Trans,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,11/11/2000,,Paide Linnameeskond,FCI Levadia,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,11/11/2000,14:00,FC Kuressaare,Pärnu JK Vaprus,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2023,03/03/2023,19:00,FC Flora,Harju JK,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2023_ee1.txt
+Estonia,Estonia Meistriliiga,2024,02/03/2000,12:30,FC Kuressaare,JK Nõmme Kalju,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,02/03/2000,14:30,FCI Levadia,JK Narva Trans,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/03/2000,12:30,JK Tallinna Kalev,JK Tammeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/03/2000,14:30,Pärnu JK Vaprus,Paide Linnameeskond,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/03/2000,,JK Nõmme Kalju,JK Narva Trans,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/03/2000,12:30,JK Tammeka,Pärnu JK Vaprus,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/03/2000,14:30,FC Kuressaare,FCI Levadia,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,10/03/2000,12:30,Paide Linnameeskond,Nõmme United,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,10/03/2000,14:30,FC Flora,JK Tallinna Kalev,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,16/03/2000,,JK Narva Trans,JK Tammeka,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,16/03/2000,12:30,JK Tallinna Kalev,FCI Levadia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,16/03/2000,14:30,Paide Linnameeskond,FC Flora,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,17/03/2000,12:30,Pärnu JK Vaprus,FC Kuressaare,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,17/03/2000,14:30,Nõmme United,JK Nõmme Kalju,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/03/2000,14:30,FC Kuressaare,JK Tallinna Kalev,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,30/03/2000,12:30,Pärnu JK Vaprus,JK Nõmme Kalju,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,30/03/2000,14:30,JK Narva Trans,Nõmme United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,31/03/2000,12:30,JK Tammeka,FC Flora,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,31/03/2000,14:30,FCI Levadia,Paide Linnameeskond,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,05/04/2000,19:00,Nõmme United,JK Tammeka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,06/04/2000,12:30,JK Nõmme Kalju,FCI Levadia,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,06/04/2000,14:30,Paide Linnameeskond,FC Kuressaare,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,06/04/2000,17:00,FC Flora,JK Narva Trans,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,07/04/2000,14:30,JK Tallinna Kalev,Pärnu JK Vaprus,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,13/04/2000,12:30,JK Tammeka,FC Kuressaare,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,13/04/2000,17:00,JK Narva Trans,JK Tallinna Kalev,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,13/04/2000,19:00,FCI Levadia,Nõmme United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,14/04/2000,14:30,Pärnu JK Vaprus,FC Flora,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,14/04/2000,17:00,JK Nõmme Kalju,Paide Linnameeskond,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,16/04/2000,19:00,JK Tallinna Kalev,FCI Levadia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,17/04/2000,19:00,FC Flora,Paide Linnameeskond,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,20/04/2000,12:30,Nõmme United,JK Tallinna Kalev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,20/04/2000,14:30,Paide Linnameeskond,JK Tammeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,20/04/2000,17:00,FCI Levadia,Pärnu JK Vaprus,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/04/2000,14:30,FC Kuressaare,JK Narva Trans,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/04/2000,17:00,FC Flora,JK Nõmme Kalju,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,26/04/2000,19:00,Pärnu JK Vaprus,Nõmme United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,27/04/2000,14:30,JK Tallinna Kalev,JK Nõmme Kalju,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,27/04/2000,17:00,FC Kuressaare,FC Flora,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/04/2000,14:30,JK Tammeka,FCI Levadia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/04/2000,17:00,JK Narva Trans,Paide Linnameeskond,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/05/2000,14:30,FCI Levadia,Paide Linnameeskond,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/05/2000,19:00,JK Tallinna Kalev,FC Flora,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/05/2000,19:00,JK Nõmme Kalju,JK Tammeka,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/05/2000,14:30,Nõmme United,FC Kuressaare,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/05/2000,17:00,JK Narva Trans,Pärnu JK Vaprus,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/05/2000,19:00,Paide Linnameeskond,JK Tallinna Kalev,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,05/05/2000,14:30,FC Flora,FCI Levadia,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,11/05/2000,14:30,FC Flora,Pärnu JK Vaprus,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,11/05/2000,17:00,FC Kuressaare,JK Tammeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,12/05/2000,14:30,FCI Levadia,JK Nõmme Kalju,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,12/05/2000,17:00,JK Tallinna Kalev,JK Narva Trans,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,12/05/2000,19:00,Nõmme United,Paide Linnameeskond,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/05/2000,14:30,JK Tammeka,Paide Linnameeskond,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/05/2000,17:00,JK Narva Trans,FC Flora,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/05/2000,19:00,JK Nõmme Kalju,FC Kuressaare,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/05/2000,14:30,JK Tallinna Kalev,Nõmme United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/05/2000,17:00,Pärnu JK Vaprus,FCI Levadia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/05/2000,19:00,FC Flora,FC Kuressaare,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,22/05/2000,,Paide Linnameeskond,JK Nõmme Kalju,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,22/05/2000,19:00,FCI Levadia,JK Tallinna Kalev,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,23/05/2000,18:00,Nõmme United,JK Narva Trans,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,23/05/2000,20:00,Pärnu JK Vaprus,JK Tammeka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,27/05/2000,19:00,JK Tammeka,JK Narva Trans,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/05/2000,18:00,FC Kuressaare,Pärnu JK Vaprus,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/05/2000,20:00,JK Nõmme Kalju,Nõmme United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/05/2000,,Paide Linnameeskond,FCI Levadia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/05/2000,19:00,JK Tallinna Kalev,FC Flora,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,31/05/2000,20:00,Nõmme United,Pärnu JK Vaprus,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/06/2000,14:30,FC Flora,Paide Linnameeskond,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/06/2000,19:00,FCI Levadia,FC Kuressaare,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,02/06/2000,14:30,JK Narva Trans,JK Nõmme Kalju,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,02/06/2000,20:00,JK Tammeka,JK Tallinna Kalev,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,15/06/2000,,JK Nõmme Kalju,FC Flora,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,15/06/2000,12:00,JK Tallinna Kalev,Paide Linnameeskond,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,15/06/2000,14:00,Pärnu JK Vaprus,JK Narva Trans,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,16/06/2000,12:00,FCI Levadia,JK Tammeka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,16/06/2000,14:00,FC Kuressaare,Nõmme United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/06/2000,,Paide Linnameeskond,Pärnu JK Vaprus,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/06/2000,18:00,JK Nõmme Kalju,JK Tallinna Kalev,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/06/2000,,JK Narva Trans,FC Kuressaare,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/06/2000,18:00,Nõmme United,FCI Levadia,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/06/2000,19:00,FC Flora,JK Tammeka,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/06/2000,,JK Tammeka,JK Nõmme Kalju,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/06/2000,19:00,FC Kuressaare,Paide Linnameeskond,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/06/2000,20:00,Pärnu JK Vaprus,JK Tallinna Kalev,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/06/2000,,JK Narva Trans,FCI Levadia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/06/2000,14:30,Nõmme United,FC Flora,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/07/2000,18:00,JK Nõmme Kalju,Pärnu JK Vaprus,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/07/2000,20:00,JK Tallinna Kalev,FC Kuressaare,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/07/2000,,FCI Levadia,FC Flora,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/07/2000,,Paide Linnameeskond,JK Narva Trans,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/07/2000,19:00,JK Tammeka,Nõmme United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,12/07/2000,19:30,FC Kuressaare,JK Tammeka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,13/07/2000,14:30,Pärnu JK Vaprus,Nõmme United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,13/07/2000,17:00,JK Narva Trans,JK Nõmme Kalju,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/07/2000,19:00,JK Tammeka,FC Flora,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/07/2000,19:30,Nõmme United,JK Nõmme Kalju,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,20/07/2000,19:00,Pärnu JK Vaprus,JK Narva Trans,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/07/2000,17:00,FCI Levadia,FC Kuressaare,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/07/2000,19:00,Paide Linnameeskond,JK Tallinna Kalev,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,26/07/2000,19:30,JK Narva Trans,Nõmme United,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,27/07/2000,17:00,JK Nõmme Kalju,JK Tammeka,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/07/2000,19:00,FC Kuressaare,Pärnu JK Vaprus,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,02/08/2000,19:30,JK Tammeka,Pärnu JK Vaprus,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/08/2000,17:00,JK Tallinna Kalev,JK Nõmme Kalju,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/08/2000,19:00,FC Flora,JK Narva Trans,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/08/2000,17:00,FC Kuressaare,Paide Linnameeskond,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,04/08/2000,19:00,Nõmme United,FCI Levadia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/08/2000,19:30,JK Tallinna Kalev,FC Kuressaare,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,10/08/2000,19:00,Pärnu JK Vaprus,FCI Levadia,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,11/08/2000,17:00,JK Tammeka,Nõmme United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,16/08/2000,19:30,FCI Levadia,JK Tammeka,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,17/08/2000,17:00,JK Narva Trans,JK Tallinna Kalev,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/08/2000,14:30,JK Nõmme Kalju,FC Kuressaare,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/08/2000,17:00,Paide Linnameeskond,Pärnu JK Vaprus,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/08/2000,19:00,FC Flora,Nõmme United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,23/08/2000,19:30,Pärnu JK Vaprus,FC Flora,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,24/08/2000,17:00,FC Kuressaare,JK Narva Trans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,24/08/2000,19:00,JK Tammeka,Paide Linnameeskond,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,25/08/2000,17:00,Nõmme United,JK Tallinna Kalev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,25/08/2000,19:00,FCI Levadia,JK Nõmme Kalju,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,30/08/2000,19:30,FC Flora,FCI Levadia,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,31/08/2000,17:00,JK Narva Trans,JK Tammeka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/09/2000,14:30,Nõmme United,FC Kuressaare,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/09/2000,17:00,JK Nõmme Kalju,Paide Linnameeskond,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/09/2000,19:00,JK Tallinna Kalev,Pärnu JK Vaprus,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,13/09/2000,19:00,JK Tammeka,JK Tallinna Kalev,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,14/09/2000,14:30,FC Kuressaare,FC Flora,3,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,14/09/2000,17:00,Paide Linnameeskond,Nõmme United,7,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,15/09/2000,14:30,Pärnu JK Vaprus,JK Nõmme Kalju,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,17/09/2000,,FC Kuressaare,FCI Levadia,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,17/09/2000,17:30,JK Narva Trans,FC Flora,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,17/09/2000,19:30,JK Tallinna Kalev,Paide Linnameeskond,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/09/2000,17:30,JK Nõmme Kalju,Nõmme United,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,18/09/2000,19:00,Pärnu JK Vaprus,JK Tammeka,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/09/2000,12:30,Paide Linnameeskond,FC Kuressaare,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/09/2000,14:30,Nõmme United,JK Narva Trans,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,21/09/2000,17:00,FC Flora,JK Tammeka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,22/09/2000,14:30,JK Nõmme Kalju,JK Tallinna Kalev,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,22/09/2000,19:00,FCI Levadia,Pärnu JK Vaprus,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,25/09/2000,,JK Nõmme Kalju,FC Flora,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,25/09/2000,17:00,Paide Linnameeskond,JK Narva Trans,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,27/09/2000,19:00,FCI Levadia,JK Tallinna Kalev,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,28/09/2000,14:30,FC Kuressaare,Nõmme United,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/09/2000,14:30,FC Flora,Pärnu JK Vaprus,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/09/2000,17:00,JK Narva Trans,Paide Linnameeskond,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,29/09/2000,19:00,JK Tammeka,JK Nõmme Kalju,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,02/10/2000,18:00,FCI Levadia,JK Narva Trans,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,05/10/2000,12:30,Nõmme United,FC Flora,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,05/10/2000,14:30,JK Narva Trans,FCI Levadia,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,05/10/2000,17:00,JK Tallinna Kalev,JK Tammeka,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,06/10/2000,14:30,Paide Linnameeskond,JK Nõmme Kalju,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,06/10/2000,17:00,Pärnu JK Vaprus,FC Kuressaare,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/10/2000,12:30,FC Kuressaare,JK Tallinna Kalev,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/10/2000,14:30,Nõmme United,Pärnu JK Vaprus,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,19/10/2000,17:00,JK Tammeka,FCI Levadia,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,20/10/2000,12:30,JK Nõmme Kalju,JK Narva Trans,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,20/10/2000,14:30,Paide Linnameeskond,FC Flora,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,22/10/2000,,FCI Levadia,Nõmme United,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,22/10/2000,18:00,JK Tammeka,FC Kuressaare,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,23/10/2000,,Pärnu JK Vaprus,Paide Linnameeskond,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,23/10/2000,18:00,JK Tallinna Kalev,JK Narva Trans,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,23/10/2000,19:00,FC Flora,JK Nõmme Kalju,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,26/10/2000,12:30,FC Flora,FC Kuressaare,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,26/10/2000,14:30,Paide Linnameeskond,JK Tammeka,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,26/10/2000,17:00,JK Tallinna Kalev,Nõmme United,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,27/10/2000,12:30,JK Narva Trans,Pärnu JK Vaprus,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,27/10/2000,14:30,JK Nõmme Kalju,FCI Levadia,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,02/11/2000,12:30,FC Kuressaare,JK Nõmme Kalju,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/11/2000,,Nõmme United,Paide Linnameeskond,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/11/2000,12:30,JK Tammeka,JK Narva Trans,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/11/2000,14:30,FCI Levadia,FC Flora,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,03/11/2000,19:00,Pärnu JK Vaprus,JK Tallinna Kalev,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/11/2000,,JK Nõmme Kalju,Pärnu JK Vaprus,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/11/2000,,Nõmme United,JK Tammeka,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/11/2000,,Paide Linnameeskond,FCI Levadia,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/11/2000,,JK Narva Trans,FC Kuressaare,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,09/11/2000,12:30,FC Flora,JK Tallinna Kalev,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2024,01/03/2024,19:00,FC Flora,Nõmme United,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2024_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/03/2000,12:30,Pärnu JK Vaprus,JK Nõmme Kalju,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/03/2000,14:30,FC Flora,JK Narva Trans,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,02/03/2000,12:30,FC Kuressaare,Paide Linnameeskond,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,02/03/2000,14:30,JK Tallinna Kalev,JK Tammeka,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/03/2000,,JK Narva Trans,FC Kuressaare,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/03/2000,12:30,FC Flora,Pärnu JK Vaprus,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/03/2000,14:30,JK Tammeka,FCI Levadia,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,09/03/2000,12:30,Harju JK,JK Tallinna Kalev,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,09/03/2000,14:30,Paide Linnameeskond,JK Nõmme Kalju,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,15/03/2000,,JK Tallinna Kalev,FC Flora,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,15/03/2000,12:30,Pärnu JK Vaprus,FCI Levadia,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,15/03/2000,14:30,JK Narva Trans,Paide Linnameeskond,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,16/03/2000,12:30,FC Kuressaare,Harju JK,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,16/03/2000,14:30,JK Nõmme Kalju,JK Tammeka,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,29/03/2000,12:30,JK Tammeka,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,29/03/2000,14:30,Harju JK,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,29/03/2000,17:00,FC Flora,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,30/03/2000,12:30,Paide Linnameeskond,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,30/03/2000,14:30,FCI Levadia,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/04/2000,,JK Narva Trans,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/04/2000,12:30,Paide Linnameeskond,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/04/2000,14:30,JK Nõmme Kalju,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/04/2000,17:00,Pärnu JK Vaprus,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/04/2000,19:00,JK Tallinna Kalev,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/04/2000,17:30,JK Narva Trans,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/04/2000,18:00,FCI Levadia,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/04/2000,19:00,JK Tammeka,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,09/04/2000,18:00,JK Nõmme Kalju,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,09/04/2000,19:00,Paide Linnameeskond,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,12/04/2000,14:30,FC Kuressaare,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,12/04/2000,17:00,Harju JK,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,12/04/2000,19:00,FCI Levadia,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,13/04/2000,14:30,Pärnu JK Vaprus,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,13/04/2000,17:00,JK Tammeka,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/04/2000,14:30,FC Flora,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/04/2000,17:00,FC Kuressaare,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/04/2000,19:00,Harju JK,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,19/04/2000,14:30,JK Tallinna Kalev,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,19/04/2000,17:00,JK Narva Trans,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,22/04/2000,,JK Nõmme Kalju,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,22/04/2000,18:00,JK Tammeka,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,22/04/2000,19:00,FC Flora,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,23/04/2000,18:00,Pärnu JK Vaprus,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,23/04/2000,19:00,Paide Linnameeskond,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,26/04/2000,14:30,Harju JK,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,26/04/2000,17:00,JK Tallinna Kalev,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,26/04/2000,19:00,FCI Levadia,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/04/2000,14:30,FC Flora,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/04/2000,17:00,FC Kuressaare,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,02/05/2000,19:00,Pärnu JK Vaprus,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,03/05/2000,14:30,JK Tallinna Kalev,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,03/05/2000,17:00,JK Narva Trans,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,04/05/2000,14:30,JK Nõmme Kalju,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,04/05/2000,17:00,Paide Linnameeskond,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,09/05/2000,19:00,Harju JK,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,10/05/2000,14:30,FC Kuressaare,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,10/05/2000,17:00,JK Narva Trans,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,11/05/2000,14:30,FCI Levadia,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,11/05/2000,17:00,JK Tammeka,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/05/2000,14:30,Pärnu JK Vaprus,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/05/2000,17:00,Paide Linnameeskond,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/05/2000,14:30,FC Flora,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/05/2000,17:00,JK Tallinna Kalev,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/05/2000,19:00,JK Nõmme Kalju,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/05/2000,,FC Kuressaare,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/05/2000,18:00,JK Tammeka,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/05/2000,19:00,JK Narva Trans,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,28/05/2000,,JK Nõmme Kalju,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,28/05/2000,19:00,FCI Levadia,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,30/05/2000,20:00,FC Flora,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,31/05/2000,14:30,Harju JK,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,31/05/2000,17:00,Paide Linnameeskond,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/06/2000,14:30,Pärnu JK Vaprus,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/06/2000,17:00,JK Tallinna Kalev,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,13/06/2000,19:00,JK Tammeka,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,14/06/2000,14:30,JK Tallinna Kalev,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,14/06/2000,17:00,FC Kuressaare,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,15/06/2000,14:30,Paide Linnameeskond,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,15/06/2000,17:00,JK Nõmme Kalju,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/06/2000,18:00,FC Kuressaare,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/06/2000,,FCI Levadia,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/06/2000,18:00,JK Narva Trans,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/06/2000,19:00,Pärnu JK Vaprus,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/06/2000,20:00,JK Nõmme Kalju,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,21/06/2000,14:30,FCI Levadia,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,21/06/2000,19:00,FC Flora,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/06/2000,19:00,FCI Levadia,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/06/2000,20:00,Pärnu JK Vaprus,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,28/06/2000,19:00,JK Tammeka,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,29/06/2000,17:00,Harju JK,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,29/06/2000,19:00,FC Flora,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,04/07/2000,19:00,Paide Linnameeskond,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/07/2000,17:00,JK Narva Trans,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/07/2000,19:00,Harju JK,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,06/07/2000,17:00,JK Tallinna Kalev,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,06/07/2000,21:30,FC Flora,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,11/07/2000,19:00,Pärnu JK Vaprus,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,12/07/2000,19:00,FC Kuressaare,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,13/07/2000,14:30,JK Tallinna Kalev,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/07/2000,20:00,Harju JK,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,20/07/2000,,JK Tammeka,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,20/07/2000,,Paide Linnameeskond,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,20/07/2000,17:00,JK Nõmme Kalju,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,20/07/2000,19:00,FC Kuressaare,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/08/2000,19:30,JK Tallinna Kalev,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,02/08/2000,17:00,JK Tammeka,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,02/08/2000,19:00,JK Narva Trans,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,03/08/2000,17:00,Harju JK,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,03/08/2000,19:00,FCI Levadia,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/08/2000,19:30,FC Flora,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,09/08/2000,17:00,JK Narva Trans,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,09/08/2000,19:00,Paide Linnameeskond,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,10/08/2000,17:00,FC Kuressaare,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,10/08/2000,19:00,JK Nõmme Kalju,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,15/08/2000,19:30,Pärnu JK Vaprus,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,16/08/2000,17:00,Paide Linnameeskond,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,16/08/2000,19:00,FC Flora,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/08/2000,17:00,JK Nõmme Kalju,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/08/2000,19:00,JK Tallinna Kalev,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,22/08/2000,19:30,FCI Levadia,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,23/08/2000,17:00,JK Tammeka,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,23/08/2000,18:30,JK Narva Trans,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,24/08/2000,14:30,FC Kuressaare,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,24/08/2000,19:00,Harju JK,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,29/08/2000,19:30,FCI Levadia,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,30/08/2000,17:00,JK Tallinna Kalev,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,30/08/2000,19:00,Pärnu JK Vaprus,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,31/08/2000,17:00,JK Nõmme Kalju,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,31/08/2000,19:00,Harju JK,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,13/09/2000,14:30,FC Flora,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,13/09/2000,17:00,JK Tammeka,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,14/09/2000,,Paide Linnameeskond,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,14/09/2000,14:30,FC Kuressaare,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,14/09/2000,17:00,JK Narva Trans,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,16/09/2000,19:00,JK Tammeka,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/09/2000,,JK Narva Trans,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/09/2000,17:30,Harju JK,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/09/2000,19:00,FCI Levadia,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,17/09/2000,19:30,JK Tallinna Kalev,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,20/09/2000,,Paide Linnameeskond,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,20/09/2000,14:30,FC Kuressaare,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,20/09/2000,17:00,FC Flora,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,21/09/2000,14:30,JK Nõmme Kalju,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,21/09/2000,17:00,Pärnu JK Vaprus,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,26/09/2000,19:00,JK Tammeka,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/09/2000,14:30,Pärnu JK Vaprus,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,27/09/2000,17:00,JK Narva Trans,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,28/09/2000,14:30,JK Nõmme Kalju,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,28/09/2000,17:00,FCI Levadia,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,04/10/2000,14:30,FC Kuressaare,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,04/10/2000,17:00,JK Tallinna Kalev,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,04/10/2000,19:00,Harju JK,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/10/2000,14:30,FCI Levadia,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,05/10/2000,16:30,JK Nõmme Kalju,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/10/2000,,Paide Linnameeskond,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/10/2000,14:30,FC Kuressaare,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/10/2000,17:00,JK Narva Trans,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,18/10/2000,19:00,FC Flora,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,19/10/2000,14:30,Harju JK,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,21/10/2000,,Pärnu JK Vaprus,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,21/10/2000,18:00,FC Flora,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,22/10/2000,,JK Tammeka,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,22/10/2000,18:00,JK Tallinna Kalev,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,22/10/2000,19:00,FCI Levadia,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,25/10/2000,,Harju JK,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,25/10/2000,14:30,FC Kuressaare,JK Nõmme Kalju,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,25/10/2000,17:00,JK Tammeka,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,26/10/2000,14:30,Paide Linnameeskond,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,26/10/2000,17:00,Pärnu JK Vaprus,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/11/2000,,Harju JK,JK Tallinna Kalev,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/11/2000,12:30,JK Nõmme Kalju,JK Tammeka,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,01/11/2000,14:30,FC Flora,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,02/11/2000,12:30,Paide Linnameeskond,Pärnu JK Vaprus,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,02/11/2000,14:30,JK Narva Trans,FCI Levadia,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/11/2000,,JK Nõmme Kalju,Paide Linnameeskond,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/11/2000,,JK Tammeka,JK Narva Trans,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/11/2000,,Pärnu JK Vaprus,FC Flora,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/11/2000,,JK Tallinna Kalev,FC Kuressaare,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,08/11/2000,12:30,FCI Levadia,Harju JK,,,,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt
+Estonia,Estonia Meistriliiga,2025,28/02/2025,19:00,FCI Levadia,Harju JK,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/estonia/2025_ee1.txt

@@ -1,0 +1,541 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Latvia,Latvia Higher League,2023,12/03/2000,15:00,FK Tukums 2000,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,12/03/2000,17:00,Riga FC,FS Jelgava,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,17/03/2000,18:00,FS Jelgava,BFC Daugavpils,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,18/03/2000,13:00,FK Metta,FK Auda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,18/03/2000,15:00,Valmiera FC,FK Liepāja,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,18/03/2000,17:00,Riga FC,FK RFS,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,19/03/2000,15:00,SK Super Nova,FK Tukums 2000,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/04/2000,13:00,BFC Daugavpils,SK Super Nova,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/04/2000,15:00,FK Liepāja,Riga FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/04/2000,17:00,FS Jelgava,FK RFS,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,02/04/2000,13:00,FK Tukums 2000,FK Metta,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,02/04/2000,15:00,FK Auda,Valmiera FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/04/2000,17:00,FS Jelgava,SK Super Nova,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/04/2000,19:00,FK RFS,FK Liepāja,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,06/04/2000,17:00,Valmiera FC,FK Tukums 2000,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,06/04/2000,19:00,Riga FC,FK Auda,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,07/04/2000,15:00,FK Metta,BFC Daugavpils,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,09/04/2000,16:00,FK Liepāja,FS Jelgava,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,10/04/2000,14:00,FK Tukums 2000,Riga FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,10/04/2000,16:00,FK Auda,FK RFS,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/04/2000,,SK Super Nova,FK Metta,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/04/2000,17:00,BFC Daugavpils,Valmiera FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,14/04/2000,17:00,FK Liepāja,FK Auda,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,14/04/2000,19:00,FK RFS,FK Tukums 2000,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,15/04/2000,13:00,BFC Daugavpils,Riga FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,15/04/2000,15:00,FS Jelgava,FK Metta,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,16/04/2000,15:00,SK Super Nova,Valmiera FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,18/04/2000,17:30,FK Tukums 2000,FK Liepāja,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,19/04/2000,17:30,BFC Daugavpils,FK RFS,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,19/04/2000,19:00,FS Jelgava,FK Auda,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,20/04/2000,17:00,SK Super Nova,Riga FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,20/04/2000,18:00,FK Metta,Valmiera FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,23/04/2000,16:00,FK Liepāja,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,24/04/2000,,FK Auda,FK Tukums 2000,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,24/04/2000,17:30,Valmiera FC,FS Jelgava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,24/04/2000,19:00,FK RFS,SK Super Nova,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,25/04/2000,18:00,Riga FC,FK Metta,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,28/04/2000,17:00,SK Super Nova,FK Liepāja,2,6,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,28/04/2000,17:30,BFC Daugavpils,FK Auda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/04/2000,16:00,FS Jelgava,FK Tukums 2000,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/04/2000,18:00,FK Metta,FK RFS,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/04/2000,17:00,Riga FC,Valmiera FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,02/05/2000,18:00,SK Super Nova,FK Auda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,03/05/2000,17:30,FK Liepāja,FK Metta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,03/05/2000,18:00,BFC Daugavpils,FK Tukums 2000,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,04/05/2000,15:00,FK RFS,Valmiera FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,04/05/2000,17:00,FS Jelgava,Riga FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,07/05/2000,15:00,FK Auda,FK Liepāja,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,08/05/2000,17:30,Valmiera FC,SK Super Nova,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,08/05/2000,18:30,Riga FC,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,09/05/2000,17:00,FK Tukums 2000,FK RFS,1,7,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,09/05/2000,18:00,FS Jelgava,FK Metta,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,12/05/2000,,FK Liepāja,Riga FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,12/05/2000,18:00,Valmiera FC,FK Auda,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,13/05/2000,13:00,FK Metta,FK Tukums 2000,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,13/05/2000,16:00,FK RFS,FS Jelgava,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,14/05/2000,16:00,SK Super Nova,BFC Daugavpils,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,16/05/2000,18:00,FK Auda,Riga FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,17/05/2000,17:00,FK Tukums 2000,Valmiera FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,17/05/2000,18:00,FK Liepāja,FK RFS,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,18/05/2000,17:00,SK Super Nova,FS Jelgava,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,18/05/2000,18:00,BFC Daugavpils,FK Metta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,21/05/2000,14:00,Riga FC,FK Tukums 2000,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,21/05/2000,16:00,FK RFS,FK Auda,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,22/05/2000,17:30,Valmiera FC,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,22/05/2000,18:30,FS Jelgava,FK Liepāja,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,23/05/2000,18:00,FK Metta,SK Super Nova,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,26/05/2000,18:00,BFC Daugavpils,FS Jelgava,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,26/05/2000,19:00,FK RFS,Riga FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,27/05/2000,14:00,FK Tukums 2000,SK Super Nova,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,27/05/2000,16:00,FK Liepāja,Valmiera FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,28/05/2000,16:00,FK Auda,FK Metta,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/05/2000,18:00,FK RFS,BFC Daugavpils,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,31/05/2000,18:00,Valmiera FC,FK Metta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,31/05/2000,20:00,Riga FC,SK Super Nova,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/06/2000,17:00,FK Liepāja,FK Tukums 2000,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/06/2000,19:00,FK Auda,FS Jelgava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,04/06/2000,15:00,FK Metta,Riga FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,04/06/2000,18:00,SK Super Nova,FK RFS,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/06/2000,17:30,BFC Daugavpils,FK Liepāja,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/06/2000,19:00,FS Jelgava,Valmiera FC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,06/06/2000,18:00,FK Tukums 2000,FK Auda,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,09/06/2000,,Valmiera FC,Riga FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,09/06/2000,18:00,FK Metta,FK RFS,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,09/06/2000,19:00,FK Liepāja,SK Super Nova,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,10/06/2000,17:00,FK Auda,BFC Daugavpils,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,10/06/2000,18:00,FK Tukums 2000,FS Jelgava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,25/06/2000,,SK Super Nova,FK Auda,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,25/06/2000,16:00,FK Liepāja,FK Metta,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,25/06/2000,18:00,FK RFS,Valmiera FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,25/06/2000,19:00,FS Jelgava,Riga FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,26/06/2000,18:00,BFC Daugavpils,FK Tukums 2000,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/06/2000,18:00,Valmiera FC,FK Liepāja,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/06/2000,19:00,FK Metta,FK Auda,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/06/2000,,SK Super Nova,FK Tukums 2000,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/06/2000,18:00,BFC Daugavpils,FS Jelgava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/06/2000,20:00,Riga FC,FK RFS,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,03/07/2000,18:00,FK Tukums 2000,FK Metta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,03/07/2000,20:00,FK Auda,Valmiera FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,04/07/2000,17:30,FK RFS,FS Jelgava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,04/07/2000,20:30,Riga FC,FK Liepāja,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/07/2000,18:00,BFC Daugavpils,SK Super Nova,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,07/07/2000,18:00,Valmiera FC,FK Tukums 2000,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,08/07/2000,18:00,FK Liepāja,FK RFS,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,08/07/2000,20:00,Riga FC,FK Auda,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,09/07/2000,16:00,FS Jelgava,SK Super Nova,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,10/07/2000,18:00,FK Metta,BFC Daugavpils,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,21/07/2000,18:00,SK Super Nova,FK Metta,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,21/07/2000,19:00,FS Jelgava,FK Liepāja,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,22/07/2000,14:00,Valmiera FC,BFC Daugavpils,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,23/07/2000,17:00,FK Auda,FK RFS,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,23/07/2000,19:00,FK Tukums 2000,Riga FC,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,26/07/2000,18:00,FK Metta,FK Liepāja,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/07/2000,18:00,FK RFS,FK Tukums 2000,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/07/2000,16:00,FK Auda,FK Liepāja,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/07/2000,20:00,Riga FC,BFC Daugavpils,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,31/07/2000,18:00,FK Metta,FS Jelgava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/08/2000,18:00,FK Tukums 2000,FK Liepāja,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,06/08/2000,,SK Super Nova,Riga FC,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,06/08/2000,16:00,FK Auda,FS Jelgava,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,06/08/2000,18:00,Valmiera FC,FK Metta,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,08/08/2000,18:00,BFC Daugavpils,FK RFS,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,12/08/2000,16:00,FK Liepāja,BFC Daugavpils,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,12/08/2000,18:00,FK Tukums 2000,FK Auda,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,13/08/2000,14:00,Valmiera FC,FS Jelgava,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,13/08/2000,18:00,FK RFS,SK Super Nova,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,13/08/2000,20:00,Riga FC,FK Metta,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,26/08/2000,16:00,FS Jelgava,FK Tukums 2000,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,26/08/2000,20:00,Riga FC,Valmiera FC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,27/08/2000,15:00,BFC Daugavpils,FK Auda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,27/08/2000,17:00,FK RFS,FK Metta,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,28/08/2000,17:30,SK Super Nova,FK Liepāja,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/09/2000,17:00,FK Tukums 2000,BFC Daugavpils,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/09/2000,19:00,Riga FC,FS Jelgava,3,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,02/09/2000,14:00,Valmiera FC,FK RFS,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,02/09/2000,16:00,FK Metta,FK Liepāja,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,02/09/2000,18:00,FK Auda,SK Super Nova,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,15/09/2000,18:00,FK Auda,FK Metta,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,16/09/2000,14:00,FS Jelgava,BFC Daugavpils,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,16/09/2000,16:00,FK RFS,Riga FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,17/09/2000,14:00,FK Liepāja,Valmiera FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,17/09/2000,16:00,FK Tukums 2000,SK Super Nova,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,23/09/2000,14:00,FK Metta,FK Tukums 2000,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,23/09/2000,16:00,SK Super Nova,BFC Daugavpils,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,24/09/2000,14:00,Valmiera FC,FK Auda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,24/09/2000,16:00,FS Jelgava,FK RFS,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,25/09/2000,18:00,Riga FC,FK Liepāja,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,27/09/2000,16:00,Valmiera FC,SK Super Nova,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/09/2000,18:00,BFC Daugavpils,FK Metta,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/09/2000,14:00,FK RFS,FK Liepāja,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,30/09/2000,20:00,FK Auda,Riga FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/10/2000,14:00,SK Super Nova,FS Jelgava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,01/10/2000,16:00,FK Tukums 2000,Valmiera FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,06/10/2000,18:00,Riga FC,FK Tukums 2000,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,07/10/2000,,FK RFS,FK Auda,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,07/10/2000,13:00,BFC Daugavpils,Valmiera FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,07/10/2000,15:00,FK Liepāja,FS Jelgava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,08/10/2000,13:00,FK Metta,SK Super Nova,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,21/10/2000,,FK Tukums 2000,FK RFS,4,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,21/10/2000,13:00,BFC Daugavpils,Riga FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,21/10/2000,15:00,FK Liepāja,FK Auda,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,22/10/2000,13:00,FK Metta,FS Jelgava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,22/10/2000,15:00,SK Super Nova,Valmiera FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,28/10/2000,13:00,FK Liepāja,FK Tukums 2000,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,28/10/2000,14:00,FS Jelgava,FK Auda,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/10/2000,13:00,FK Metta,Valmiera FC,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/10/2000,15:00,Riga FC,SK Super Nova,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,29/10/2000,18:00,FK RFS,BFC Daugavpils,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/11/2000,,FK Auda,FK Tukums 2000,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/11/2000,,FS Jelgava,Valmiera FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/11/2000,,FK Metta,Riga FC,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/11/2000,,SK Super Nova,FK RFS,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,05/11/2000,13:00,BFC Daugavpils,FK Liepāja,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/11/2000,,FK Auda,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/11/2000,,FK Liepāja,SK Super Nova,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/11/2000,,FK Tukums 2000,FS Jelgava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/11/2000,,FK RFS,FK Metta,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/11/2000,13:00,Valmiera FC,Riga FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/03/2023,13:00,Valmiera FC,FK RFS,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2023,11/03/2023,17:00,FK Auda,SK Super Nova,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2023_lv1.txt
+Latvia,Latvia Higher League,2024,09/03/2000,14:00,FK Liepāja,FK Tukums 2000,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,09/03/2000,16:00,FS Jelgava,BFC Daugavpils,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,10/03/2000,13:00,Grobiņas SC,Riga FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,10/03/2000,15:00,FK Metta,Valmiera FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,15/03/2000,18:00,FK RFS,Valmiera FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/03/2000,13:00,FK Metta,FK Liepāja,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/03/2000,15:00,Riga FC,FK Auda,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/03/2000,16:00,BFC Daugavpils,Grobiņas SC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,17/03/2000,14:00,FS Jelgava,FK Tukums 2000,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,29/03/2000,16:00,FS Jelgava,FK Metta,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,30/03/2000,14:00,FK Liepāja,FK RFS,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,30/03/2000,16:00,BFC Daugavpils,FK Tukums 2000,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,31/03/2000,14:00,Grobiņas SC,FK Auda,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,31/03/2000,16:00,Valmiera FC,Riga FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/04/2000,17:00,FK Metta,BFC Daugavpils,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/04/2000,19:00,FK RFS,FS Jelgava,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,04/04/2000,17:00,FK Tukums 2000,Grobiņas SC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,04/04/2000,18:00,Riga FC,FK Liepāja,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,05/04/2000,18:00,FK Auda,Valmiera FC,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,07/04/2000,15:00,BFC Daugavpils,FK RFS,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,08/04/2000,17:00,FK Tukums 2000,FK Metta,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,08/04/2000,19:00,Riga FC,FS Jelgava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,09/04/2000,17:00,Valmiera FC,Grobiņas SC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,09/04/2000,18:00,FK Liepāja,FK Auda,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,12/04/2000,18:00,Riga FC,BFC Daugavpils,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,12/04/2000,19:00,FK RFS,FK Tukums 2000,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,13/04/2000,16:00,Grobiņas SC,FK Metta,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,13/04/2000,18:00,FS Jelgava,FK Auda,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,14/04/2000,16:00,Valmiera FC,FK Liepāja,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/04/2000,17:30,FK Tukums 2000,Riga FC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,17/04/2000,17:30,FK Auda,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,17/04/2000,19:30,FK RFS,FK Metta,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,18/04/2000,17:30,Grobiņas SC,FK Liepāja,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,18/04/2000,19:30,FS Jelgava,Valmiera FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/04/2000,14:00,FK Metta,Riga FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/04/2000,16:00,FK Auda,FK Tukums 2000,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,22/04/2000,17:30,Valmiera FC,BFC Daugavpils,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,23/04/2000,13:00,Grobiņas SC,FK RFS,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,23/04/2000,17:30,FK Liepāja,FS Jelgava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,26/04/2000,18:00,FK Metta,FK Auda,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,27/04/2000,16:00,FK Tukums 2000,Valmiera FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,27/04/2000,19:00,Riga FC,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/04/2000,14:00,BFC Daugavpils,FK Liepāja,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/04/2000,16:00,FS Jelgava,Grobiņas SC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,01/05/2000,16:00,FK RFS,FK Auda,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,01/05/2000,18:30,FK Metta,Valmiera FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/05/2000,18:00,FK Tukums 2000,FK Liepāja,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/05/2000,19:00,Riga FC,Grobiņas SC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/05/2000,18:00,BFC Daugavpils,FS Jelgava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,05/05/2000,14:00,Valmiera FC,FK RFS,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,05/05/2000,16:00,FK Auda,Riga FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,06/05/2000,16:00,FK Liepāja,FK Metta,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,07/05/2000,17:30,Grobiņas SC,BFC Daugavpils,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,07/05/2000,18:00,FK Tukums 2000,FS Jelgava,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,10/05/2000,18:00,FK RFS,FK Liepāja,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,10/05/2000,20:00,Riga FC,Valmiera FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,11/05/2000,16:00,FK Metta,FS Jelgava,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,11/05/2000,18:00,Grobiņas SC,FK Auda,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,12/05/2000,15:00,BFC Daugavpils,FK Tukums 2000,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,14/05/2000,18:00,FK Liepāja,Riga FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,15/05/2000,17:30,Valmiera FC,FK Auda,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,15/05/2000,18:30,FS Jelgava,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/05/2000,,FK Tukums 2000,Grobiņas SC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/05/2000,18:00,BFC Daugavpils,FK Metta,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,19/05/2000,18:00,FS Jelgava,Riga FC,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,19/05/2000,21:00,FK Auda,FK Liepāja,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/05/2000,17:30,Grobiņas SC,Valmiera FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/05/2000,19:00,FK RFS,BFC Daugavpils,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/05/2000,18:00,FK Metta,FK Tukums 2000,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,23/05/2000,18:00,FK Auda,FS Jelgava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,24/05/2000,17:30,BFC Daugavpils,Riga FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,24/05/2000,18:30,FK Liepāja,Valmiera FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,25/05/2000,16:00,FK Metta,Grobiņas SC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,25/05/2000,18:00,FK Tukums 2000,FK RFS,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/05/2000,18:00,Valmiera FC,FS Jelgava,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/05/2000,19:00,BFC Daugavpils,FK Auda,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,29/05/2000,,FK Metta,FK RFS,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,29/05/2000,18:00,FK Liepāja,Grobiņas SC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,29/05/2000,20:00,Riga FC,FK Tukums 2000,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,01/06/2000,17:00,BFC Daugavpils,Valmiera FC,1,6,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/06/2000,,FK Tukums 2000,FK Auda,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/06/2000,16:00,FS Jelgava,FK Liepāja,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/06/2000,18:00,FK RFS,Grobiņas SC,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/06/2000,20:00,Riga FC,FK Metta,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,14/06/2000,18:00,Valmiera FC,FK Tukums 2000,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,15/06/2000,19:00,FK Liepāja,BFC Daugavpils,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/06/2000,16:00,Grobiņas SC,FS Jelgava,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/06/2000,18:00,FK Auda,FK Metta,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,16/06/2000,20:00,FK RFS,Riga FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/06/2000,18:00,FK Tukums 2000,FK Liepāja,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/06/2000,19:00,Valmiera FC,FK Metta,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/06/2000,18:00,BFC Daugavpils,FS Jelgava,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/06/2000,20:00,FK Auda,FK RFS,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,22/06/2000,14:00,Grobiņas SC,Riga FC,0,6,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,25/06/2000,18:00,FK Liepāja,FK Metta,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,26/06/2000,,Riga FC,FK Auda,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,26/06/2000,18:00,FS Jelgava,FK Tukums 2000,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,26/06/2000,20:00,FK RFS,Valmiera FC,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,27/06/2000,18:00,Grobiņas SC,BFC Daugavpils,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,01/07/2000,18:00,FS Jelgava,FK Metta,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,01/07/2000,19:00,FK Liepāja,FK RFS,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/07/2000,18:00,Valmiera FC,Riga FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/07/2000,20:00,FK Auda,Grobiņas SC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/07/2000,18:00,FK Tukums 2000,BFC Daugavpils,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,05/07/2000,20:00,FK RFS,FS Jelgava,7,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,06/07/2000,18:00,FK Auda,Valmiera FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,07/07/2000,16:00,FK Metta,BFC Daugavpils,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,07/07/2000,18:00,FK Liepāja,Riga FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,08/07/2000,18:00,Grobiņas SC,FK Tukums 2000,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,19/07/2000,18:00,Riga FC,FS Jelgava,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/07/2000,14:00,Valmiera FC,Grobiņas SC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/07/2000,16:00,FK Auda,FK Liepāja,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,22/07/2000,18:00,FK Metta,FK Tukums 2000,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,27/07/2000,16:00,FK Tukums 2000,FK RFS,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,27/07/2000,18:00,Grobiņas SC,FK Metta,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/07/2000,14:00,FK Liepāja,Valmiera FC,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/07/2000,16:00,FS Jelgava,FK Auda,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/07/2000,18:00,Riga FC,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/08/2000,18:00,FK Liepāja,Grobiņas SC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,04/08/2000,14:00,FS Jelgava,Valmiera FC,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,04/08/2000,16:00,FK Tukums 2000,Riga FC,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,04/08/2000,18:00,FK Auda,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,04/08/2000,20:00,FK RFS,FK Metta,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,10/08/2000,16:00,FK Metta,Riga FC,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,10/08/2000,18:00,FK Liepāja,FS Jelgava,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,11/08/2000,16:00,Valmiera FC,BFC Daugavpils,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,11/08/2000,20:00,FK RFS,Grobiņas SC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,23/08/2000,18:00,Grobiņas SC,FS Jelgava,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,24/08/2000,14:00,FK Tukums 2000,Valmiera FC,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,24/08/2000,16:00,BFC Daugavpils,FK Liepāja,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,25/08/2000,16:00,FK Metta,FK Auda,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,25/08/2000,20:00,Riga FC,FK RFS,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,31/08/2000,16:00,Valmiera FC,FK Metta,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,31/08/2000,18:00,Riga FC,Grobiņas SC,6,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,01/09/2000,14:00,FS Jelgava,BFC Daugavpils,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,01/09/2000,17:00,FK Liepāja,FK Tukums 2000,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,13/09/2000,17:00,Valmiera FC,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,14/09/2000,16:00,BFC Daugavpils,Grobiņas SC,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,14/09/2000,18:00,FK Auda,Riga FC,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,15/09/2000,14:00,FK Tukums 2000,FS Jelgava,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,15/09/2000,15:00,FK Metta,FK Liepāja,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,17/09/2000,20:00,FK RFS,BFC Daugavpils,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,19/09/2000,19:00,Riga FC,Valmiera FC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/09/2000,20:00,FK RFS,FK Liepāja,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/09/2000,14:00,FK Tukums 2000,BFC Daugavpils,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,22/09/2000,16:00,FK Metta,FS Jelgava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,22/09/2000,18:00,FK Auda,Grobiņas SC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,27/09/2000,18:00,BFC Daugavpils,FK Metta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/09/2000,14:00,Valmiera FC,FK Auda,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/09/2000,16:00,Grobiņas SC,FK Tukums 2000,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,29/09/2000,16:00,Riga FC,FK Liepāja,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,30/09/2000,16:00,FS Jelgava,FK RFS,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,02/10/2000,18:00,FK Auda,FK Tukums 2000,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,04/10/2000,18:00,Grobiņas SC,Valmiera FC,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,05/10/2000,,FK Liepāja,FK Auda,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,05/10/2000,15:00,FS Jelgava,Riga FC,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,06/10/2000,15:00,FK Tukums 2000,FK Metta,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,06/10/2000,17:00,BFC Daugavpils,FK RFS,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,17/10/2000,18:00,FK RFS,FK Auda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,19/10/2000,13:00,BFC Daugavpils,Riga FC,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/10/2000,,FK Metta,Grobiņas SC,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/10/2000,14:00,Valmiera FC,FK Liepāja,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,20/10/2000,16:00,FK RFS,FK Tukums 2000,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,21/10/2000,18:00,FK Auda,FS Jelgava,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,26/10/2000,,Grobiņas SC,FK Liepāja,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,26/10/2000,14:00,Valmiera FC,FS Jelgava,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,26/10/2000,16:00,BFC Daugavpils,FK Auda,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,27/10/2000,14:00,Riga FC,FK Tukums 2000,10,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,28/10/2000,18:30,FK Metta,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/11/2000,,FS Jelgava,FK Liepāja,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/11/2000,,FK Tukums 2000,FK Auda,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/11/2000,,Riga FC,FK Metta,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/11/2000,,Grobiņas SC,FK RFS,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,03/11/2000,13:00,BFC Daugavpils,Valmiera FC,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,09/11/2000,,FK Auda,FK Metta,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,09/11/2000,,FS Jelgava,Grobiņas SC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,09/11/2000,,FK Liepāja,BFC Daugavpils,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,09/11/2000,13:00,Valmiera FC,FK Tukums 2000,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,10/11/2000,13:00,FK RFS,Riga FC,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2024,08/03/2024,18:00,FK Auda,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2024_lv1.txt
+Latvia,Latvia Higher League,2025,06/03/2000,,Grobiņas SC,FS Jelgava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,06/03/2000,18:00,Riga FC,SK Super Nova,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,07/03/2000,17:30,BFC Daugavpils,FK Tukums 2000,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,07/03/2000,18:30,FK Liepāja,FK Metta,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/03/2000,19:00,Riga FC,FK Auda,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,11/03/2000,18:00,Grobiņas SC,BFC Daugavpils,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,11/03/2000,19:00,FK RFS,FS Jelgava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,12/03/2000,18:00,FK Liepāja,FK Tukums 2000,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,12/03/2000,19:00,SK Super Nova,FK Metta,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,15/03/2000,14:00,FS Jelgava,Riga FC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,15/03/2000,16:00,BFC Daugavpils,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,16/03/2000,13:00,FK Metta,FK Tukums 2000,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,16/03/2000,17:00,FK Auda,SK Super Nova,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,16/03/2000,19:00,FK Liepāja,Grobiņas SC,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,29/03/2000,15:00,Riga FC,BFC Daugavpils,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,29/03/2000,17:00,FK RFS,FK Liepāja,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/03/2000,15:00,Grobiņas SC,FK Metta,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/03/2000,17:00,FK Auda,FS Jelgava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,31/03/2000,17:00,FK Tukums 2000,SK Super Nova,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,03/04/2000,18:00,FK Liepāja,Riga FC,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,04/04/2000,17:00,FK Metta,FK RFS,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,04/04/2000,18:00,BFC Daugavpils,FK Auda,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/04/2000,14:00,FK Tukums 2000,Grobiņas SC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/04/2000,16:00,FS Jelgava,SK Super Nova,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,08/04/2000,19:00,Riga FC,FK Metta,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/04/2000,18:00,FK Auda,FK Liepāja,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/04/2000,19:00,FK RFS,FK Tukums 2000,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/04/2000,17:30,FS Jelgava,BFC Daugavpils,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/04/2000,19:00,SK Super Nova,Grobiņas SC,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,13/04/2000,14:00,FK Metta,FK Auda,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,13/04/2000,16:00,FK Tukums 2000,Riga FC,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,14/04/2000,18:00,FK Liepāja,FS Jelgava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,15/04/2000,18:00,Grobiņas SC,FK RFS,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,15/04/2000,19:00,BFC Daugavpils,SK Super Nova,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,18/04/2000,15:00,FK Metta,FS Jelgava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,18/04/2000,17:00,FK Auda,FK Tukums 2000,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/04/2000,14:00,BFC Daugavpils,FK Liepāja,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/04/2000,16:00,Riga FC,Grobiņas SC,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,20/04/2000,17:00,SK Super Nova,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,23/04/2000,18:00,FS Jelgava,FK Tukums 2000,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,24/04/2000,18:00,FK Auda,Grobiņas SC,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/04/2000,18:00,FK Liepāja,SK Super Nova,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/04/2000,19:00,BFC Daugavpils,FK Metta,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/04/2000,18:00,FK RFS,Riga FC,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,29/04/2000,18:00,FS Jelgava,Grobiņas SC,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/04/2000,18:00,FK Tukums 2000,BFC Daugavpils,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,01/05/2000,13:00,SK Super Nova,Riga FC,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,01/05/2000,19:00,FK RFS,FK Auda,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/05/2000,15:00,FK Metta,FK Liepāja,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,04/05/2000,16:00,Grobiņas SC,BFC Daugavpils,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/05/2000,14:00,FS Jelgava,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/05/2000,16:00,FK Auda,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,06/05/2000,,FK Tukums 2000,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,06/05/2000,18:00,FK Metta,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/05/2000,19:00,FK RFS,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/05/2000,16:00,Grobiņas SC,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/05/2000,18:00,Riga FC,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,11/05/2000,14:00,FK Tukums 2000,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,11/05/2000,19:00,SK Super Nova,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,14/05/2000,17:30,BFC Daugavpils,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,14/05/2000,18:00,FK Liepāja,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,15/05/2000,18:00,FS Jelgava,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,15/05/2000,18:30,FK Metta,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,16/05/2000,19:00,SK Super Nova,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/05/2000,19:00,Riga FC,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,20/05/2000,18:00,FK Auda,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,20/05/2000,20:00,FK RFS,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,21/05/2000,18:00,Grobiņas SC,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,21/05/2000,20:00,SK Super Nova,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,24/05/2000,16:00,FK Metta,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,24/05/2000,18:00,FK Liepāja,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/05/2000,16:00,BFC Daugavpils,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/05/2000,18:00,FK Tukums 2000,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/05/2000,18:00,Grobiņas SC,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,29/05/2000,18:00,FK Auda,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/05/2000,18:00,FS Jelgava,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,31/05/2000,17:00,Riga FC,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,31/05/2000,19:00,FK RFS,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,01/06/2000,15:00,SK Super Nova,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,13/06/2000,,FK Liepāja,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,13/06/2000,18:00,FK Tukums 2000,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,13/06/2000,19:00,FS Jelgava,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,14/06/2000,14:00,Grobiņas SC,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,14/06/2000,20:00,FK RFS,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,17/06/2000,18:00,FK Metta,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,17/06/2000,19:00,FK Tukums 2000,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,17/06/2000,20:00,SK Super Nova,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,18/06/2000,18:00,Grobiņas SC,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,18/06/2000,20:00,Riga FC,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,21/06/2000,16:00,BFC Daugavpils,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,21/06/2000,18:00,FK Liepāja,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,22/06/2000,16:00,FS Jelgava,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,22/06/2000,18:00,Riga FC,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,22/06/2000,20:00,FK RFS,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/06/2000,19:00,FK Tukums 2000,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/06/2000,18:00,BFC Daugavpils,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/06/2000,19:00,FS Jelgava,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/06/2000,18:00,FK Auda,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/06/2000,20:00,SK Super Nova,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/06/2000,18:00,BFC Daugavpils,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/06/2000,20:00,FK Liepāja,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,01/07/2000,18:00,SK Super Nova,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,01/07/2000,20:00,Riga FC,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/07/2000,19:00,FK Metta,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,04/07/2000,19:00,FK RFS,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/07/2000,18:00,FK Auda,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,06/07/2000,16:00,Grobiņas SC,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,06/07/2000,18:00,SK Super Nova,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,06/07/2000,19:00,Riga FC,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/07/2000,16:00,FK Liepāja,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/07/2000,18:00,FK Metta,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,20/07/2000,15:00,FK Auda,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,20/07/2000,17:00,FS Jelgava,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,21/07/2000,18:00,FK Tukums 2000,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/07/2000,17:00,SK Super Nova,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/07/2000,15:00,BFC Daugavpils,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/07/2000,17:00,FK Liepāja,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/07/2000,18:00,Riga FC,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/07/2000,20:00,FK RFS,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/08/2000,15:00,FS Jelgava,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/08/2000,17:00,SK Super Nova,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,03/08/2000,,Grobiņas SC,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,03/08/2000,18:00,FK Tukums 2000,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,03/08/2000,20:00,FK Auda,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/08/2000,16:00,FK Liepāja,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/08/2000,18:00,FK Metta,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/08/2000,,FK Tukums 2000,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/08/2000,18:00,Riga FC,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,10/08/2000,20:00,FK RFS,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,23/08/2000,15:00,FS Jelgava,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,23/08/2000,17:00,BFC Daugavpils,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,24/08/2000,15:00,FK Auda,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,24/08/2000,19:00,FK RFS,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/08/2000,17:30,FK Liepāja,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,29/08/2000,17:30,FK Metta,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,29/08/2000,20:00,Grobiņas SC,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/08/2000,16:00,FK Tukums 2000,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,30/08/2000,19:00,SK Super Nova,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,31/08/2000,18:00,FK Auda,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,13/09/2000,16:00,FK RFS,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,13/09/2000,18:00,Riga FC,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,14/09/2000,16:00,FK Metta,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,14/09/2000,19:00,FK Liepāja,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,15/09/2000,17:30,BFC Daugavpils,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/09/2000,19:00,Grobiņas SC,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,20/09/2000,14:00,FK Tukums 2000,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,21/09/2000,14:00,FS Jelgava,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,21/09/2000,18:00,FK RFS,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,22/09/2000,18:00,FK Auda,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/09/2000,17:30,BFC Daugavpils,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/09/2000,14:00,FS Jelgava,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,27/09/2000,16:00,FK Metta,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,28/09/2000,14:00,FK Liepāja,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,28/09/2000,16:00,FK Tukums 2000,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,03/10/2000,18:00,Riga FC,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,04/10/2000,16:00,SK Super Nova,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,04/10/2000,19:00,Grobiņas SC,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/10/2000,14:00,BFC Daugavpils,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/10/2000,16:00,FK RFS,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,18/10/2000,14:00,FS Jelgava,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,18/10/2000,15:00,Grobiņas SC,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/10/2000,13:00,FK Tukums 2000,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,19/10/2000,15:00,FK Metta,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,20/10/2000,18:00,FK Auda,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,24/10/2000,18:00,Riga FC,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/10/2000,14:00,BFC Daugavpils,SK Super Nova,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,25/10/2000,16:00,FK Liepāja,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/10/2000,13:00,FK Metta,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,26/10/2000,16:00,FK RFS,Grobiņas SC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/11/2000,,Grobiņas SC,Riga FC,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/11/2000,,FK Auda,FK Tukums 2000,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/11/2000,,FS Jelgava,FK Metta,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/11/2000,,BFC Daugavpils,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,02/11/2000,13:00,SK Super Nova,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/11/2000,,FK Metta,BFC Daugavpils,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/11/2000,,FK Tukums 2000,FS Jelgava,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/11/2000,,Grobiņas SC,FK Auda,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/11/2000,,Riga FC,FK RFS,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,09/11/2000,13:00,SK Super Nova,FK Liepāja,,,,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt
+Latvia,Latvia Higher League,2025,05/03/2025,18:00,FK Auda,FK RFS,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/latvia/2025_lv1.txt

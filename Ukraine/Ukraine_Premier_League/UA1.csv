@@ -1,0 +1,481 @@
+﻿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,Source
+Ukraine,Ukraine Premier League,2023/2024,28/07/2023,17:00,FK Obolon,Kolos Kovalivka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/07/2023,19:00,NK Veres,Polissya Zhytomyr,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,29/07/2023,15:00,Rukh Lviv,Zorya Lugansk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,29/07/2023,17:00,Metalist 1925 Kharkiv,Shakhtar Donetsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/07/2023,15:00,FC LNZ Cherkasy,Chernomorets Odessa,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/07/2023,17:00,Dinamo Kiev,FC Mynai,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/07/2023,19:00,FK Oleksandriya,Kryvbas Kryvyi Rih,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/08/2023,17:00,NK Veres,Shakhtar Donetsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,04/08/2023,17:00,FK Obolon,Dinamo Kiev,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/08/2023,15:00,FC Mynai,FC LNZ Cherkasy,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/08/2023,20:00,FK Oleksandriya,Metalist 1925 Kharkiv,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/08/2023,,Zorya Lugansk,Kryvbas Kryvyi Rih,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/08/2023,15:00,SK Dnipro-1,Polissya Zhytomyr,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/08/2023,17:00,Kolos Kovalivka,Chernomorets Odessa,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/08/2023,19:00,Rukh Lviv,Vorskla Poltava,4,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/08/2023,,Polissya Zhytomyr,Rukh Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/08/2023,15:00,Chernomorets Odessa,FK Obolon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/08/2023,17:00,Kolos Kovalivka,NK Veres,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/08/2023,13:00,FC Mynai,SK Dnipro-1,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/08/2023,15:00,Vorskla Poltava,Zorya Lugansk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/08/2023,17:00,Kryvbas Kryvyi Rih,FC LNZ Cherkasy,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,14/08/2023,17:00,Shakhtar Donetsk,FK Oleksandriya,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,18/08/2023,17:00,FC LNZ Cherkasy,Polissya Zhytomyr,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,18/08/2023,19:00,Zorya Lugansk,FK Oleksandriya,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/08/2023,15:00,NK Veres,Vorskla Poltava,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/08/2023,17:00,Metalist 1925 Kharkiv,FC Mynai,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/08/2023,19:00,Rukh Lviv,Kolos Kovalivka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,20/08/2023,15:00,SK Dnipro-1,FK Obolon,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,20/08/2023,17:00,Chernomorets Odessa,Dinamo Kiev,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,20/08/2023,19:00,Kryvbas Kryvyi Rih,Shakhtar Donetsk,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,26/08/2023,15:00,FC LNZ Cherkasy,Metalist 1925 Kharkiv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,26/08/2023,17:00,FK Oleksandriya,Polissya Zhytomyr,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/08/2023,13:00,FC Mynai,Zorya Lugansk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/08/2023,15:00,Kolos Kovalivka,Shakhtar Donetsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/08/2023,17:00,Vorskla Poltava,Chernomorets Odessa,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/08/2023,19:00,FK Obolon,Kryvbas Kryvyi Rih,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/09/2023,17:00,NK Veres,Chernomorets Odessa,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/09/2023,13:00,FC Mynai,Shakhtar Donetsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/09/2023,15:00,Polissya Zhytomyr,FK Obolon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/09/2023,17:00,Vorskla Poltava,FK Oleksandriya,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/09/2023,13:00,SK Dnipro-1,FC LNZ Cherkasy,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/09/2023,17:00,Kolos Kovalivka,Kryvbas Kryvyi Rih,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/09/2023,19:00,Rukh Lviv,Metalist 1925 Kharkiv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,15/09/2023,18:30,Metalist 1925 Kharkiv,Zorya Lugansk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,16/09/2023,15:00,Chernomorets Odessa,Polissya Zhytomyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,16/09/2023,17:00,Shakhtar Donetsk,FK Obolon,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,16/09/2023,19:00,FK Oleksandriya,FC Mynai,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,17/09/2023,13:00,FC LNZ Cherkasy,Rukh Lviv,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,17/09/2023,15:00,SK Dnipro-1,Kolos Kovalivka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,17/09/2023,17:00,Kryvbas Kryvyi Rih,NK Veres,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,18/09/2023,17:00,Dinamo Kiev,Vorskla Poltava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/09/2023,17:00,FK Obolon,NK Veres,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/09/2023,19:00,FK Oleksandriya,Chernomorets Odessa,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,23/09/2023,15:00,Polissya Zhytomyr,FC Mynai,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,23/09/2023,17:00,Vorskla Poltava,Kryvbas Kryvyi Rih,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,23/09/2023,19:00,Rukh Lviv,Shakhtar Donetsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,24/09/2023,13:00,FC LNZ Cherkasy,Dinamo Kiev,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,24/09/2023,15:00,Zorya Lugansk,SK Dnipro-1,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,24/09/2023,17:00,Metalist 1925 Kharkiv,Kolos Kovalivka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/09/2023,15:00,NK Veres,FC LNZ Cherkasy,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/09/2023,17:00,Shakhtar Donetsk,Vorskla Poltava,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/09/2023,19:00,Chernomorets Odessa,Zorya Lugansk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/10/2023,13:00,FC Mynai,FK Obolon,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/10/2023,15:00,Kryvbas Kryvyi Rih,Rukh Lviv,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/10/2023,17:00,Kolos Kovalivka,Polissya Zhytomyr,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/10/2023,19:00,Dinamo Kiev,FK Oleksandriya,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/10/2023,17:00,SK Dnipro-1,Metalist 1925 Kharkiv,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/10/2023,15:00,Polissya Zhytomyr,Dinamo Kiev,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/10/2023,13:00,SK Dnipro-1,NK Veres,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/10/2023,15:00,FC LNZ Cherkasy,FK Oleksandriya,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/10/2023,17:00,Kolos Kovalivka,Vorskla Poltava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/10/2023,13:00,FK Obolon,Metalist 1925 Kharkiv,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/10/2023,15:00,Rukh Lviv,FC Mynai,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/10/2023,17:00,Kryvbas Kryvyi Rih,Chernomorets Odessa,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,20/10/2023,17:00,FK Obolon,Zorya Lugansk,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,20/10/2023,19:00,Metalist 1925 Kharkiv,Kryvbas Kryvyi Rih,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,21/10/2023,15:00,Chernomorets Odessa,FC Mynai,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,21/10/2023,17:00,Shakhtar Donetsk,FC LNZ Cherkasy,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,21/10/2023,19:00,FK Oleksandriya,Kolos Kovalivka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/10/2023,13:00,NK Veres,Rukh Lviv,2,5,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/10/2023,15:00,Vorskla Poltava,Polissya Zhytomyr,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/10/2023,17:00,Dinamo Kiev,SK Dnipro-1,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/10/2023,16:00,Vorskla Poltava,SK Dnipro-1,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/10/2023,13:00,Kryvbas Kryvyi Rih,SK Dnipro-1,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/10/2023,15:00,Kolos Kovalivka,Dinamo Kiev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/10/2023,16:00,Zorya Lugansk,Polissya Zhytomyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/10/2023,18:00,Rukh Lviv,FK Oleksandriya,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,29/10/2023,,FC LNZ Cherkasy,FK Obolon,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,29/10/2023,13:00,FC Mynai,NK Veres,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,29/10/2023,15:00,Vorskla Poltava,Metalist 1925 Kharkiv,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/11/2023,18:00,Rukh Lviv,SK Dnipro-1,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/11/2023,17:00,Dinamo Kiev,Shakhtar Donetsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,04/11/2023,13:00,FC LNZ Cherkasy,Kolos Kovalivka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/11/2023,13:00,FC Mynai,Vorskla Poltava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/11/2023,15:00,Metalist 1925 Kharkiv,Chernomorets Odessa,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/11/2023,17:00,NK Veres,Zorya Lugansk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/11/2023,15:00,Polissya Zhytomyr,Kryvbas Kryvyi Rih,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/11/2023,17:00,SK Dnipro-1,FK Oleksandriya,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/11/2023,19:00,Rukh Lviv,FK Obolon,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,10/11/2023,17:00,Kolos Kovalivka,FC Mynai,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/11/2023,13:00,FK Obolon,Vorskla Poltava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/11/2023,15:00,Polissya Zhytomyr,Metalist 1925 Kharkiv,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/11/2023,17:00,FK Oleksandriya,NK Veres,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/11/2023,13:00,Kryvbas Kryvyi Rih,Dinamo Kiev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/11/2023,15:00,Zorya Lugansk,FC LNZ Cherkasy,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/11/2023,17:00,Chernomorets Odessa,Rukh Lviv,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/11/2023,19:00,Shakhtar Donetsk,SK Dnipro-1,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,24/11/2023,19:00,Shakhtar Donetsk,Polissya Zhytomyr,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/11/2023,13:00,FC Mynai,Kryvbas Kryvyi Rih,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/11/2023,15:00,NK Veres,Metalist 1925 Kharkiv,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/11/2023,17:00,Vorskla Poltava,FC LNZ Cherkasy,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,26/11/2023,17:00,Dinamo Kiev,Rukh Lviv,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/11/2023,17:00,SK Dnipro-1,Chernomorets Odessa,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/12/2023,17:00,Polissya Zhytomyr,NK Veres,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/12/2023,13:00,Kolos Kovalivka,FK Obolon,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/12/2023,15:00,Kryvbas Kryvyi Rih,FK Oleksandriya,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/12/2023,17:00,SK Dnipro-1,Vorskla Poltava,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/12/2023,15:00,Chernomorets Odessa,FC LNZ Cherkasy,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/12/2023,17:00,Shakhtar Donetsk,Metalist 1925 Kharkiv,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,04/12/2023,13:00,Zorya Lugansk,Rukh Lviv,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/12/2023,15:00,Dinamo Kiev,Metalist 1925 Kharkiv,4,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/12/2023,15:00,Polissya Zhytomyr,SK Dnipro-1,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/12/2023,17:00,Shakhtar Donetsk,NK Veres,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,09/12/2023,15:00,Kryvbas Kryvyi Rih,Zorya Lugansk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,10/12/2023,13:00,Vorskla Poltava,Rukh Lviv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,10/12/2023,15:00,Chernomorets Odessa,Kolos Kovalivka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/12/2023,15:00,Dinamo Kiev,FK Obolon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/12/2023,17:00,Metalist 1925 Kharkiv,FK Oleksandriya,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,23/02/2024,15:30,FC LNZ Cherkasy,Kryvbas Kryvyi Rih,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/02/2024,,SK Dnipro-1,FC Mynai,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/02/2024,13:00,NK Veres,Kolos Kovalivka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/02/2024,15:30,Metalist 1925 Kharkiv,Dinamo Kiev,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/02/2024,18:00,Rukh Lviv,Polissya Zhytomyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,26/02/2024,13:00,Zorya Lugansk,Vorskla Poltava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,26/02/2024,14:45,FK Oleksandriya,Shakhtar Donetsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,26/02/2024,15:30,FK Obolon,Chernomorets Odessa,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/03/2024,18:00,Polissya Zhytomyr,FC LNZ Cherkasy,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/03/2024,,Vorskla Poltava,NK Veres,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/03/2024,13:00,FC Mynai,Metalist 1925 Kharkiv,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/03/2024,15:30,Dinamo Kiev,Chernomorets Odessa,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,02/03/2024,18:00,Kolos Kovalivka,Rukh Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/03/2024,13:00,FK Obolon,SK Dnipro-1,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/03/2024,15:30,FK Oleksandriya,Zorya Lugansk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,03/03/2024,18:00,Shakhtar Donetsk,Kryvbas Kryvyi Rih,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/03/2024,15:30,Zorya Lugansk,FC Mynai,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/03/2024,18:00,NK Veres,Dinamo Kiev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/03/2024,13:00,SK Dnipro-1,Rukh Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/03/2024,15:30,Metalist 1925 Kharkiv,FC LNZ Cherkasy,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/03/2024,18:00,Shakhtar Donetsk,Kolos Kovalivka,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,09/03/2024,13:00,Chernomorets Odessa,Vorskla Poltava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,09/03/2024,15:30,Polissya Zhytomyr,FK Oleksandriya,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,09/03/2024,18:00,Kryvbas Kryvyi Rih,FK Obolon,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/03/2024,13:00,FC LNZ Cherkasy,SK Dnipro-1,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/03/2024,15:30,Dinamo Kiev,Zorya Lugansk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/03/2024,18:00,Shakhtar Donetsk,FC Mynai,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,15/03/2024,18:00,FK Oleksandriya,Vorskla Poltava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,16/03/2024,13:00,Metalist 1925 Kharkiv,Rukh Lviv,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,16/03/2024,15:30,FK Obolon,Polissya Zhytomyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,16/03/2024,18:00,Kryvbas Kryvyi Rih,Kolos Kovalivka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,17/03/2024,15:30,Chernomorets Odessa,NK Veres,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,23/03/2024,15:30,FC LNZ Cherkasy,FC Mynai,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/03/2024,13:00,FK Obolon,Shakhtar Donetsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/03/2024,15:30,Polissya Zhytomyr,Chernomorets Odessa,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,30/03/2024,18:00,NK Veres,Kryvbas Kryvyi Rih,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,31/03/2024,,Vorskla Poltava,Dinamo Kiev,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,31/03/2024,13:00,FC Mynai,FK Oleksandriya,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,31/03/2024,15:30,Zorya Lugansk,Metalist 1925 Kharkiv,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,31/03/2024,18:00,Kolos Kovalivka,SK Dnipro-1,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/04/2024,18:00,Rukh Lviv,FC LNZ Cherkasy,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,04/04/2024,15:30,Zorya Lugansk,Dinamo Kiev,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/04/2024,15:30,NK Veres,FK Obolon,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/04/2024,13:00,Chernomorets Odessa,FK Oleksandriya,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/04/2024,15:30,Kolos Kovalivka,Metalist 1925 Kharkiv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,07/04/2024,18:00,Shakhtar Donetsk,Rukh Lviv,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/04/2024,13:00,FC Mynai,Polissya Zhytomyr,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/04/2024,15:30,Dinamo Kiev,FC LNZ Cherkasy,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,08/04/2024,18:00,Kryvbas Kryvyi Rih,Vorskla Poltava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,09/04/2024,13:00,SK Dnipro-1,Zorya Lugansk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/04/2024,13:00,FK Obolon,FC Mynai,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/04/2024,15:30,FK Oleksandriya,Dinamo Kiev,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/04/2024,18:00,Rukh Lviv,Kryvbas Kryvyi Rih,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,14/04/2024,13:00,Vorskla Poltava,Shakhtar Donetsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,14/04/2024,15:30,Zorya Lugansk,Chernomorets Odessa,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,14/04/2024,18:00,Polissya Zhytomyr,Kolos Kovalivka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,15/04/2024,15:30,FC LNZ Cherkasy,NK Veres,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,15/04/2024,18:00,Metalist 1925 Kharkiv,SK Dnipro-1,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,17/04/2024,15:30,FC Mynai,Dinamo Kiev,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,17/04/2024,18:00,FK Oleksandriya,FK Obolon,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,18/04/2024,15:30,Zorya Lugansk,Shakhtar Donetsk,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,20/04/2024,15:30,Chernomorets Odessa,Kryvbas Kryvyi Rih,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,20/04/2024,18:00,Vorskla Poltava,Kolos Kovalivka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,21/04/2024,13:00,NK Veres,SK Dnipro-1,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,21/04/2024,15:30,FK Oleksandriya,FC LNZ Cherkasy,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,21/04/2024,18:00,Dinamo Kiev,Polissya Zhytomyr,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/04/2024,13:00,FC Mynai,Rukh Lviv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/04/2024,15:30,Metalist 1925 Kharkiv,FK Obolon,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,22/04/2024,18:00,Shakhtar Donetsk,Zorya Lugansk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/04/2024,,SK Dnipro-1,Dinamo Kiev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/04/2024,13:00,FC Mynai,Chernomorets Odessa,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/04/2024,15:30,FC LNZ Cherkasy,Shakhtar Donetsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,27/04/2024,18:00,Rukh Lviv,NK Veres,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/04/2024,13:00,Zorya Lugansk,FK Obolon,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/04/2024,15:30,Kolos Kovalivka,FK Oleksandriya,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,28/04/2024,18:00,Kryvbas Kryvyi Rih,Metalist 1925 Kharkiv,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,29/04/2024,18:00,Polissya Zhytomyr,Vorskla Poltava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/05/2024,13:00,Chernomorets Odessa,Shakhtar Donetsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,01/05/2024,15:30,Dinamo Kiev,NK Veres,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,04/05/2024,13:00,FK Oleksandriya,Rukh Lviv,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,04/05/2024,15:30,FK Obolon,FC LNZ Cherkasy,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,04/05/2024,18:00,Metalist 1925 Kharkiv,Vorskla Poltava,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/05/2024,13:00,Polissya Zhytomyr,Zorya Lugansk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/05/2024,15:30,Dinamo Kiev,Kolos Kovalivka,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,05/05/2024,18:00,Shakhtar Donetsk,Chernomorets Odessa,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/05/2024,13:00,SK Dnipro-1,Kryvbas Kryvyi Rih,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,06/05/2024,18:00,NK Veres,FC Mynai,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,09/05/2024,15:30,Kolos Kovalivka,Zorya Lugansk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/05/2024,13:00,Vorskla Poltava,FC Mynai,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/05/2024,15:30,FK Obolon,Rukh Lviv,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,11/05/2024,18:00,Shakhtar Donetsk,Dinamo Kiev,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/05/2024,13:00,FK Oleksandriya,SK Dnipro-1,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,12/05/2024,15:30,Chernomorets Odessa,Metalist 1925 Kharkiv,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/05/2024,13:00,Kryvbas Kryvyi Rih,Polissya Zhytomyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/05/2024,16:15,Kolos Kovalivka,FC LNZ Cherkasy,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,13/05/2024,18:00,Zorya Lugansk,NK Veres,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,18/05/2024,15:30,Dinamo Kiev,Kryvbas Kryvyi Rih,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/05/2024,,Metalist 1925 Kharkiv,Polissya Zhytomyr,3,3,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/05/2024,,NK Veres,FK Oleksandriya,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/05/2024,,Rukh Lviv,Chernomorets Odessa,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/05/2024,,SK Dnipro-1,Shakhtar Donetsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/05/2024,,Vorskla Poltava,FK Obolon,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/05/2024,13:00,FC LNZ Cherkasy,Zorya Lugansk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,19/05/2024,15:30,FC Mynai,Kolos Kovalivka,3,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,24/05/2024,15:30,FC LNZ Cherkasy,Vorskla Poltava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/05/2024,,Metalist 1925 Kharkiv,NK Veres,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/05/2024,,FK Obolon,FK Oleksandriya,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/05/2024,,Rukh Lviv,Dinamo Kiev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/05/2024,,Zorya Lugansk,Kolos Kovalivka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/05/2024,,Chernomorets Odessa,SK Dnipro-1,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/05/2024,,Polissya Zhytomyr,Shakhtar Donetsk,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2023/2024,25/05/2024,15:30,Kryvbas Kryvyi Rih,FC Mynai,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2023-24_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/08/2024,15:30,NK Veres,Karpaty Lviv,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/08/2024,18:00,Kryvbas Kryvyi Rih,Chernomorets Odessa,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/08/2024,,FK Obolon,Kolos Kovalivka,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/08/2024,13:00,FC LNZ Cherkasy,Livyi Bereh,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/08/2024,15:30,Vorskla Poltava,Shakhtar Donetsk,0,5,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/08/2024,18:00,Zorya Lugansk,Inhulets Petrove,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/08/2024,15:30,Livyi Bereh,Vorskla Poltava,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/08/2024,18:00,NK Veres,Dinamo Kiev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/08/2024,15:30,Chernomorets Odessa,Zorya Lugansk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/08/2024,18:00,Kolos Kovalivka,Inhulets Petrove,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/08/2024,13:00,FK Obolon,Rukh Lviv,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/08/2024,15:30,Karpaty Lviv,Kryvbas Kryvyi Rih,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/08/2024,18:00,Shakhtar Donetsk,Polissya Zhytomyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,12/08/2024,15:30,FC LNZ Cherkasy,FK Oleksandriya,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,16/08/2024,15:30,Chernomorets Odessa,Kolos Kovalivka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,16/08/2024,18:00,Vorskla Poltava,FK Obolon,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,17/08/2024,13:00,Zorya Lugansk,FK Oleksandriya,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,17/08/2024,15:30,Polissya Zhytomyr,Inhulets Petrove,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,17/08/2024,18:00,Karpaty Lviv,Dinamo Kiev,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/08/2024,,NK Veres,Kryvbas Kryvyi Rih,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/08/2024,15:30,FC LNZ Cherkasy,Rukh Lviv,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/08/2024,18:00,Livyi Bereh,Shakhtar Donetsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/08/2024,13:00,FK Oleksandriya,Shakhtar Donetsk,4,3,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/08/2024,13:00,Polissya Zhytomyr,FK Obolon,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/08/2024,15:30,Rukh Lviv,Zorya Lugansk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/08/2024,18:00,Kryvbas Kryvyi Rih,Inhulets Petrove,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/08/2024,15:30,Livyi Bereh,Chernomorets Odessa,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/08/2024,18:00,Kolos Kovalivka,NK Veres,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/08/2024,19:00,FC LNZ Cherkasy,Karpaty Lviv,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/08/2024,15:30,FK Obolon,Zorya Lugansk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/08/2024,18:00,Rukh Lviv,Inhulets Petrove,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,31/08/2024,13:00,Karpaty Lviv,Vorskla Poltava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,31/08/2024,15:30,FK Oleksandriya,Kolos Kovalivka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,31/08/2024,18:00,Chernomorets Odessa,Polissya Zhytomyr,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,01/09/2024,13:00,NK Veres,Livyi Bereh,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,01/09/2024,15:30,Dinamo Kiev,FC LNZ Cherkasy,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,13/09/2024,18:00,FK Obolon,FK Oleksandriya,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,14/09/2024,13:00,Chernomorets Odessa,Inhulets Petrove,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,14/09/2024,15:30,Zorya Lugansk,Dinamo Kiev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,14/09/2024,18:00,Shakhtar Donetsk,Karpaty Lviv,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,15/09/2024,13:00,Vorskla Poltava,Rukh Lviv,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,15/09/2024,15:30,Livyi Bereh,Kryvbas Kryvyi Rih,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,15/09/2024,18:00,Polissya Zhytomyr,NK Veres,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,16/09/2024,18:00,Kolos Kovalivka,FC LNZ Cherkasy,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/09/2024,18:00,Dinamo Kiev,Vorskla Poltava,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,21/09/2024,13:00,Chernomorets Odessa,Karpaty Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,21/09/2024,15:30,FK Oleksandriya,Livyi Bereh,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,21/09/2024,18:00,Dinamo Kiev,Rukh Lviv,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,22/09/2024,13:00,NK Veres,Inhulets Petrove,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,22/09/2024,15:30,Kryvbas Kryvyi Rih,Vorskla Poltava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,22/09/2024,18:00,Polissya Zhytomyr,FC LNZ Cherkasy,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/09/2024,15:30,Kolos Kovalivka,Zorya Lugansk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/09/2024,18:00,Shakhtar Donetsk,FK Obolon,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,27/09/2024,18:00,NK Veres,Shakhtar Donetsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/09/2024,13:00,Kryvbas Kryvyi Rih,FK Oleksandriya,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/09/2024,15:30,FC LNZ Cherkasy,Chernomorets Odessa,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/09/2024,18:00,Karpaty Lviv,Polissya Zhytomyr,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,29/09/2024,13:00,FK Obolon,Inhulets Petrove,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,29/09/2024,15:30,Rukh Lviv,Kolos Kovalivka,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,29/09/2024,18:00,Livyi Bereh,Dinamo Kiev,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/09/2024,18:00,Zorya Lugansk,Vorskla Poltava,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/10/2024,15:30,Chernomorets Odessa,FK Obolon,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/10/2024,18:00,Karpaty Lviv,Inhulets Petrove,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,05/10/2024,13:00,NK Veres,Zorya Lugansk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,05/10/2024,15:30,FK Oleksandriya,Rukh Lviv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,05/10/2024,18:00,Kolos Kovalivka,Livyi Bereh,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/10/2024,13:00,Polissya Zhytomyr,Vorskla Poltava,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/10/2024,15:30,Shakhtar Donetsk,FC LNZ Cherkasy,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/10/2024,18:00,Dinamo Kiev,Kryvbas Kryvyi Rih,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/10/2024,18:00,Kolos Kovalivka,Shakhtar Donetsk,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,19/10/2024,13:00,FK Oleksandriya,Vorskla Poltava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,19/10/2024,15:30,FK Obolon,Dinamo Kiev,1,5,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,19/10/2024,18:00,Polissya Zhytomyr,Livyi Bereh,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,20/10/2024,13:00,FC LNZ Cherkasy,Inhulets Petrove,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,20/10/2024,15:30,Chernomorets Odessa,NK Veres,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,20/10/2024,18:00,Zorya Lugansk,Kryvbas Kryvyi Rih,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,21/10/2024,18:00,Rukh Lviv,Karpaty Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/10/2024,15:30,Rukh Lviv,Chernomorets Odessa,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/10/2024,18:00,Polissya Zhytomyr,Kolos Kovalivka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/10/2024,13:00,FK Oleksandriya,Inhulets Petrove,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/10/2024,15:30,Kryvbas Kryvyi Rih,FC LNZ Cherkasy,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/10/2024,18:00,Karpaty Lviv,FK Obolon,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,27/10/2024,13:00,Livyi Bereh,Zorya Lugansk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,27/10/2024,15:30,NK Veres,Vorskla Poltava,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,27/10/2024,18:00,Dinamo Kiev,Shakhtar Donetsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/11/2024,15:30,Karpaty Lviv,Livyi Bereh,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/11/2024,18:00,Shakhtar Donetsk,Chernomorets Odessa,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/11/2024,13:00,Vorskla Poltava,Kolos Kovalivka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/11/2024,15:30,FK Oleksandriya,Polissya Zhytomyr,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/11/2024,18:00,Dinamo Kiev,Inhulets Petrove,5,2,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/11/2024,13:00,FK Obolon,NK Veres,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/11/2024,15:30,Kryvbas Kryvyi Rih,Rukh Lviv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/11/2024,18:00,Zorya Lugansk,FC LNZ Cherkasy,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,08/11/2024,15:30,Chernomorets Odessa,Vorskla Poltava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,08/11/2024,18:00,Livyi Bereh,Inhulets Petrove,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/11/2024,13:00,FC LNZ Cherkasy,FK Obolon,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/11/2024,15:30,FK Oleksandriya,Karpaty Lviv,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/11/2024,18:00,Kolos Kovalivka,Kryvbas Kryvyi Rih,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/11/2024,13:00,NK Veres,Rukh Lviv,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/11/2024,15:30,Shakhtar Donetsk,Zorya Lugansk,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/11/2024,18:00,Dinamo Kiev,Polissya Zhytomyr,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,22/11/2024,18:00,Karpaty Lviv,Kolos Kovalivka,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/11/2024,13:00,Vorskla Poltava,FC LNZ Cherkasy,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/11/2024,15:30,Dinamo Kiev,Chernomorets Odessa,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/11/2024,18:00,Shakhtar Donetsk,Inhulets Petrove,6,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/11/2024,13:00,FK Obolon,Kryvbas Kryvyi Rih,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/11/2024,15:30,NK Veres,FK Oleksandriya,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/11/2024,18:00,Rukh Lviv,Livyi Bereh,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/11/2024,18:00,Polissya Zhytomyr,Zorya Lugansk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,29/11/2024,15:30,Vorskla Poltava,Inhulets Petrove,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/11/2024,13:00,FC LNZ Cherkasy,NK Veres,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/11/2024,15:30,Kryvbas Kryvyi Rih,Polissya Zhytomyr,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/11/2024,18:00,Livyi Bereh,FK Obolon,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,01/12/2024,13:00,FK Oleksandriya,Chernomorets Odessa,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,01/12/2024,15:30,Kolos Kovalivka,Dinamo Kiev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,01/12/2024,18:00,Shakhtar Donetsk,Rukh Lviv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/12/2024,18:00,Zorya Lugansk,Karpaty Lviv,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/12/2024,15:30,FK Oleksandriya,Dinamo Kiev,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/12/2024,18:00,Rukh Lviv,Polissya Zhytomyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,05/12/2024,18:00,Shakhtar Donetsk,Vorskla Poltava,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/12/2024,13:00,Livyi Bereh,FC LNZ Cherkasy,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/12/2024,15:30,Chernomorets Odessa,Kryvbas Kryvyi Rih,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/12/2024,18:00,Karpaty Lviv,NK Veres,5,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,08/12/2024,15:30,Kolos Kovalivka,FK Obolon,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,08/12/2024,18:00,Dinamo Kiev,FK Oleksandriya,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/12/2024,18:00,Polissya Zhytomyr,Rukh Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,13/12/2024,15:30,Vorskla Poltava,Livyi Bereh,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,14/12/2024,13:00,FK Oleksandriya,FC LNZ Cherkasy,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,14/12/2024,15:30,Kryvbas Kryvyi Rih,Karpaty Lviv,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,14/12/2024,18:00,Zorya Lugansk,Chernomorets Odessa,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,15/12/2024,13:00,Inhulets Petrove,Kolos Kovalivka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,15/12/2024,15:30,Rukh Lviv,FK Obolon,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,15/12/2024,18:00,Polissya Zhytomyr,Shakhtar Donetsk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,16/12/2024,13:00,Dinamo Kiev,NK Veres,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,21/02/2025,15:30,Kolos Kovalivka,Chernomorets Odessa,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,22/02/2025,13:00,Kryvbas Kryvyi Rih,NK Veres,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,22/02/2025,15:30,Inhulets Petrove,Polissya Zhytomyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,22/02/2025,18:00,Rukh Lviv,FC LNZ Cherkasy,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/02/2025,13:00,FK Obolon,Vorskla Poltava,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/02/2025,15:30,FK Oleksandriya,Zorya Lugansk,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/02/2025,18:00,Dinamo Kiev,Karpaty Lviv,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/02/2025,18:00,Shakhtar Donetsk,Livyi Bereh,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/02/2025,13:00,FK Obolon,Polissya Zhytomyr,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/02/2025,15:30,Vorskla Poltava,Dinamo Kiev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/02/2025,18:00,Karpaty Lviv,FC LNZ Cherkasy,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,01/03/2025,15:30,Chernomorets Odessa,Livyi Bereh,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,01/03/2025,18:00,Shakhtar Donetsk,FK Oleksandriya,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/03/2025,13:00,Inhulets Petrove,Kryvbas Kryvyi Rih,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/03/2025,15:30,Zorya Lugansk,Rukh Lviv,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/03/2025,18:00,NK Veres,Kolos Kovalivka,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/03/2025,,Vorskla Poltava,Karpaty Lviv,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/03/2025,13:00,Polissya Zhytomyr,Chernomorets Odessa,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/03/2025,15:30,FC LNZ Cherkasy,Dinamo Kiev,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/03/2025,18:00,Shakhtar Donetsk,Kryvbas Kryvyi Rih,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/03/2025,13:00,Livyi Bereh,NK Veres,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/03/2025,15:30,Kolos Kovalivka,FK Oleksandriya,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/03/2025,18:00,Zorya Lugansk,FK Obolon,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,08/03/2025,15:30,Inhulets Petrove,Rukh Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/03/2025,,NK Veres,Polissya Zhytomyr,5,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/03/2025,13:00,FK Oleksandriya,FK Obolon,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/03/2025,15:30,Dinamo Kiev,Zorya Lugansk,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/03/2025,18:00,Karpaty Lviv,Shakhtar Donetsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,15/03/2025,18:00,Rukh Lviv,Vorskla Poltava,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,16/03/2025,13:00,Inhulets Petrove,Chernomorets Odessa,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,16/03/2025,15:30,FC LNZ Cherkasy,Kolos Kovalivka,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/03/2025,13:00,Inhulets Petrove,NK Veres,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,28/03/2025,15:30,FC LNZ Cherkasy,Polissya Zhytomyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,29/03/2025,13:00,Livyi Bereh,FK Oleksandriya,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,29/03/2025,15:30,FK Obolon,Shakhtar Donetsk,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,29/03/2025,18:00,Rukh Lviv,Dinamo Kiev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/03/2025,13:00,Vorskla Poltava,Kryvbas Kryvyi Rih,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/03/2025,15:30,Karpaty Lviv,Chernomorets Odessa,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/03/2025,18:00,Zorya Lugansk,Kolos Kovalivka,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/04/2025,15:30,Inhulets Petrove,FK Obolon,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,05/04/2025,13:00,Vorskla Poltava,Zorya Lugansk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,05/04/2025,15:30,Chernomorets Odessa,FC LNZ Cherkasy,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/04/2025,13:00,FK Oleksandriya,Kryvbas Kryvyi Rih,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/04/2025,15:30,Dinamo Kiev,Livyi Bereh,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,06/04/2025,18:00,Shakhtar Donetsk,NK Veres,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/04/2025,15:30,Kolos Kovalivka,Rukh Lviv,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/04/2025,18:00,Polissya Zhytomyr,Karpaty Lviv,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/04/2025,15:30,FC LNZ Cherkasy,Shakhtar Donetsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,12/04/2025,13:00,Kryvbas Kryvyi Rih,Dinamo Kiev,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,12/04/2025,15:30,Rukh Lviv,FK Oleksandriya,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,12/04/2025,18:00,FK Obolon,Chernomorets Odessa,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,13/04/2025,13:00,Vorskla Poltava,Polissya Zhytomyr,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,13/04/2025,15:30,Livyi Bereh,Kolos Kovalivka,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,13/04/2025,18:00,Zorya Lugansk,NK Veres,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,14/04/2025,15:30,Inhulets Petrove,Karpaty Lviv,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,16/04/2025,14:45,Kryvbas Kryvyi Rih,Shakhtar Donetsk,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/04/2025,13:00,Vorskla Poltava,FK Oleksandriya,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/04/2025,18:00,Dinamo Kiev,FK Obolon,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,19/04/2025,13:00,Karpaty Lviv,Rukh Lviv,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,19/04/2025,15:30,Livyi Bereh,Polissya Zhytomyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,19/04/2025,18:00,Shakhtar Donetsk,Kolos Kovalivka,2,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,20/04/2025,13:00,Kryvbas Kryvyi Rih,Zorya Lugansk,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,20/04/2025,15:30,Inhulets Petrove,FC LNZ Cherkasy,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,20/04/2025,18:00,NK Veres,Chernomorets Odessa,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/04/2025,15:30,Inhulets Petrove,FK Oleksandriya,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/04/2025,18:00,Zorya Lugansk,Livyi Bereh,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/04/2025,13:00,Chernomorets Odessa,Rukh Lviv,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/04/2025,15:30,FC LNZ Cherkasy,Kryvbas Kryvyi Rih,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,26/04/2025,18:00,FK Obolon,Karpaty Lviv,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,27/04/2025,13:00,Vorskla Poltava,NK Veres,3,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,27/04/2025,15:30,Kolos Kovalivka,Polissya Zhytomyr,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,27/04/2025,18:00,Shakhtar Donetsk,Dinamo Kiev,2,2,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,30/04/2025,13:00,Inhulets Petrove,Zorya Lugansk,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/05/2025,15:30,Livyi Bereh,Karpaty Lviv,2,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,02/05/2025,18:00,Rukh Lviv,Kryvbas Kryvyi Rih,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/05/2025,13:00,Chernomorets Odessa,Shakhtar Donetsk,0,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/05/2025,15:30,Inhulets Petrove,Dinamo Kiev,0,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,03/05/2025,18:00,NK Veres,FK Obolon,0,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/05/2025,13:00,FC LNZ Cherkasy,Zorya Lugansk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/05/2025,15:30,Kolos Kovalivka,Vorskla Poltava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,04/05/2025,18:00,Polissya Zhytomyr,FK Oleksandriya,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,07/05/2025,13:00,Kryvbas Kryvyi Rih,Livyi Bereh,4,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/05/2025,15:30,Zorya Lugansk,Shakhtar Donetsk,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,09/05/2025,18:00,Polissya Zhytomyr,Dinamo Kiev,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/05/2025,13:00,Vorskla Poltava,Chernomorets Odessa,1,2,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/05/2025,15:30,FK Obolon,FC LNZ Cherkasy,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,10/05/2025,18:00,Rukh Lviv,NK Veres,2,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/05/2025,13:00,Kryvbas Kryvyi Rih,Kolos Kovalivka,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,11/05/2025,18:00,Karpaty Lviv,FK Oleksandriya,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,12/05/2025,15:30,Inhulets Petrove,Livyi Bereh,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,17/05/2025,,Kryvbas Kryvyi Rih,FK Obolon,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,17/05/2025,,Kolos Kovalivka,Karpaty Lviv,2,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,17/05/2025,13:00,Zorya Lugansk,Polissya Zhytomyr,0,1,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/05/2025,,Inhulets Petrove,Shakhtar Donetsk,1,4,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/05/2025,,Livyi Bereh,Rukh Lviv,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/05/2025,,Chernomorets Odessa,Dinamo Kiev,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/05/2025,,FC LNZ Cherkasy,Vorskla Poltava,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,18/05/2025,15:30,FK Oleksandriya,NK Veres,3,1,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/05/2025,,FK Obolon,Livyi Bereh,1,0,H,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,23/05/2025,15:30,Inhulets Petrove,Vorskla Poltava,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/05/2025,13:00,Chernomorets Odessa,FK Oleksandriya,0,0,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/05/2025,15:30,Rukh Lviv,Shakhtar Donetsk,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,24/05/2025,18:00,Dinamo Kiev,Kolos Kovalivka,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/05/2025,,Karpaty Lviv,Zorya Lugansk,1,3,A,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/05/2025,15:30,NK Veres,FC LNZ Cherkasy,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
+Ukraine,Ukraine Premier League,2024/2025,25/05/2025,18:00,Polissya Zhytomyr,Kryvbas Kryvyi Rih,1,1,D,https://raw.githubusercontent.com/openfootball/europe/master/ukraine/2024-25_ua1.txt
